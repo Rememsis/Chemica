@@ -574,11 +574,17 @@
     .lab-material-card p { margin: 8px 0 0; color: #929b91; font-size: 9px; line-height: 1.6; }
     .lab-footnote { margin: 14px 2px 0; color: #748073; font-size: 9px; line-height: 1.65; }
     .virtual-lab-layout { display: grid; grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); gap: 13px; }
-    .virtual-lab-panel { min-width: 0; padding: 16px; border: 1px solid rgba(201,239,119,.14); border-radius: 14px; background: linear-gradient(145deg,rgba(30,39,33,.88),rgba(17,22,19,.94)); }
+    .virtual-lab-panel { min-width: 0; padding: 18px; border: 1px solid rgba(201,239,119,.16); border-radius: 16px; background: radial-gradient(ellipse at 12% 0,rgba(201,239,119,.06),transparent 42%),linear-gradient(145deg,rgba(30,39,33,.94),rgba(17,22,19,.97)); box-shadow: 0 16px 38px rgba(0,0,0,.14); }
     .virtual-lab-panel h3 { margin: 0; font-size: 12px; }
-    .virtual-lab-panel-copy { margin: 6px 0 11px; color: #899389; font-size: 9px; line-height: 1.6; }
+    .virtual-lab-panel-copy { margin: 6px 0 11px; color: #9da99c; font-size: 10px; line-height: 1.65; }
     .virtual-lab-subsection + .virtual-lab-subsection { margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(235,239,224,.07); }
     .virtual-lab-subsection-title { margin: 0 0 8px; color: #cbd4c8; font-size: 10px; }
+    .virtual-lab-collapsible > summary { display: flex; align-items: center; justify-content: space-between; margin: 0; cursor: pointer; list-style: none; user-select: none; }
+    .virtual-lab-collapsible > summary::-webkit-details-marker { display: none; }
+    .virtual-lab-collapsible > summary::after { display: grid; width: 20px; height: 20px; place-items: center; border: 1px solid rgba(201,239,119,.18); border-radius: 7px; color: #c9ef77; content: "+"; font-size: 13px; }
+    .virtual-lab-collapsible[open] > summary { margin-bottom: 10px; }
+    .virtual-lab-collapsible[open] > summary::after { content: "−"; }
+    .virtual-lab-collapsible > summary:focus-visible { border-radius: 5px; outline: 2px solid rgba(201,239,119,.7); outline-offset: 3px; }
     .virtual-vessel-choices { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 7px; }
     .virtual-lab-button,.virtual-solution-button,.virtual-element-button,.virtual-chip-remove { min-width: 0; border: 1px solid rgba(235,239,224,.1); border-radius: 9px; color: #cbd4c8; background: rgba(255,255,255,.03); font: inherit; cursor: pointer; transition: border-color .2s var(--motion-ease),background .2s var(--motion-ease),color .2s var(--motion-ease),transform .2s var(--motion-ease); }
     .virtual-lab-button:hover,.virtual-solution-button:hover,.virtual-element-button:hover,.virtual-chip-remove:hover { border-color: rgba(201,239,119,.4); color: #e8f4dc; background: rgba(201,239,119,.055); }
@@ -619,7 +625,7 @@
     .virtual-solution-formula { color: #9db97d; font: 700 9px ui-monospace,SFMono-Regular,Consolas,monospace; }
     .virtual-bench-panel { display: grid; grid-template-rows: auto minmax(220px,1fr) auto auto; gap: 10px; }
     .virtual-bench-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px; }
-    .virtual-bench-heading h2 { margin: 0; font-size: 13px; }
+    .virtual-bench-heading h2 { margin: 0; font-size: 15px; letter-spacing: -.025em; }
     .virtual-bench-heading span { color: #758174; font-size: 8px; }
     .virtual-bench-dropzone { display: grid; min-height: 240px; align-content: center; justify-items: center; gap: 12px; padding: 15px; border: 1px dashed rgba(201,239,119,.24); border-radius: 12px; background: radial-gradient(ellipse at 50% 80%,rgba(201,239,119,.045),transparent 60%),rgba(7,11,9,.35); transition: border-color .2s,background .2s; }
     .virtual-bench-dropzone[data-dragover="true"] { border-color: rgba(201,239,119,.75); background-color: rgba(201,239,119,.06); }
@@ -648,9 +654,9 @@
     .virtual-lab-status { min-height: 20px; margin: 8px 0 0; color: #aab4a8; font-size: 9px; line-height: 1.55; }
     .virtual-lab-status[data-state="success"] { color: #c9ef77; }
     .virtual-lab-status[data-state="error"] { color: #ffb274; }
-    .virtual-lab-result { padding: 11px; border: 1px solid rgba(201,239,119,.12); border-radius: 10px; background: rgba(201,239,119,.035); }
+    .virtual-lab-result { padding: 14px; border: 1px solid rgba(201,239,119,.2); border-radius: 12px; background: linear-gradient(145deg,rgba(201,239,119,.07),rgba(201,239,119,.025)); box-shadow: inset 3px 0 rgba(201,239,119,.35); }
     .virtual-lab-result[hidden] { display: none; }
-    .virtual-lab-result h3 { margin: 0; color: #d7e5cd; font-size: 10px; }
+    .virtual-lab-result h3 { margin: 0; color: #e4efd9; font-size: 12px; }
     .virtual-lab-observation { margin: 7px 0 0; color: #d6edb1; font-size: 9px; font-weight: 700; line-height: 1.55; }
     .virtual-lab-explanation { margin: 5px 0 0; color: #9da69b; font-size: 9px; line-height: 1.6; }
     .virtual-lab-equation-block { margin-top: 9px; padding-top: 8px; border-top: 1px solid rgba(235,239,224,.07); }
@@ -1184,9 +1190,10 @@
     .learning-complete p { margin: 9px auto 18px; color: #aab4a8; font-size: 11px; line-height: 1.65; }
     .welcome-dialog, .update-dialog, .guide-dialog { width: min(520px,calc(100% - 28px)); max-width: none; max-height: min(90vh,760px); padding: 0; overflow: auto; border: 1px solid var(--line); border-radius: 20px; color: var(--ink); background: var(--surface-raised); box-shadow: 0 28px 100px rgba(0,0,0,.5); }
     .welcome-dialog::backdrop, .update-dialog::backdrop, .guide-dialog::backdrop { background: rgba(5,8,6,.76); backdrop-filter: blur(6px); }
-    .guide-dialog[open] { position: fixed; inset: auto; z-index: 80; width: min(360px,calc(100vw - 24px)); max-height: min(70vh,520px); margin: 0; overflow-y: auto; border-color: rgba(201,239,119,.35); box-shadow: 0 14px 48px rgba(0,0,0,.44),0 0 0 1px rgba(201,239,119,.08); }
+    .guide-dialog[open] { position: fixed; inset: auto; z-index: 80; width: min(360px,calc(100vw - 24px)); max-height: min(70vh,520px); margin: 0; overflow-y: auto; border-color: rgba(201,239,119,.4); background: linear-gradient(150deg,#202a21,#111713 72%); box-shadow: 0 18px 58px rgba(0,0,0,.52),0 0 0 1px rgba(201,239,119,.1),0 0 34px rgba(201,239,119,.08); }
     .guide-dialog[open]::backdrop { background: transparent; backdrop-filter: none; }
-    .guide-dialog .welcome-content { padding: 22px; }
+    .guide-dialog .welcome-content { position: relative; padding: 24px 22px 22px; }
+    .guide-dialog .welcome-content::before { position: absolute; top: 0; right: 22px; left: 22px; height: 2px; border-radius: 0 0 99px 99px; background: linear-gradient(90deg,transparent,var(--accent),transparent); content: ""; }
     .guide-progress-track { height: 4px; margin: 0 0 16px; overflow: hidden; border-radius: 999px; background: rgba(235,239,224,.1); }
     .guide-progress-fill { width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg,var(--accent),color-mix(in srgb,var(--accent) 45%,white)); box-shadow: 0 0 12px color-mix(in srgb,var(--accent) 45%,transparent); transition: width .32s var(--motion-ease); }
     .guide-hint { margin: 12px 0 0; color: #788378; font-size: 9px; line-height: 1.5; }
@@ -1213,13 +1220,14 @@
     .welcome-actions .welcome-start:hover { filter: brightness(1.08); }
     .welcome-actions .welcome-skip { margin-right: auto; }
     .guide-progress { margin: 0 0 13px; color: var(--muted); font-size: 9px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; }
-    .guide-dialog h2 { margin: 0; font-size: clamp(24px,5vw,32px); font-weight: 590; letter-spacing: -.055em; line-height: 1.12; }
+    .guide-dialog h2 { margin: 0; font-size: clamp(24px,5vw,32px); font-weight: 590; letter-spacing: -.055em; line-height: 1.12; text-wrap: balance; }
     .guide-description { min-height: 64px; margin: 13px 0 0; color: #aab4a8; font-size: 12px; line-height: 1.75; }
     .guide-actions { align-items: center; }
-    .guide-actions .guide-next { border-color: transparent; color: var(--accent-ink); background: var(--accent); }
+    .guide-actions .guide-next { border-color: transparent; color: var(--accent-ink); background: var(--accent); box-shadow: 0 5px 16px color-mix(in srgb,var(--accent) 18%,transparent); }
+    .guide-actions .guide-next:hover { filter: brightness(1.08); transform: translateY(-1px); }
     @media (max-width: 560px) {
       .guide-dialog[open] { width: min(340px,calc(100vw - 20px)); max-height: min(56vh,420px); }
-      .guide-dialog .welcome-content { padding: 18px; }
+      .guide-dialog .welcome-content { padding: 20px 18px 18px; }
       .guide-description { min-height: 0; }
     }
     .update-dialog-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
@@ -2298,12 +2306,12 @@
     </div>
     <div class="nav-section" role="presentation">
       <span class="nav-section-label" aria-hidden="true">Study</span>
-      <button class="page-tab" id="virtualLabTab" type="button" role="tab" aria-label="Virtual lab" data-icon="⚗" aria-selected="false" aria-controls="virtualLabPage" tabindex="-1"><span class="page-tab-label">Virtual lab<span class="update-badge">New!</span><span class="update-badge">Beta</span></span></button>
+      <button class="page-tab" id="virtualLabTab" type="button" role="tab" aria-label="Virtual lab" data-icon="⚗" aria-selected="false" aria-controls="virtualLabPage" tabindex="-1"><span class="page-tab-label">Virtual lab<span class="update-badge">New!</span><span class="update-badge">Beta 2</span></span></button>
       <button class="page-tab" id="studyLessonsTab" type="button" role="tab" aria-label="Lessons" data-icon="📖" aria-selected="false" aria-controls="studyLessonsPage" tabindex="-1"><span class="page-tab-label">Lessons</span></button>
       <button class="page-tab" id="flashcardsTab" type="button" role="tab" aria-label="Flashcards" data-icon="▤" aria-selected="false" aria-controls="flashcardsPage" tabindex="-1"><span class="page-tab-label">Flashcards</span></button>
       <button class="page-tab" id="learningTab" type="button" role="tab" aria-label="Learning path" data-icon="➤" aria-selected="false" aria-controls="learningPage" tabindex="-1"><span class="page-tab-label">Learning path</span></button>
       <button class="page-tab" id="lessonsTab" type="button" role="tab" aria-label="Practice Quizzes" data-icon="✓" aria-selected="false" aria-controls="lessonsPage" tabindex="-1"><span class="page-tab-label">Practice Quizzes</span></button>
-      <button class="page-tab" id="chemaiTab" type="button" role="tab" aria-label="Chema AI (Beta)" data-icon="✳" aria-selected="false" aria-controls="chemaiPage" tabindex="-1"><span class="page-tab-label">Chema AI<span class="update-badge">Updated!</span><span class="update-badge">Beta</span></span></button>
+      <button class="page-tab" id="chemaiTab" type="button" role="tab" aria-label="Chema AI (Beta)" data-icon="✳" aria-selected="false" aria-controls="chemaiPage" tabindex="-1"><span class="page-tab-label">Chema AI<span class="update-badge">Updated!</span><span class="update-badge">Beta 4</span></span></button>
     </div>
     <div class="nav-section" role="presentation">
       <span class="nav-section-label" aria-hidden="true">More</span>
@@ -3486,8 +3494,8 @@
     <section class="intro thermo-intro" aria-labelledby="virtualLabHeading">
       <div>
         <p class="eyebrow">Explore</p>
-        <h1 id="virtualLabHeading">Virtual lab sandbox<span class="update-badge">Beta 1</span></h1>
-        <p class="intro-copy">Explore element and compound samples, then drag reactants into the workbench to mix and inspect supported reaction predictions.</p>
+        <h1 id="virtualLabHeading">Virtual lab sandbox</h1>
+        <p class="intro-copy">Choose two reactants, then predict the products and whether a visible change is expected. Supported pairs show a balanced equation and a clear explanation.<span class="update-badge">Beta 2</span></p>
       </div>
     </section>
     <section class="virtual-lab" id="virtualLabSandbox" aria-label="Virtual lab activities">
@@ -3501,8 +3509,8 @@
               <button class="virtual-lab-button" type="button" data-virtual-vessel="flask" aria-pressed="false">Flask</button>
             </div>
           </div>
-          <div class="virtual-lab-subsection">
-            <h3 class="virtual-lab-subsection-title">Explore elements</h3>
+          <details class="virtual-lab-subsection virtual-lab-collapsible">
+            <summary class="virtual-lab-subsection-title">Explore elements</summary>
             <p class="virtual-lab-panel-copy">Browse all 118 elements. Search by name or symbol to inspect and collect a virtual sample.</p>
             <input class="thermo-input virtual-material-search" id="virtualElementSearch" type="search" placeholder="Search elements (e.g., Francium or Fr)" aria-label="Search elements by name or symbol">
             <p class="virtual-lab-panel-copy" id="virtualElementCount" aria-live="polite">118 elements</p>
@@ -3513,10 +3521,10 @@
               <button class="virtual-lab-button virtual-element-add" id="virtualElementAddToVessel" type="button" disabled>Add selected to vessel</button>
             </div>
             <div class="virtual-element-tray" id="virtualElementTray" role="list" aria-label="Element sample tray"></div>
-          </div>
-          <div class="virtual-lab-subsection">
-            <h3 class="virtual-lab-subsection-title">Molecules and compounds</h3>
-            <p class="virtual-lab-panel-copy">Inspect and collect samples, then drag them into the workbench. Supported ionic compounds and selected element pairs have reaction predictions.</p>
+          </details>
+          <details class="virtual-lab-subsection virtual-lab-collapsible">
+            <summary class="virtual-lab-subsection-title">Molecules and compounds</summary>
+            <p class="virtual-lab-panel-copy">Select two samples to check the pair. The sandbox predicts supported ionic, element, and molecular reactions.</p>
             <input class="thermo-input virtual-material-search" id="virtualCompoundSearch" type="search" placeholder="Search molecules and compounds" aria-label="Search molecules and compounds">
             <div class="virtual-compound-grid" id="virtualCompoundGrid" aria-label="Available molecule and compound samples"></div>
             <p class="virtual-element-detail" id="virtualCompoundDetail" role="status" aria-live="polite">Choose a substance to inspect its formula and type.</p>
@@ -3525,10 +3533,10 @@
               <button class="virtual-lab-button virtual-element-add" id="virtualCompoundAddToVessel" type="button" disabled>Add selected to vessel</button>
             </div>
             <div class="virtual-element-tray" id="virtualCompoundTray" role="list" aria-label="Molecule and compound sample tray"></div>
-          </div>
-          <div class="virtual-lab-subsection">
-            <h3 class="virtual-lab-subsection-title">Guided experiments</h3>
-            <p class="virtual-lab-panel-copy">Choose a goal to load two reactants, predict the result, then mix them.</p>
+          </details>
+          <details class="virtual-lab-subsection virtual-lab-collapsible">
+            <summary class="virtual-lab-subsection-title">Guided experiments</summary>
+            <p class="virtual-lab-panel-copy">Choose a goal to load a reactant pair, then predict the result.</p>
             <div class="virtual-experiment-grid" id="virtualExperimentPresets" role="group" aria-label="Guided virtual experiments">
               <button class="virtual-experiment-button" type="button" data-lab-preset="silver-chloride">
                 <strong>Make a white precipitate</strong><span>AgNO₃ + NaCl</span>
@@ -3539,13 +3547,25 @@
               <button class="virtual-experiment-button" type="button" data-lab-preset="copper-hydroxide">
                 <strong>Make a blue precipitate</strong><span>CuSO₄ + NaOH</span>
               </button>
+              <button class="virtual-experiment-button" type="button" data-lab-preset="methane-combustion">
+                <strong>Model fuel combustion</strong><span>CH₄ + O₂</span>
+              </button>
+              <button class="virtual-experiment-button" type="button" data-lab-preset="metal-displacement">
+                <strong>Predict metal displacement</strong><span>Zn + CuSO₄</span>
+              </button>
+              <button class="virtual-experiment-button" type="button" data-lab-preset="halogen-displacement">
+                <strong>Predict halogen displacement</strong><span>Cl₂ + KI</span>
+              </button>
+              <button class="virtual-experiment-button" type="button" data-lab-preset="metal-water">
+                <strong>Predict a metal + water reaction</strong><span>Na + H₂O</span>
+              </button>
             </div>
-          </div>
-          <div class="virtual-lab-subsection">
-            <h3 class="virtual-lab-subsection-title">Aqueous solutions</h3>
-            <p class="virtual-lab-panel-copy">Click a solution or drag any sample to the vessel. Add two reactants to mix.</p>
+          </details>
+          <details class="virtual-lab-subsection virtual-lab-collapsible">
+            <summary class="virtual-lab-subsection-title">Aqueous solutions</summary>
+            <p class="virtual-lab-panel-copy">Click a solution or drag any sample to the vessel. Add two reactants, then predict the reaction.</p>
             <div class="virtual-solution-grid" id="virtualSolutionPalette" aria-label="Available virtual solutions"></div>
-          </div>
+          </details>
         </section>
         <section class="virtual-lab-panel virtual-bench-panel" aria-labelledby="virtualBenchHeading">
           <div class="virtual-bench-heading">
@@ -3564,20 +3584,20 @@
           </div>
           <div>
             <div class="virtual-bench-actions">
-              <button class="virtual-lab-button virtual-lab-primary" id="virtualMixButton" type="button" disabled>Mix reactants</button>
+              <button class="virtual-lab-button virtual-lab-primary" id="virtualPredictButton" type="button" disabled>Predict reaction</button>
               <button class="virtual-lab-button" id="virtualSwirlButton" type="button">Swirl contents</button>
               <button class="virtual-lab-button" id="virtualClearButton" type="button">Clear bench</button>
             </div>
             <p class="virtual-lab-status" id="virtualLabStatus" role="status" aria-live="polite"></p>
             <section class="virtual-lab-result" id="virtualLabResult" aria-labelledby="virtualLabResultHeading" hidden>
-              <h3 id="virtualLabResultHeading">What happened?</h3>
+              <h3 id="virtualLabResultHeading">Predicted result</h3>
               <p class="virtual-lab-observation" id="virtualLabObservation"></p>
               <p class="virtual-lab-explanation" id="virtualLabExplanation"></p>
-              <div class="virtual-lab-equation-block">
+              <div class="virtual-lab-equation-block" id="virtualLabEquationBlock">
                 <span>Reaction equation</span>
                 <p class="virtual-lab-equation" id="virtualLabEquation"></p>
               </div>
-              <div class="virtual-lab-equation-block">
+              <div class="virtual-lab-equation-block" id="virtualLabNetEquationBlock">
                 <span>Net ionic equation</span>
                 <p class="virtual-lab-equation" id="virtualLabNetEquation"></p>
               </div>
@@ -3585,7 +3605,7 @@
           </div>
         </section>
       </div>
-      <p class="virtual-lab-caveat">Simulation only—no real materials or procedures. Precipitation uses classroom solubility rules; selected element and molecular reactions are conceptual models. Other combinations are not predicted, and reaction conditions are not modeled.</p>
+      <p class="virtual-lab-caveat">Simulation only—no real materials or procedures. Precipitation uses classroom solubility rules; combustion and displacement predictions are simplified models. Other combinations are not covered, and reaction conditions are not modeled.</p>
     </section>
   </main>
 
@@ -3769,7 +3789,8 @@
       <div><p class="eyebrow">Fresh from the lab</p><h1>Update <em>log.</em></h1><p class="intro-copy">A quick record of what’s new in your chemistry guide.</p></div>
     </section>
     <section class="update-list" aria-label="Website updates">
-      <article class="molecule-card update-entry"><p>Version 2.0.0</p><h2>UI Overhaul and Added 5 New Tools<span class="update-badge">LATEST</span><span class="update-badge">MAJOR UPDATE</span></h2><p>Redesigned the entire site to glassmorphic design, added 5 new themes, and added 2 New tools for Stoichiometry, added a Acids, bases & pH and Solutions & solubility section, with a interactive virtual sandbox (beta 1). Improved Chema AI (Beta 4), and added a streak to learning path. If you want to save your progress accross platforms, theres now a feature where you can copy a unique code and paste it into your other devices, which will load EVERY progress and setting you had on the previous device. Updated the reset phrase to "Reset_Progress" avoiding confusions </p></article>
+      <article class="molecule-card update-entry"><p>Version 2.0.1</p><h2>Bug Fix to Virtual Lab Sandbox<span class="update-badge">LATEST</span><span class="update-badge">MINOR UPDATE</span></h2><p>Fixed the Virtual Sandbox due to limited "Mix Predictions" and improved the Site Guide. </p></article>
+      <article class="molecule-card update-entry"><p>Version 2.0.0</p><h2>UI Overhaul and Added 5 New Tools<span class="update-badge">MAJOR UPDATE</span></h2><p>Redesigned the entire site to glassmorphic design, added 5 new themes, and added 2 New tools for Stoichiometry, added a Acids, bases & pH and Solutions & solubility section, with a interactive virtual sandbox (beta 1). Improved Chema AI (Beta 4), and added a streak to learning path. If you want to save your progress accross platforms, theres now a feature where you can copy a unique code and paste it into your other devices, which will load EVERY progress and setting you had on the previous device. Updated the reset phrase to "Reset_Progress" avoiding confusions </p></article>
       <article class="molecule-card update-entry"><p>Version 1.5.5</p><h2>Anion Valance fix<span class="update-badge">MINOR UPDATE</span></h2><p>Fixed a bug where Hydride ion (H⁻ anion-ion) had 8 valance electrons instead of 2</p></article>
       <article class="molecule-card update-entry"><p>Version 1.5.4</p><h2>Moved Socials<span class="update-badge">MINOR UPDATE</span></h2><p>Moved Socials To the sidebar, and added a Youtube Page (Yes we have a Youtube Channel now!)</p></article>
       <article class="molecule-card update-entry"><p>Version 1.5.3</p><h2>Polished Flashcard Count and Bug Fixes<span class="update-badge">MINOR UPDATE</span></h2><p>Improved the flashcard count display and fixed several bugs, like spectrum confusion for Elements 104-118, Periodic Table dissappearing all of a sudden, and dropdowns not working.</p></article>
@@ -7203,9 +7224,13 @@
       "AgI":"A yellow silver iodide precipitate is predicted."
     };
     const virtualLabExperiments=[
-      {id:"silver-chloride",goal:"Make a white precipitate",solutions:["silver-nitrate","sodium-chloride"]},
-      {id:"calcium-carbonate",goal:"Make a cloudy precipitate",solutions:["calcium-chloride","sodium-carbonate"]},
-      {id:"copper-hydroxide",goal:"Make a blue precipitate",solutions:["copper-sulfate","sodium-hydroxide"]}
+      {id:"silver-chloride",goal:"Make a white precipitate",reactants:["solution:silver-nitrate","solution:sodium-chloride"]},
+      {id:"calcium-carbonate",goal:"Make a cloudy precipitate",reactants:["solution:calcium-chloride","solution:sodium-carbonate"]},
+      {id:"copper-hydroxide",goal:"Make a blue precipitate",reactants:["solution:copper-sulfate","solution:sodium-hydroxide"]},
+      {id:"methane-combustion",goal:"Model fuel combustion",reactants:["element:O","compound:methane"]},
+      {id:"metal-displacement",goal:"Predict metal displacement",reactants:["element:Zn","solution:copper-sulfate"]},
+      {id:"halogen-displacement",goal:"Predict halogen displacement",reactants:["element:Cl","solution:potassium-iodide"]},
+      {id:"metal-water",goal:"Predict a metal + water reaction",reactants:["element:Na","compound:water"]}
     ];
     const virtualLabCompoundIons={
       "sodium-chloride-solid":["Na+","Cl-"],
@@ -7235,6 +7260,26 @@
         equation:"2 Mg(s) + O₂(g) → 2 MgO(s)",
         observation:"A balanced reaction model is available for magnesium and oxygen.",
         explanation:"This is a conceptual equation using the common elemental forms. Real reactions depend on conditions not represented in this simulation."
+      },
+      "H|N":{
+        equation:"N₂(g) + 3 H₂(g) → 2 NH₃(g)",
+        observation:"Ammonia is predicted from nitrogen and hydrogen.",
+        explanation:"This equation models ammonia synthesis. The industrial reaction uses a catalyst and controlled pressure and temperature, which are not represented here."
+      },
+      "H|Cl":{
+        equation:"H₂(g) + Cl₂(g) → 2 HCl(g)",
+        observation:"Hydrogen chloride is predicted from hydrogen and chlorine.",
+        explanation:"This is a balanced conceptual model using the common elemental forms. Reaction conditions are not represented in this simulation."
+      },
+      "Al|O":{
+        equation:"4 Al(s) + 3 O₂(g) → 2 Al₂O₃(s)",
+        observation:"Aluminum oxide is predicted from aluminum and oxygen.",
+        explanation:"This is a balanced conceptual model using the common elemental forms. Reaction conditions are not represented in this simulation."
+      },
+      "Fe|O":{
+        equation:"4 Fe(s) + 3 O₂(g) → 2 Fe₂O₃(s)",
+        observation:"Iron(III) oxide is predicted from iron and oxygen.",
+        explanation:"This is a simplified oxide model; real corrosion can involve hydrated products and depends on conditions."
       }
     };
     const virtualLabCompoundReactions={
@@ -7242,6 +7287,16 @@
         equation:"CH₃COOH(aq) + NaHCO₃(s) → CH₃COONa(aq) + CO₂(g) + H₂O(l)",
         observation:"Bubbles of carbon dioxide are predicted.",
         explanation:"Acetic acid reacts with bicarbonate to form sodium acetate, carbon dioxide, and water in this simplified model."
+      },
+      "ammonia|hydrogen-chloride":{
+        equation:"NH₃(g) + HCl(g) → NH₄Cl(s)",
+        observation:"Solid ammonium chloride is predicted to form.",
+        explanation:"Ammonia accepts a proton from hydrogen chloride, forming ammonium and chloride ions that make solid ammonium chloride."
+      },
+      "hydrogen|nitrogen":{
+        equation:"N₂(g) + 3 H₂(g) → 2 NH₃(g)",
+        observation:"Ammonia is predicted from nitrogen and hydrogen.",
+        explanation:"This equation models ammonia synthesis. The industrial reaction uses a catalyst and controlled pressure and temperature, which are not represented here."
       }
     };
     let refreshVirtualLab=()=>{};
@@ -7279,11 +7334,12 @@
       const vesselPrecipitate=document.getElementById("virtualVesselPrecipitate");
       const vesselMaterials=document.getElementById("virtualVesselMaterials");
       const vesselCaption=document.getElementById("virtualVesselCaption");
-      const mixButton=document.getElementById("virtualMixButton");
+      const predictButton=document.getElementById("virtualPredictButton");
       const status=document.getElementById("virtualLabStatus");
       const resultPanel=document.getElementById("virtualLabResult");
       const observation=document.getElementById("virtualLabObservation");
       const explanation=document.getElementById("virtualLabExplanation");
+      const netEquationBlock=document.getElementById("virtualLabNetEquationBlock");
       const equation=document.getElementById("virtualLabEquation");
       const netEquation=document.getElementById("virtualLabNetEquation");
       const template=(source,values)=>Object.entries(values).reduce(
@@ -7340,23 +7396,168 @@
         }).join(" + ");
         return `${formatSide(reactantText,false)} → ${formatSide(productText,true)}`;
       };
+      const renderEquationWithExplicitPhases=(balanced,reactantPhases,productPhases)=>{
+        const [reactantText,productText]=balanced.split(" → ");
+        const formatSide=(side,phases)=>side.split(" + ").map(term=>{
+          const match=term.match(/^(\d+)?(.*)$/);
+          const coefficient=match[1]||"";
+          const formula=match[2];
+          return `${coefficient}${formula}(${phases[formula]||"aq"})`;
+        }).join(" + ");
+        return `${formatSide(reactantText,reactantPhases)} → ${formatSide(productText,productPhases)}`;
+      };
+      const createCombustionPrediction=fuel=>{
+        const substance=virtualLabSubstances.find(item=>item.id===fuel.id);
+        if(substance?.type!=="Molecular compound")return null;
+        const atoms=parseChemicalFormula(fuel.formula);
+        if(!atoms.C||!atoms.H)return null;
+        const balanced=balanceChemicalEquation(`${fuel.formula} + O₂ -> CO₂ + H₂O`);
+        const state={Gas:"g",Liquid:"l",Solid:"s"}[substance.state];
+        return {
+          kind:"mixed-reaction",
+          equation:renderEquationWithExplicitPhases(
+            balanced,
+            {[fuel.formula]:state,"O₂":"g"},
+            {"CO₂":"g","H₂O":"g"}
+          ),
+          observation:"Complete combustion of {name} is predicted.",
+          explanation:"This model assumes complete combustion. Ignition, oxygen supply, and other reaction conditions are not represented in this simulation.",
+          values:{name:fuel.name},
+          netEquation:"Not modeled as a net ionic equation."
+        };
+      };
+      const elementalSymbol=reactant=>{
+        if(reactant.kind==="element")return reactant.id;
+        if(reactant.kind!=="compound")return null;
+        const substance=virtualLabSubstances.find(item=>item.id===reactant.id);
+        if(substance?.type!=="Elemental molecule")return null;
+        const symbols=Object.keys(parseChemicalFormula(reactant.formula));
+        return symbols.length===1?symbols[0]:null;
+      };
+      const predictElementalMoleculePair=(first,second)=>{
+        const firstSymbol=elementalSymbol(first);
+        const secondSymbol=elementalSymbol(second);
+        if(!firstSymbol||!secondSymbol)return null;
+        const reaction=virtualLabElementReactions[[firstSymbol,secondSymbol].sort().join("|")];
+        return reaction?{...reaction,kind:"element-reaction",netEquation:"Not modeled as a net ionic equation."}:null;
+      };
+      const predictCompoundPair=(first,second)=>{
+        const elementalReaction=predictElementalMoleculePair(first,second);
+        if(elementalReaction)return elementalReaction;
+        const firstSubstance=virtualLabSubstances.find(item=>item.id===first.id);
+        const secondSubstance=virtualLabSubstances.find(item=>item.id===second.id);
+        const oxygenFuel=firstSubstance?.id==="oxygen"?second:first;
+        const fuelSubstance=virtualLabSubstances.find(item=>item.id===oxygenFuel.id);
+        if((firstSubstance?.id==="oxygen"||secondSubstance?.id==="oxygen")
+          &&fuelSubstance?.type==="Molecular compound")return createCombustionPrediction(oxygenFuel);
+        return null;
+      };
+      const predictElementPairWithCompound=(element,other)=>{
+        if(other.kind==="compound") {
+          const substance=virtualLabSubstances.find(item=>item.id===other.id);
+          const elementalReaction=predictElementalMoleculePair(element,other);
+          if(elementalReaction)return elementalReaction;
+          if(element.id==="O"&&substance?.type==="Molecular compound")return createCombustionPrediction(other);
+          if(other.id==="water") {
+            const waterReactiveMetals={Li:"Li+",K:"K+",Na:"Na+",Ca:"Ca2+"};
+            const metalCation=ionCatalog.find(ion=>ion.id===waterReactiveMetals[element.id]);
+            const hydroxide=ionCatalog.find(ion=>ion.id==="OH-");
+            if(metalCation&&hydroxide) {
+              const metalHydroxide=solutionCompoundFormula(metalCation,hydroxide);
+              const balanced=balanceChemicalEquation(`${element.id} + H₂O -> ${metalHydroxide} + H₂`);
+              return {
+                kind:"mixed-reaction",
+                equation:renderEquationWithExplicitPhases(
+                  balanced,
+                  {[element.id]:"s","H₂O":"l"},
+                  {[metalHydroxide]:"aq","H₂":"g"}
+                ),
+                observation:"Hydrogen gas and a metal hydroxide are predicted.",
+                explanation:"This simplified classroom model predicts the reaction of a reactive metal with water; reaction speed and conditions are not represented.",
+                netEquation:"Not modeled as a net ionic equation."
+              };
+            }
+          }
+          return null;
+        }
+        if(other.kind!=="solution")return null;
+
+        const activitySeries=["Li","K","Ba","Ca","Na","Mg","Al","Mn","Zn","Cr","Fe","Co","Ni","Sn","Pb","H","Cu","Hg","Ag","Pt","Au"];
+        const supportedDisplacementMetals=new Set(["Mg","Al","Zn","Fe","Ni","Sn","Pb","Cu","Ag"]);
+        const cationElements=Object.keys(other.cation.atoms);
+        const elementIonIds={
+          Li:"Li+",K:"K+",Ba:"Ba2+",Ca:"Ca2+",Na:"Na+",Mg:"Mg2+",Al:"Al3+",
+          Zn:"Zn2+",Fe:"Fe2+",Ni:"Ni2+",Sn:"Sn2+",Pb:"Pb2+",Cu:"Cu2+",Ag:"Ag+"
+        };
+        if(cationElements.length===1&&supportedDisplacementMetals.has(element.id)&&activitySeries.includes(cationElements[0])) {
+          const newIonId=elementIonIds[element.id];
+          const newCation=ionCatalog.find(ion=>ion.id===newIonId);
+          if(newCation&&activitySeries.indexOf(element.id)<activitySeries.indexOf(cationElements[0])) {
+            const productSalt=solutionCompoundFormula(newCation,other.anion);
+            const balanced=balanceChemicalEquation(`${element.id} + ${other.formula} -> ${productSalt} + ${cationElements[0]}`);
+            const productPhase=solutionIonSolubility(newCation,other.anion)?"aq":"s";
+            return {
+              kind:"mixed-reaction",
+              equation:renderEquationWithExplicitPhases(
+                balanced,
+                {[element.id]:"s",[other.formula]:"aq"},
+                {[productSalt]:productPhase,[cationElements[0]]:"s"}
+              ),
+              observation:"A single-replacement reaction is predicted.",
+              explanation:"The solid metal is higher in the activity series than the dissolved metal ion, so it can displace that metal in this classroom model.",
+              netEquation:"Not modeled as a net ionic equation."
+            };
+          }
+        }
+
+        const halogenSeries=["F","Cl","Br","I"];
+        const halideIds={F:"F-",Cl:"Cl-",Br:"Br-",I:"I-"};
+        const displacedHalogen=halogenSeries.find(symbol=>other.anion.id===halideIds[symbol]);
+        const replacementHalide=ionCatalog.find(ion=>ion.id===halideIds[element.id]);
+        if(halogenSeries.includes(element.id)&&displacedHalogen&&replacementHalide
+          &&halogenSeries.indexOf(element.id)<halogenSeries.indexOf(displacedHalogen)) {
+          const productSalt=solutionCompoundFormula(other.cation,replacementHalide);
+          const elementFormula=`${element.id}₂`;
+          const displacedFormula=`${displacedHalogen}₂`;
+          const balanced=balanceChemicalEquation(`${elementFormula} + ${other.formula} -> ${productSalt} + ${displacedFormula}`);
+          const productPhase=solutionIonSolubility(other.cation,replacementHalide)?"aq":"s";
+          return {
+            kind:"mixed-reaction",
+            equation:renderEquationWithExplicitPhases(
+              balanced,
+              {[elementFormula]:"g",[other.formula]:"aq"},
+              {[productSalt]:productPhase,[displacedFormula]:"g"}
+            ),
+            observation:"A single-replacement reaction is predicted.",
+            explanation:"The added halogen is more reactive than the dissolved halide, so it displaces that halogen in this classroom model.",
+            netEquation:"Not modeled as a net ionic equation."
+          };
+        }
+        return null;
+      };
       const renderResult=()=>{
-        if(!lastVirtualResult) {
+        if(!lastVirtualResult||lastVirtualResult.kind==="unsupported") {
           resultPanel.hidden=true;
           observation.textContent="";
           explanation.textContent="";
           equation.textContent="";
           netEquation.textContent="";
+          netEquationBlock.hidden=true;
           vesselPrecipitate.style.height="0";
+          if(lastVirtualResult?.kind==="unsupported") {
+            status.textContent=translateValue("This pair is not covered yet. Try O₂ with a fuel, H₂ with N₂, a reactive metal with water or an ionic solution, or a more-reactive halogen with a halide solution.");
+            status.dataset.state="";
+          }
           return;
         }
         resultPanel.hidden=false;
+        netEquationBlock.hidden=!["precipitate","no-precipitate","no-net"].includes(lastVirtualResult.kind);
         observation.textContent=template(lastVirtualResult.observation,lastVirtualResult.values||{});
         explanation.textContent=template(lastVirtualResult.explanation,lastVirtualResult.values||{});
         equation.textContent=lastVirtualResult.kind==="no-net"
           ?`${lastVirtualResult.reactants} → ${translateValue("no net reaction")}`
-          :lastVirtualResult.equation||translateValue("No prediction is available for this reactant pair.");
-        netEquation.textContent=translateValue(lastVirtualResult.netEquation);
+          :lastVirtualResult.equation||"";
+        netEquation.textContent=lastVirtualResult.netEquation?translateValue(lastVirtualResult.netEquation):"";
         if(lastVirtualResult.kind==="precipitate") {
           status.textContent=template("Predicted precipitate: {formula}(s).",{formula:lastVirtualResult.formulas.join(", ")});
           status.dataset.state="success";
@@ -7365,10 +7566,6 @@
         } else if(lastVirtualResult.kind==="no-precipitate") {
           status.textContent=translateValue("No precipitate predicted; all exchanged products remain dissolved.");
           status.dataset.state="success";
-          vesselPrecipitate.style.height="0";
-        } else if(lastVirtualResult.kind==="unsupported") {
-          status.textContent=translateValue("No reaction rule is defined for this reactant pair.");
-          status.dataset.state="";
           vesselPrecipitate.style.height="0";
         } else if(lastVirtualResult.kind==="no-net") {
           status.textContent=translateValue("No new ion combinations formed; no net reaction is modeled.");
@@ -7564,7 +7761,7 @@
         document.querySelectorAll("[data-virtual-vessel]").forEach(button=>{
           button.setAttribute("aria-pressed",String(button.dataset.virtualVessel===selectedVessel));
         });
-        mixButton.disabled=selectedReactants.length!==2;
+        predictButton.disabled=selectedReactants.length!==2;
         const vesselNames={beaker:"Beaker","test-tube":"Test tube",flask:"Flask"};
         const vesselName=translateValue(vesselNames[selectedVessel]);
         const contentNames=reactants.map(reactant=>reactant.formula).join(", ");
@@ -7614,46 +7811,52 @@
         };
         renderVirtualLab();
       };
-      const mixReactants=()=>{
+      const showUnsupportedPrediction=()=>{
+        lastVirtualResult={kind:"unsupported"};
+        virtualStatus={message:"This pair is not covered yet. Try O₂ with a fuel, H₂ with N₂, a reactive metal with water or an ionic solution, or a more-reactive halogen with a halide solution.",state:""};
+        renderVirtualLab();
+      };
+      const predictReactants=()=>{
         if(selectedReactants.length!==2) {
-          setStatus("Add two reactants before mixing.","error");
+          setStatus("Add two reactants before predicting.","error");
           return;
         }
         const [first,second]=selectedReactants.map(getVirtualReactant);
         if(!first||!second)throw new Error("The virtual vessel contains an unknown reactant.");
         try {
+          if(first.kind==="element"||second.kind==="element") {
+            const element=first.kind==="element"?first:second;
+            const other=element===first?second:first;
+            const reaction=predictElementPairWithCompound(element,other);
+            if(reaction) {
+              lastVirtualResult=reaction;
+              virtualStatus={message:"Reaction prediction complete.",state:"success"};
+              renderVirtualLab();
+              return;
+            }
+          }
           if(first.kind==="element"&&second.kind==="element") {
             const reaction=virtualLabElementReactions[[first.id,second.id].sort().join("|")];
-            lastVirtualResult=reaction
-              ?{...reaction,kind:"element-reaction",netEquation:"Not modeled as a net ionic equation."}
-              :{
-                kind:"unsupported",
-                netEquation:"No reaction rule is defined for this reactant pair.",
-                observation:"No reaction prediction is available for this element pair.",
-                explanation:"This sandbox currently includes reaction models for selected element pairs only."
-              };
-            virtualStatus={message:reaction?"Mixing complete.":"No reaction rule is defined for this reactant pair.",state:reaction?"success":""};
+            if(!reaction) {
+              showUnsupportedPrediction();
+              return;
+            }
+            lastVirtualResult={...reaction,kind:"element-reaction",netEquation:"Not modeled as a net ionic equation."};
+            virtualStatus={message:"Reaction prediction complete.",state:"success"};
             renderVirtualLab();
             return;
           }
           if(first.kind==="compound"&&second.kind==="compound") {
-            const reaction=virtualLabCompoundReactions[[first.id,second.id].sort().join("|")];
+            const reaction=virtualLabCompoundReactions[[first.id,second.id].sort().join("|")]||predictCompoundPair(first,second);
             if(reaction) {
-              lastVirtualResult={...reaction,kind:"molecular-reaction",netEquation:"Not modeled as a net ionic equation."};
-              virtualStatus={message:"Mixing complete.",state:"success"};
+              lastVirtualResult={...reaction,kind:reaction.kind||"molecular-reaction",netEquation:reaction.netEquation||"Not modeled as a net ionic equation."};
+              virtualStatus={message:"Reaction prediction complete.",state:"success"};
               renderVirtualLab();
               return;
             }
           }
           if(!first.cation||!first.anion||!second.cation||!second.anion) {
-            lastVirtualResult={
-              kind:"unsupported",
-              netEquation:"No ionic equation is available for this pair.",
-              observation:"No reaction prediction is available for this reactant pair.",
-              explanation:"This sandbox predicts precipitation for supported aqueous ionic compounds and includes a few selected element and molecular reactions."
-            };
-            virtualStatus={message:"No reaction rule is defined for this reactant pair.",state:""};
-            renderVirtualLab();
+            showUnsupportedPrediction();
             return;
           }
           const reactant1=solutionCompoundFormula(first.cation,first.anion);
@@ -7708,7 +7911,7 @@
               explanation:"The exchanged products are classified as soluble in water, so all ions remain in solution and there is no net ionic reaction."
             };
           }
-          virtualStatus={message:"Mixing complete.",state:"success"};
+          virtualStatus={message:"Reaction prediction complete.",state:"success"};
           renderVirtualLab();
         } catch(error) {
           if(!(error instanceof Error))throw error;
@@ -7808,11 +8011,11 @@
         if(!button)return;
         const experiment=virtualLabExperiments.find(item=>item.id===button.dataset.labPreset);
         if(!experiment)throw new Error(`Unknown virtual experiment preset: ${button.dataset.labPreset}`);
-        selectedReactants=experiment.solutions.map(id=>`solution:${id}`);
+        selectedReactants=[...experiment.reactants];
         lastLoadedExperiment=experiment.id;
         lastVirtualResult=null;
         virtualStatus={
-          message:"Loaded the {goal} experiment. Predict the result, then mix.",
+          message:"Loaded the {goal} experiment. Predict the result for this pair.",
           state:"",
           values:{goal:translateValue(experiment.goal)}
         };
@@ -7837,7 +8040,7 @@
         benchDropzone.dataset.dragover="false";
         addReactant(event.dataTransfer.getData("text/plain"));
       });
-      mixButton.addEventListener("click",mixReactants);
+      predictButton.addEventListener("click",predictReactants);
       benchContents.addEventListener("click",event=>{
         const button=event.target.closest("[data-remove-bench-reactant]");
         if(!button)return;
@@ -12384,6 +12587,7 @@
       {tab:"lab",target:"#labPage .lab-alert",title:"Get familiar with the science lab",description:"Review safety reminders and browse common equipment before starting a lab activity. Always follow your instructor’s directions."},
       {tab:"properties",target:"#propertiesPage .chem-interactive",title:"Explore material properties",description:"Compare physical and chemical properties, then try the quick activity to practice identifying properties and changes."},
       {tab:"reactions",target:"#reactionsPage .equation-balancer",title:"Balance a chemical equation",description:"Enter formulas with + between substances and an arrow between sides. Try an example, then balance it to see the smallest whole-number coefficients."},
+      {tab:"virtualLab",target:"#virtualLabPage .virtual-bench-panel",title:"Predict reactions in the virtual lab",description:"Choose two reactants and predict whether they react. Explore balanced equations and observations for supported pairs."},
       {tab:"studyLessons",target:"#studyLessonsPage .study-lesson-grid",title:"Learn at your own pace",description:"Browse the topic lessons for key rules and examples. Choose Practice this topic when you’re ready to check your understanding."},
       {tab:"chemai",target:"#chemaiPage .chema-layout",title:"Meet your study buddy",description:"Ask Chema a chemistry question or choose a suggested prompt for an explanation based on this guide."}
     ];
@@ -17357,6 +17561,30 @@
       "Virtual lab":"Laboratorio virtual",
       "Virtual lab sandbox":"Laboratorio virtual",
       "Virtual lab activities":"Actividades del laboratorio virtual",
+      "Choose two reactants, then predict the products and whether a visible change is expected. Supported pairs show a balanced equation and a clear explanation.":"Elige dos reactivos y predice los productos y si se espera un cambio visible. Los pares compatibles muestran una ecuación balanceada y una explicación clara.",
+      "Select two samples to check the pair. The sandbox predicts supported ionic, element, and molecular reactions.":"Selecciona dos muestras para consultar el par. El entorno predice algunas reacciones iónicas, elementales y moleculares.",
+      "Predict reaction":"Predecir reacción",
+      "Predicted result":"Resultado previsto",
+      "Predict reactions in the virtual lab":"Predice reacciones en el laboratorio virtual",
+      "Choose two reactants and predict whether they react. Explore balanced equations and observations for supported pairs.":"Elige dos reactivos y predice si reaccionan. Explora ecuaciones balanceadas y observaciones para los pares compatibles.",
+      "Add two reactants before predicting.":"Añade dos reactivos antes de predecir.",
+      "This pair is not covered yet. Try O₂ with a fuel, H₂ with N₂, a reactive metal with water or an ionic solution, or a more-reactive halogen with a halide solution.":"Este par aún no está cubierto. Prueba O₂ con un combustible, H₂ con N₂, un metal reactivo con agua o una disolución iónica, o un halógeno más reactivo con una disolución de haluro.",
+      "Complete combustion of {name} is predicted.":"Se predice la combustión completa de {name}.",
+      "This model assumes complete combustion. Ignition, oxygen supply, and other reaction conditions are not represented in this simulation.":"Este modelo supone una combustión completa. La ignición, el suministro de oxígeno y otras condiciones de reacción no se representan en esta simulación.",
+      "A single-replacement reaction is predicted.":"Se predice una reacción de sustitución simple.",
+      "The solid metal is higher in the activity series than the dissolved metal ion, so it can displace that metal in this classroom model.":"En la serie de actividad, el metal sólido está por encima del ion metálico disuelto, por lo que puede desplazarlo en este modelo educativo.",
+      "The added halogen is more reactive than the dissolved halide, so it displaces that halogen in this classroom model.":"El halógeno añadido es más reactivo que el haluro disuelto, por lo que lo desplaza en este modelo educativo.",
+      "Solid ammonium chloride is predicted to form.":"Se predice la formación de cloruro de amonio sólido.",
+      "Ammonia accepts a proton from hydrogen chloride, forming ammonium and chloride ions that make solid ammonium chloride.":"El amoníaco acepta un protón del cloruro de hidrógeno y forma iones amonio y cloruro, que producen cloruro de amonio sólido.",
+      "Ammonia is predicted from nitrogen and hydrogen.":"Se predice la formación de amoníaco a partir de nitrógeno e hidrógeno.",
+      "This equation models ammonia synthesis. The industrial reaction uses a catalyst and controlled pressure and temperature, which are not represented here.":"Esta ecuación representa la síntesis de amoníaco. La reacción industrial usa un catalizador y presión y temperatura controladas, que no se representan aquí.",
+      "Hydrogen chloride is predicted from hydrogen and chlorine.":"Se predice la formación de cloruro de hidrógeno a partir de hidrógeno y cloro.",
+      "This is a balanced conceptual model using the common elemental forms. Reaction conditions are not represented in this simulation.":"Este es un modelo conceptual balanceado que usa las formas elementales comunes. Esta simulación no representa las condiciones de reacción.",
+      "Aluminum oxide is predicted from aluminum and oxygen.":"Se predice la formación de óxido de aluminio a partir de aluminio y oxígeno.",
+      "Iron(III) oxide is predicted from iron and oxygen.":"Se predice la formación de óxido de hierro(III) a partir de hierro y oxígeno.",
+      "This is a simplified oxide model; real corrosion can involve hydrated products and depends on conditions.":"Este es un modelo simplificado de óxido; la corrosión real puede formar productos hidratados y depende de las condiciones.",
+      "Hydrogen gas and a metal hydroxide are predicted.":"Se predicen hidrógeno gaseoso y un hidróxido metálico.",
+      "This simplified classroom model predicts the reaction of a reactive metal with water; reaction speed and conditions are not represented.":"Este modelo escolar simplificado predice la reacción de un metal reactivo con agua; no representa la velocidad ni las condiciones de la reacción.",
       "Explore element and compound samples, then drag reactants into the workbench to mix and inspect supported reaction predictions.":"Explora muestras de elementos y compuestos; arrastra los reactivos a la mesa para mezclarlos y consultar las predicciones disponibles.",
       "Browse all 118 elements. Search by name or symbol to inspect and collect a virtual sample.":"Explora los 118 elementos. Busca por nombre o símbolo para consultar y recoger una muestra virtual.",
       "Search elements (e.g., Francium or Fr)":"Buscar elementos (por ejemplo, francio o Fr)",
@@ -17412,12 +17640,15 @@
       "Substance sample removed from the tray.":"Se quitó la muestra de sustancia de la bandeja.",
       "The molecule and compound tray is full; remove a sample before adding another.":"La bandeja de moléculas y compuestos está llena; quita una muestra antes de añadir otra.",
       "Guided experiments":"Experimentos guiados",
-      "Choose a goal to load two reactants, predict the result, then mix them.":"Elige un objetivo para cargar dos reactivos, predecir el resultado y mezclarlos.",
+      "Choose a goal to load a reactant pair, then predict the result.":"Elige un objetivo para cargar un par de reactivos y predecir el resultado.",
       "Make a white precipitate":"Forma un precipitado blanco",
       "Make a cloudy precipitate":"Forma un precipitado turbio",
       "Make a blue precipitate":"Forma un precipitado azul",
+      "Model fuel combustion":"Modela la combustión de un combustible",
+      "Predict metal displacement":"Predice el desplazamiento de un metal",
+      "Predict halogen displacement":"Predice el desplazamiento de un halógeno",
+      "Predict a metal + water reaction":"Predice la reacción de un metal con agua",
       "Guided virtual experiments":"Experimentos virtuales guiados",
-      "What happened?":"¿Qué ocurrió?",
       "Molecular equation":"Ecuación molecular",
       "Reaction equation":"Ecuación de reacción",
       "Net ionic equation":"Ecuación iónica neta",
@@ -17432,7 +17663,7 @@
       "No visible change is predicted.":"No se predice ningún cambio visible.",
       "The reactants and exchanged products contain the same ions, so there is no net ionic reaction.":"Los reactivos y los productos intercambiados contienen los mismos iones, así que no hay reacción iónica neta.",
       "No net ionic reaction.":"No hay reacción iónica neta.",
-      "Loaded the {goal} experiment. Predict the result, then mix.":"Se cargó el experimento «{goal}». Predice el resultado y luego mezcla.",
+      "Loaded the {goal} experiment. Predict the result for this pair.":"Se cargó el experimento «{goal}». Predice el resultado para este par.",
       "Choose glassware":"Elige material de laboratorio",
       "Explore elements":"Explora elementos",
       "Aqueous solutions":"Disoluciones acuosas",
@@ -17443,15 +17674,15 @@
       "Add sample to tray":"Añadir muestra a la bandeja",
       "Add selected to vessel":"Añadir selección al recipiente",
       "Element sample tray":"Bandeja de muestras de elementos",
-      "Click a solution or drag any sample to the vessel. Add two reactants to mix.":"Haz clic en una disolución o arrastra cualquier muestra al recipiente. Añade dos reactivos para mezclarlos.",
+      "Click a solution or drag any sample to the vessel. Add two reactants, then predict the reaction.":"Haz clic en una disolución o arrastra una muestra al recipiente. Añade dos reactivos y predice la reacción.",
       "Available virtual solutions":"Disoluciones virtuales disponibles",
       "Virtual workbench":"Mesa de laboratorio virtual",
       "Drop zone · interactive":"Zona para soltar · interactiva",
       "Virtual reaction vessel. Drag reactants here.":"Recipiente de reacción virtual. Arrastra los reactivos aquí.",
       "Empty virtual beaker":"Vaso de precipitados virtual vacío",
       "Reactants in the virtual vessel":"Reactivos en el recipiente virtual",
-      "Mix reactants":"Mezclar reactivos","Swirl contents":"Agitar el contenido","Clear bench":"Vaciar la mesa",
-      "Simulation only—no real materials or procedures. Precipitation uses classroom solubility rules; selected element and molecular reactions are conceptual models. Other combinations are not predicted, and reaction conditions are not modeled.":"Solo es una simulación: no utiliza materiales ni procedimientos reales. Los precipitados se predicen con reglas escolares de solubilidad; algunas reacciones de elementos y moléculas son modelos conceptuales. No se predicen otras combinaciones ni se modelan las condiciones de reacción.",
+      "Swirl contents":"Agitar el contenido","Clear bench":"Vaciar la mesa",
+      "Simulation only—no real materials or procedures. Precipitation uses classroom solubility rules; combustion and displacement predictions are simplified models. Other combinations are not covered, and reaction conditions are not modeled.":"Solo es una simulación: no utiliza materiales ni procedimientos reales. Los precipitados se predicen con reglas escolares de solubilidad; las predicciones de combustión y sustitución son modelos simplificados. No se incluyen otras combinaciones ni se modelan las condiciones de reacción.",
       "Silver nitrate solution":"Disolución de nitrato de plata","Sodium chloride solution":"Disolución de cloruro de sodio",
       "Calcium chloride solution":"Disolución de cloruro de calcio","Sodium carbonate solution":"Disolución de carbonato de sodio",
       "Copper(II) sulfate solution":"Disolución de sulfato de cobre(II)","Sodium hydroxide solution":"Disolución de hidróxido de sodio",
@@ -17476,15 +17707,8 @@
       "The selected solution is unavailable.":"La disolución seleccionada no está disponible.",
       "The vessel already contains two reactants. Clear the bench before adding another.":"El recipiente ya contiene dos reactivos. Vacía la mesa antes de añadir otro.",
       "The element tray is full; remove a sample before adding another.":"La bandeja de elementos está llena; quita una muestra antes de añadir otra.",
-      "Add two reactants before mixing.":"Añade dos reactivos antes de mezclarlos.",
       "The selected reactant is unavailable.":"El reactivo seleccionado no está disponible.",
-      "No prediction is available for this reactant pair.":"No hay una predicción disponible para este par de reactivos.",
-      "No reaction rule is defined for this reactant pair.":"No hay una regla de reacción definida para este par de reactivos.",
-      "No reaction prediction is available for this element pair.":"No hay una predicción de reacción disponible para este par de elementos.",
-      "No ionic equation is available for this pair.":"No hay una ecuación iónica disponible para este par.",
       "Not modeled as a net ionic equation.":"No se modela como ecuación iónica neta.",
-      "This sandbox currently includes reaction models for selected element pairs only.":"Este entorno solo incluye modelos de reacción para algunos pares de elementos.",
-      "This sandbox predicts precipitation for supported aqueous ionic compounds and includes a few selected element and molecular reactions.":"Este entorno predice precipitados para compuestos iónicos acuosos compatibles e incluye algunas reacciones seleccionadas de elementos y moléculas.",
       "Reaction prediction complete.":"Predicción de reacción completada.",
       "Reactant removed from the virtual vessel.":"Se quitó un reactivo del recipiente virtual.",
       "A balanced reaction model is available for hydrogen and oxygen.":"Hay un modelo de reacción balanceado para hidrógeno y oxígeno.",
@@ -17495,7 +17719,7 @@
       "Bubbles of carbon dioxide are predicted.":"Se predicen burbujas de dióxido de carbono.",
       "Acetic acid reacts with bicarbonate to form sodium acetate, carbon dioxide, and water in this simplified model.":"En este modelo simplificado, el ácido acético reacciona con bicarbonato para formar acetato de sodio, dióxido de carbono y agua.",
       "Selected {vessel} as the reaction vessel.":"Se seleccionó {vessel} como recipiente de reacción.",
-      "Mixing complete.":"Mezcla completada.","Swirled the virtual contents.":"Se agitó el contenido virtual.",
+      "Swirled the virtual contents.":"Se agitó el contenido virtual.",
       "The virtual bench is clear. Choose materials to begin.":"La mesa virtual está vacía. Elige materiales para comenzar.",
       "no net reaction":"sin reacción neta",
       "Acidic solution":"Solución ácida","Basic solution":"Solución básica","Neutral solution":"Solución neutra",
@@ -17574,6 +17798,30 @@
       "Virtual lab":"虚拟实验室",
       "Virtual lab sandbox":"虚拟实验室沙盒",
       "Virtual lab activities":"虚拟实验室活动",
+      "Choose two reactants, then predict the products and whether a visible change is expected. Supported pairs show a balanced equation and a clear explanation.":"选择两种反应物，预测产物以及是否会出现可见变化。受支持的组合会显示配平后的方程式和清晰说明。",
+      "Select two samples to check the pair. The sandbox predicts supported ionic, element, and molecular reactions.":"选择两种样品以查看反应物组合。沙盒可预测受支持的离子、元素和分子反应。",
+      "Predict reaction":"预测反应",
+      "Predicted result":"预测结果",
+      "Predict reactions in the virtual lab":"在虚拟实验室中预测反应",
+      "Choose two reactants and predict whether they react. Explore balanced equations and observations for supported pairs.":"选择两种反应物并预测它们是否会反应。查看受支持组合的配平方程式和现象说明。",
+      "Add two reactants before predicting.":"请先加入两种反应物再进行预测。",
+      "This pair is not covered yet. Try O₂ with a fuel, H₂ with N₂, a reactive metal with water or an ionic solution, or a more-reactive halogen with a halide solution.":"此组合目前尚未涵盖。可尝试 O₂ 与燃料、H₂ 与 N₂、活泼金属与水或离子溶液，或较活泼的卤素与卤化物溶液。",
+      "Complete combustion of {name} is predicted.":"预测 {name} 会完全燃烧。",
+      "This model assumes complete combustion. Ignition, oxygen supply, and other reaction conditions are not represented in this simulation.":"此模型假设完全燃烧。此模拟未表示点火、氧气供应及其他反应条件。",
+      "A single-replacement reaction is predicted.":"预测会发生单置换反应。",
+      "The solid metal is higher in the activity series than the dissolved metal ion, so it can displace that metal in this classroom model.":"在此课堂模型中，固态金属在活动性顺序中高于溶解的金属离子，因此可以置换该金属。",
+      "The added halogen is more reactive than the dissolved halide, so it displaces that halogen in this classroom model.":"在此课堂模型中，加入的卤素比溶解的卤离子更活泼，因此会置换该卤素。",
+      "Solid ammonium chloride is predicted to form.":"预测会形成固态氯化铵。",
+      "Ammonia accepts a proton from hydrogen chloride, forming ammonium and chloride ions that make solid ammonium chloride.":"氨接受氯化氢提供的质子，形成铵离子和氯离子，并生成固态氯化铵。",
+      "Ammonia is predicted from nitrogen and hydrogen.":"预测氮和氢会生成氨。",
+      "This equation models ammonia synthesis. The industrial reaction uses a catalyst and controlled pressure and temperature, which are not represented here.":"此方程表示氨合成。工业反应需要催化剂及受控的压力和温度，此处未作模拟。",
+      "Hydrogen chloride is predicted from hydrogen and chlorine.":"预测氢和氯会生成氯化氢。",
+      "This is a balanced conceptual model using the common elemental forms. Reaction conditions are not represented in this simulation.":"这是使用常见元素形态的配平概念模型。此模拟未表示反应条件。",
+      "Aluminum oxide is predicted from aluminum and oxygen.":"预测铝和氧会生成氧化铝。",
+      "Iron(III) oxide is predicted from iron and oxygen.":"预测铁和氧会生成氧化铁(III)。",
+      "This is a simplified oxide model; real corrosion can involve hydrated products and depends on conditions.":"这是简化的氧化物模型；实际腐蚀可能涉及水合产物，并取决于具体条件。",
+      "Hydrogen gas and a metal hydroxide are predicted.":"预测会生成氢气和金属氢氧化物。",
+      "This simplified classroom model predicts the reaction of a reactive metal with water; reaction speed and conditions are not represented.":"此简化课堂模型预测活泼金属与水的反应；未模拟反应速度和条件。",
       "Explore element and compound samples, then drag reactants into the workbench to mix and inspect supported reaction predictions.":"探索元素和化合物样品，然后将反应物拖入实验台混合并查看支持的反应预测。",
       "Browse all 118 elements. Search by name or symbol to inspect and collect a virtual sample.":"浏览全部 118 种元素。按名称或元素符号搜索，以查看并收集虚拟样品。",
       "Search elements (e.g., Francium or Fr)":"搜索元素（例如，Fr 钫）",
@@ -17629,12 +17877,15 @@
       "Substance sample removed from the tray.":"已从托盘中移除物质样品。",
       "The molecule and compound tray is full; remove a sample before adding another.":"分子和化合物托盘已满，请先移除一个样品再添加。",
       "Guided experiments":"引导实验",
-      "Choose a goal to load two reactants, predict the result, then mix them.":"选择一个目标以加载两种反应物，预测结果，然后进行混合。",
+      "Choose a goal to load a reactant pair, then predict the result.":"选择一个目标以加载一对反应物，然后预测结果。",
       "Make a white precipitate":"生成白色沉淀",
       "Make a cloudy precipitate":"生成浑浊沉淀",
       "Make a blue precipitate":"生成蓝色沉淀",
+      "Model fuel combustion":"模拟燃料燃烧",
+      "Predict metal displacement":"预测金属置换反应",
+      "Predict halogen displacement":"预测卤素置换反应",
+      "Predict a metal + water reaction":"预测金属与水的反应",
       "Guided virtual experiments":"虚拟引导实验",
-      "What happened?":"发生了什么？",
       "Molecular equation":"分子方程式",
       "Reaction equation":"反应方程式",
       "Net ionic equation":"净离子方程式",
@@ -17649,7 +17900,7 @@
       "No visible change is predicted.":"预测不会出现可见变化。",
       "The reactants and exchanged products contain the same ions, so there is no net ionic reaction.":"反应物和交换后的产物含有相同的离子，因此没有净离子反应。",
       "No net ionic reaction.":"没有净离子反应。",
-      "Loaded the {goal} experiment. Predict the result, then mix.":"已加载“{goal}”实验。先预测结果，再进行混合。",
+      "Loaded the {goal} experiment. Predict the result for this pair.":"已加载“{goal}”实验。预测这对反应物的结果。",
       "Choose glassware":"选择玻璃仪器",
       "Explore elements":"探索元素",
       "Aqueous solutions":"水溶液",
@@ -17660,15 +17911,15 @@
       "Add sample to tray":"将样品加入托盘",
       "Add selected to vessel":"将所选物质加入容器",
       "Element sample tray":"元素样品托盘",
-      "Click a solution or drag any sample to the vessel. Add two reactants to mix.":"点击溶液或将任意样品拖入容器。加入两种反应物即可混合。",
+      "Click a solution or drag any sample to the vessel. Add two reactants, then predict the reaction.":"点击溶液或将样品拖入容器。加入两种反应物，然后预测反应。",
       "Available virtual solutions":"可选虚拟溶液",
       "Virtual workbench":"虚拟实验台",
       "Drop zone · interactive":"交互式放置区",
       "Virtual reaction vessel. Drag reactants here.":"虚拟反应容器。将反应物拖到此处。",
       "Empty virtual beaker":"虚拟烧杯为空",
       "Reactants in the virtual vessel":"虚拟容器中的反应物",
-      "Mix reactants":"混合反应物","Swirl contents":"摇匀内容物","Clear bench":"清空实验台",
-      "Simulation only—no real materials or procedures. Precipitation uses classroom solubility rules; selected element and molecular reactions are conceptual models. Other combinations are not predicted, and reaction conditions are not modeled.":"仅为模拟，不涉及真实材料或实验操作。沉淀预测采用课堂溶解性规则；部分元素和分子反应为概念模型。其他组合不会进行预测，反应条件也未纳入模型。",
+      "Swirl contents":"摇匀内容物","Clear bench":"清空实验台",
+      "Simulation only—no real materials or procedures. Precipitation uses classroom solubility rules; combustion and displacement predictions are simplified models. Other combinations are not covered, and reaction conditions are not modeled.":"仅为模拟，不涉及真实材料或实验操作。沉淀预测采用课堂溶解性规则；燃烧和置换反应预测为简化模型。未涵盖其他组合，也未模拟反应条件。",
       "Silver nitrate solution":"硝酸银溶液","Sodium chloride solution":"氯化钠溶液",
       "Calcium chloride solution":"氯化钙溶液","Sodium carbonate solution":"碳酸钠溶液",
       "Copper(II) sulfate solution":"硫酸铜(II)溶液","Sodium hydroxide solution":"氢氧化钠溶液",
@@ -17693,15 +17944,8 @@
       "The selected solution is unavailable.":"所选溶液不可用。",
       "The vessel already contains two reactants. Clear the bench before adding another.":"容器中已有两种反应物。请先清空实验台再添加其他反应物。",
       "The element tray is full; remove a sample before adding another.":"元素托盘已满，请先移除一个样品再添加。",
-      "Add two reactants before mixing.":"请先加入两种反应物再进行混合。",
       "The selected reactant is unavailable.":"所选反应物不可用。",
-      "No prediction is available for this reactant pair.":"无法预测这对反应物。",
-      "No reaction rule is defined for this reactant pair.":"没有为这对反应物定义反应规则。",
-      "No reaction prediction is available for this element pair.":"无法预测这对元素的反应。",
-      "No ionic equation is available for this pair.":"这对物质没有可用的离子方程式。",
       "Not modeled as a net ionic equation.":"未建模为净离子方程式。",
-      "This sandbox currently includes reaction models for selected element pairs only.":"此沙盒目前仅包含部分元素组合的反应模型。",
-      "This sandbox predicts precipitation for supported aqueous ionic compounds and includes a few selected element and molecular reactions.":"此沙盒可预测受支持的离子水溶液沉淀，并包含少数元素和分子反应模型。",
       "Reaction prediction complete.":"反应预测完成。",
       "Reactant removed from the virtual vessel.":"已从虚拟容器中移除反应物。",
       "A balanced reaction model is available for hydrogen and oxygen.":"氢和氧有可用的平衡反应模型。",
@@ -17712,7 +17956,7 @@
       "Bubbles of carbon dioxide are predicted.":"预测会产生二氧化碳气泡。",
       "Acetic acid reacts with bicarbonate to form sodium acetate, carbon dioxide, and water in this simplified model.":"在此简化模型中，乙酸与碳酸氢钠反应生成乙酸钠、二氧化碳和水。",
       "Selected {vessel} as the reaction vessel.":"已选择{vessel}作为反应容器。",
-      "Mixing complete.":"混合完成。","Swirled the virtual contents.":"已摇匀虚拟内容物。",
+      "Swirled the virtual contents.":"已摇匀虚拟内容物。",
       "The virtual bench is clear. Choose materials to begin.":"虚拟实验台已清空。请选择材料开始。",
       "no net reaction":"无净反应",
       "Acidic solution":"酸性溶液","Basic solution":"碱性溶液","Neutral solution":"中性溶液",
