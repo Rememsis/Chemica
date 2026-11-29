@@ -2099,6 +2099,153 @@
     :root[data-glass="off"] .flashcard-topic-option { background: var(--surface); }
     :root[data-glass="off"] .learning-hint { background: var(--surface); box-shadow: none; }
 
+    #detailDialog {
+      border: 1px solid color-mix(in srgb,var(--accent) 25%,rgba(255,255,255,.2));
+      background:
+        linear-gradient(135deg,rgba(255,255,255,.1),transparent 40%),
+        color-mix(in srgb,var(--surface-raised) 88%,transparent);
+      box-shadow: 0 32px 100px rgba(0,0,0,.52),inset 0 1px rgba(255,255,255,.16);
+      backdrop-filter: blur(28px) saturate(165%);
+      -webkit-backdrop-filter: blur(28px) saturate(165%);
+    }
+    #detailPanel {
+      grid-template-columns: minmax(290px,.78fr) minmax(0,1.32fr);
+      border-color: color-mix(in srgb,var(--accent) 20%,rgba(255,255,255,.18));
+      background: transparent;
+      box-shadow: none;
+    }
+    .detail-side {
+      background:
+        radial-gradient(ellipse at 8% 0%,color-mix(in srgb,var(--accent) 20%,transparent),transparent 22rem),
+        linear-gradient(160deg,color-mix(in srgb,var(--surface-raised) 88%,transparent),color-mix(in srgb,var(--surface) 88%,transparent));
+    }
+    .detail-top { flex-basis: 110px; padding: 18px 20px; }
+    .detail-identity { gap: 10px; }
+    .detail-number {
+      display: grid;
+      flex: 0 0 34px;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      border: 1px solid color-mix(in srgb,var(--accent) 32%,var(--line));
+      border-radius: 11px;
+      color: var(--accent);
+      background: color-mix(in srgb,var(--accent) 10%,transparent);
+      font-size: 12px;
+      font-weight: 720;
+    }
+    .detail-symbol { color: var(--accent); font-size: 62px; text-shadow: 0 0 28px color-mix(in srgb,var(--accent) 25%,transparent); }
+    .detail-name { font-size: 20px; }
+    .detail-kicker { color: color-mix(in srgb,var(--accent) 65%,white); letter-spacing: .12em; }
+    .detail-close {
+      border-color: color-mix(in srgb,var(--accent) 22%,var(--line));
+      color: var(--ink);
+      background: color-mix(in srgb,var(--surface-raised) 72%,transparent);
+    }
+    .detail-close:hover { color: var(--accent); background: color-mix(in srgb,var(--accent) 12%,transparent); }
+    .detail-info-card {
+      border-color: color-mix(in srgb,var(--accent) 18%,rgba(255,255,255,.16));
+      border-radius: 16px;
+      background:
+        linear-gradient(135deg,rgba(255,255,255,.08),transparent 48%),
+        color-mix(in srgb,var(--surface-raised) 76%,transparent);
+      box-shadow: inset 0 1px rgba(255,255,255,.08);
+    }
+    .detail-info-label { color: color-mix(in srgb,var(--muted) 78%,white); }
+    .detail-info-value { color: var(--ink); }
+    .detail-particle-stats b { color: var(--accent); }
+    .detail-particle-stats span { color: var(--muted); }
+    .nuclide-field label { color: var(--muted); }
+    .nuclide-field select {
+      border-color: color-mix(in srgb,var(--accent) 18%,var(--line));
+      color: var(--ink);
+      background: color-mix(in srgb,var(--surface) 86%,transparent);
+    }
+    .nuclide-note { color: var(--muted); }
+    .atom-section {
+      background:
+        radial-gradient(ellipse at 52% 46%,color-mix(in srgb,var(--accent) 18%,transparent),transparent 48%),
+        radial-gradient(ellipse at 90% 92%,rgba(100,145,255,.12),transparent 38%),
+        linear-gradient(145deg,color-mix(in srgb,var(--surface-raised) 88%,transparent),color-mix(in srgb,var(--page) 94%,transparent));
+    }
+    .atom-canvas-wrap {
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: 20px;
+      background: radial-gradient(ellipse at center,color-mix(in srgb,var(--accent) 7%,transparent),transparent 68%);
+      box-shadow: inset 0 1px rgba(255,255,255,.06);
+    }
+    .atom-dock {
+      border-color: color-mix(in srgb,var(--accent) 20%,rgba(255,255,255,.12));
+      background: color-mix(in srgb,var(--surface-raised) 88%,transparent);
+      box-shadow: inset 0 1px rgba(255,255,255,.08);
+    }
+    .atom-view-button[aria-pressed="true"] {
+      color: var(--accent);
+      background: color-mix(in srgb,var(--accent) 15%,transparent);
+    }
+    .atom-controls button {
+      border-color: color-mix(in srgb,var(--accent) 18%,var(--line));
+      color: var(--ink);
+      background: color-mix(in srgb,var(--surface-raised) 76%,transparent);
+    }
+    .atom-controls button:hover { color: var(--accent); background: color-mix(in srgb,var(--accent) 13%,transparent); }
+    .atom-legend { color: var(--ink); }
+    .atom-legend .shell-count, .atom-orbit-count { color: var(--muted); }
+
+    :root[data-glass="off"] #detailDialog { border-color: var(--line); background: var(--surface-raised); box-shadow: 0 24px 70px rgba(0,0,0,.4); }
+    :root[data-glass="off"] #detailPanel,
+    :root[data-glass="off"] .detail-side { background: var(--surface-raised); }
+    :root[data-glass="off"] .detail-info-card { border-color: var(--line); background: var(--surface); box-shadow: none; }
+    :root[data-glass="off"] .atom-section { background: var(--surface); }
+    :root[data-glass="off"] .atom-canvas-wrap { background: var(--surface-raised); box-shadow: none; }
+    :root[data-glass="off"] .atom-dock { background: var(--surface); box-shadow: none; }
+
+    @media (max-width: 760px) {
+      #detailDialog {
+        width: min(620px,calc(100vw - 20px));
+        height: min(820px,calc(100dvh - 24px));
+        border-radius: 24px;
+      }
+      #detailPanel {
+        grid-template-columns: minmax(0,1fr);
+        grid-template-rows: auto minmax(300px,1fr);
+        overflow: auto;
+      }
+      .detail-side { border-right: 0; border-bottom: 1px solid var(--line); }
+      .detail-top { min-height: 82px; flex-basis: auto; padding: 12px 16px; }
+      .detail-symbol { font-size: 48px; }
+      .detail-name { font-size: 18px; }
+      .detail-side-content {
+        display: grid;
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        align-items: start;
+        gap: 8px;
+        padding: 10px 12px;
+        overflow: visible;
+      }
+      .detail-side-content > .detail-info-card:first-child { grid-column: 1; grid-row: 1; }
+      .detail-side-content > .detail-info-card:nth-child(2) { grid-column: 2; grid-row: 1; }
+      .detail-side-content > .nuclide-note,
+      .detail-side-content > .detail-description { grid-column: 1 / -1; margin: 0; }
+      .detail-info-card { padding: 11px; }
+      .nuclide-controls { gap: 8px; }
+      .nuclide-field select { height: 36px; }
+      #detailDialog .atom-section { min-height: 300px; padding: 14px; }
+      #detailDialog .atom-canvas-wrap { min-height: 200px; height: min(32dvh,260px); }
+    }
+    @media (max-width: 420px) {
+      .detail-symbol { font-size: 43px; }
+      .detail-side-content { gap: 7px; padding: 9px; }
+      .detail-info-card { padding: 9px; }
+      .detail-info-row { align-items: flex-start; flex-direction: column; gap: 2px; padding: 6px 0; }
+      .detail-info-row .detail-info-value { max-width: 100%; text-align: left; }
+      .detail-particle-stats { gap: 2px; }
+      .detail-particle-stats b { font-size: 16px; }
+      .detail-particle-stats span { font-size: 7px; }
+      .nuclide-field label { font-size: 8px; }
+      .atom-stage-footer { grid-template-columns: 1fr; justify-items: center; gap: 8px; }
+    }
+
   </style>
 </head>
 <body>
