@@ -1045,6 +1045,7 @@
     .settings-field input[type="color"] { width: 44px; height: 34px; padding: 3px; border: 1px solid var(--line); border-radius: 8px; background: #202520; cursor: pointer; }
     .settings-field :is(input, select):focus-visible, .settings-reset:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
     .settings-description { grid-column: 1 / -1; margin: 0; color: #879187; font-size: 9px; line-height: 1.55; }
+    .settings-field { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 8px 12px; margin-bottom: 16px; }
     .settings-reset { margin-top: 14px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 9px; color: #c1c8bb; background: rgba(255,255,255,.035); font-size: 10px; cursor: pointer; }
     .settings-reset:hover { color: var(--accent); border-color: var(--accent); }
     .save-code-layout { margin-top: 12px; }
@@ -1748,7 +1749,7 @@
       min-height: 74px;
       padding: 0 clamp(16px, 2.4vw, 38px);
       border-bottom-color: color-mix(in srgb, var(--accent) 13%, var(--line));
-      background: color-mix(in srgb, var(--page) 82%, transparent);
+      background: color-mix(in srgb, var(--page) calc(82% - var(--glass-transparency, 0%)), transparent);
       backdrop-filter: blur(22px) saturate(145%);
     }
 
@@ -1780,7 +1781,7 @@
       overscroll-behavior: contain;
       border: 1px solid color-mix(in srgb, var(--accent) 13%, var(--line));
       border-radius: 22px;
-      background: linear-gradient(165deg, color-mix(in srgb, var(--surface-raised) 94%, transparent), color-mix(in srgb, var(--surface) 97%, transparent));
+      background: linear-gradient(165deg, color-mix(in srgb, var(--surface-raised) calc(94% - var(--glass-transparency, 0%)), transparent), color-mix(in srgb, var(--surface) calc(97% - var(--glass-transparency, 0%)), transparent));
       box-shadow: 0 24px 70px rgba(0,0,0,.24), inset 0 1px rgba(255,255,255,.035);
       scrollbar-color: color-mix(in srgb, var(--accent) 30%, transparent) transparent;
       scrollbar-width: thin;
@@ -1833,7 +1834,7 @@
       border-radius: 27px;
       background:
         radial-gradient(ellipse at 88% 20%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 26rem),
-        linear-gradient(135deg, color-mix(in srgb, var(--surface-raised) 96%, transparent), color-mix(in srgb, var(--surface) 90%, transparent));
+        linear-gradient(135deg, color-mix(in srgb, var(--surface-raised) calc(96% - var(--glass-transparency, 0%)), transparent), color-mix(in srgb, var(--surface) calc(90% - var(--glass-transparency, 0%)), transparent));
       box-shadow: 0 25px 70px rgba(0,0,0,.19), inset 0 1px rgba(255,255,255,.045);
     }
     .intro::before {
@@ -1880,7 +1881,7 @@
       padding: 12px;
       border-color: color-mix(in srgb, var(--accent) 12%, var(--line));
       border-radius: 17px;
-      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      background: color-mix(in srgb, var(--surface) calc(92% - var(--glass-transparency, 0%)), transparent);
       box-shadow: 0 12px 35px rgba(0,0,0,.12);
       backdrop-filter: blur(12px);
     }
@@ -1891,7 +1892,7 @@
     .table-shell, .legend-panel {
       border-color: color-mix(in srgb, var(--accent) 13%, var(--line));
       border-radius: 23px;
-      background: linear-gradient(145deg, color-mix(in srgb, var(--surface-raised) 78%, transparent), color-mix(in srgb, var(--surface) 72%, transparent));
+      background: linear-gradient(145deg, color-mix(in srgb, var(--surface-raised) calc(78% - var(--glass-transparency, 0%)), transparent), color-mix(in srgb, var(--surface) calc(72% - var(--glass-transparency, 0%)), transparent));
       box-shadow: 0 22px 60px rgba(0,0,0,.15), inset 0 1px rgba(255,255,255,.025);
     }
     .study-lesson-card, .lesson-card, .thermo-lesson, .lab-rule-card, .lab-material-card,
@@ -1899,6 +1900,15 @@
     .balancing-rule, .solution-tool {
       border-color: color-mix(in srgb, var(--accent) 12%, var(--line));
       box-shadow: 0 12px 35px rgba(0,0,0,.11), inset 0 1px rgba(255,255,255,.018);
+    }
+    :root[data-glass="on"] .molecule-card {
+      background: color-mix(in srgb, var(--surface-raised) calc(78% - var(--glass-transparency, 0%)), transparent);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      :root[data-glass="on"][data-jiggle="on"] :is(.topbar, .page-tabs, .intro, .toolbar, .molecule-card, .study-lesson-card, .lesson-card, .thermo-card, .chem-interactive, .virtual-lab-panel) {
+        rotate: var(--glass-scroll-tilt, 0deg);
+        transition: rotate .48s cubic-bezier(.2,.8,.2,1);
+      }
     }
 
     button, input, select, textarea { accent-color: var(--accent); }
@@ -1973,7 +1983,7 @@
       top: 0;
       z-index: 40;
       border-bottom-color: color-mix(in srgb,var(--accent) 13%,var(--line));
-      background: color-mix(in srgb,var(--page) 76%,transparent);
+      background: color-mix(in srgb,var(--page) calc(76% - var(--glass-transparency, 0%)),transparent);
       box-shadow: 0 8px 28px rgba(0,0,0,.12);
       backdrop-filter: blur(28px) saturate(170%);
       -webkit-backdrop-filter: blur(28px) saturate(170%);
@@ -1981,7 +1991,7 @@
     .page-tabs {
       background:
         linear-gradient(135deg,rgba(255,255,255,.12),transparent 45%),
-        linear-gradient(165deg,color-mix(in srgb,var(--surface-raised) 88%,transparent),color-mix(in srgb,var(--surface) 78%,transparent));
+        linear-gradient(165deg,color-mix(in srgb,var(--surface-raised) calc(88% - var(--glass-transparency, 0%)),transparent),color-mix(in srgb,var(--surface) calc(78% - var(--glass-transparency, 0%)),transparent));
       border-right-color: color-mix(in srgb,var(--accent) 14%,var(--line));
       box-shadow: 14px 0 40px rgba(0,0,0,.16),inset 0 1px rgba(255,255,255,.14);
       backdrop-filter: blur(30px) saturate(170%);
@@ -1996,7 +2006,7 @@
       background:
         linear-gradient(135deg,rgba(255,255,255,.13),transparent 42%),
         radial-gradient(ellipse at 92% 10%,color-mix(in srgb,var(--accent) 20%,transparent),transparent 34rem),
-        linear-gradient(135deg,color-mix(in srgb,var(--surface-raised) 86%,transparent),color-mix(in srgb,var(--surface) 76%,transparent));
+        linear-gradient(135deg,color-mix(in srgb,var(--surface-raised) calc(86% - var(--glass-transparency, 0%)),transparent),color-mix(in srgb,var(--surface) calc(76% - var(--glass-transparency, 0%)),transparent));
       box-shadow: 0 24px 64px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.16),inset 0 0 36px color-mix(in srgb,var(--accent) 5%,transparent);
       backdrop-filter: blur(28px) saturate(160%);
       -webkit-backdrop-filter: blur(28px) saturate(160%);
@@ -2009,7 +2019,7 @@
       border-color: color-mix(in srgb,var(--accent) 24%,rgba(255,255,255,.18));
       background:
         linear-gradient(135deg,rgba(255,255,255,.12),transparent 42%),
-        linear-gradient(145deg,color-mix(in srgb,var(--surface-raised) 84%,transparent),color-mix(in srgb,var(--surface) 74%,transparent));
+        linear-gradient(145deg,color-mix(in srgb,var(--surface-raised) calc(84% - var(--glass-transparency, 0%)),transparent),color-mix(in srgb,var(--surface) calc(74% - var(--glass-transparency, 0%)),transparent));
       box-shadow: 0 18px 50px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.14),inset 0 -1px rgba(255,255,255,.035);
       backdrop-filter: blur(24px) saturate(155%);
       -webkit-backdrop-filter: blur(24px) saturate(155%);
@@ -2252,6 +2262,14 @@
       .detail-particle-stats span { font-size: 7px; }
       .nuclide-field label { font-size: 8px; }
       .atom-stage-footer { grid-template-columns: 1fr; justify-items: center; gap: 8px; }
+    }
+    :root[data-reduce-motion="on"] *,
+    :root[data-reduce-motion="on"] *::before,
+    :root[data-reduce-motion="on"] *::after {
+      animation-duration: .01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: .01ms !important;
     }
 
   </style>
@@ -3913,6 +3931,39 @@
             <span class="glass-toggle-track" aria-hidden="true"></span>
           </label>
         </div>
+        <div class="settings-field">
+          <label for="glassTransparency">Glass transparency</label>
+          <output id="glassTransparencyValue" for="glassTransparency">0%</output>
+          <input id="glassTransparency" type="range" min="0" max="80" step="5" value="0">
+          <p class="settings-description">Makes glass surfaces more transparent while keeping text fully opaque.</p>
+        </div>
+        <div class="settings-field settings-toggle-field">
+          <div class="settings-toggle-copy">
+            <label id="reduceMotionLabel" for="reduceMotionToggle">Reduce motion</label>
+            <p class="settings-description">Minimize animations and transitions. Your device’s reduced-motion preference is also respected.</p>
+          </div>
+          <label class="glass-toggle">
+            <input id="reduceMotionToggle" type="checkbox" role="switch" aria-labelledby="reduceMotionLabel">
+            <span class="glass-toggle-track" aria-hidden="true"></span>
+          </label>
+        </div>
+        <div class="settings-field settings-toggle-field">
+          <div class="settings-toggle-copy">
+            <label id="glassJiggleLabel" for="glassJiggleToggle">Scroll jiggle</label>
+            <p class="settings-description">Give glass panels a springy, liquid wobble as you scroll. Requires liquid glass and respects reduced-motion settings.</p>
+          </div>
+          <label class="glass-toggle">
+            <input id="glassJiggleToggle" type="checkbox" role="switch" aria-labelledby="glassJiggleLabel">
+            <span class="glass-toggle-track" aria-hidden="true"></span>
+          </label>
+        </div>
+        <div class="settings-field">
+          <label for="glassJiggleIntensity">Jiggle intensity</label>
+          <output id="glassJiggleIntensityValue" for="glassJiggleIntensity">50%</output>
+          <input id="glassJiggleIntensity" type="range" min="0" max="100" step="5" value="50">
+          <p class="settings-description">Adjusts how much glass panels wobble on hover.</p>
+        </div>
+        <div class="settings-field"></div>
         <button class="settings-reset" id="resetSettings" type="button">Reset display settings</button>
       </article>
     </section>
@@ -10590,7 +10641,7 @@
       arctic: {background:"#0a141e"},
       ember: {background:"#1b100b"},
     };
-    const defaultDisplaySettings = {theme:"classic",background:"#101311",textScale:1,elementScale:1,modelScale:1,glass:true};
+    const defaultDisplaySettings = {theme:"classic",background:"#101311",textScale:1,elementScale:1,modelScale:1,glass:true,jiggle:false,jiggleIntensity:50,glassTransparency:0,reduceMotion:false};
     let displaySettings = {...defaultDisplaySettings};
 
     function loadDisplaySettings() {
@@ -10609,7 +10660,11 @@
           textScale: isInRange(parsed.textScale,.85,1.25) ? parsed.textScale : 1,
           elementScale: isInRange(parsed.elementScale,.75,1.3) ? parsed.elementScale : 1,
           modelScale: isInRange(parsed.modelScale,.75,1.25) ? parsed.modelScale : 1,
-          glass: typeof parsed.glass === "boolean" ? parsed.glass : true
+          glass: typeof parsed.glass === "boolean" ? parsed.glass : true,
+          jiggle: typeof parsed.jiggle === "boolean" ? parsed.jiggle : false,
+          jiggleIntensity: isInRange(parsed.jiggleIntensity,0,100) ? parsed.jiggleIntensity : 50,
+          glassTransparency: isInRange(parsed.glassTransparency,0,45) ? parsed.glassTransparency : 0,
+          reduceMotion: typeof parsed.reduceMotion === "boolean" ? parsed.reduceMotion : false
         };
       } catch (error) {
         console.error("Could not load display settings; using the defaults.",error);
@@ -10691,13 +10746,17 @@
       if(value.lessonChallenges.version!==1)throw new Error("Quiz results use an unsupported format.");
       const challengeCompleted=validateSaveCodeCompletions(value.lessonChallenges.completed,challengeBanks,"Quiz results");
       const challengeRun=validateSaveCodeRun(value.lessonChallenges.run,challengeBanks,challengeCompleted,"Quiz");
-      assertSaveCodeObject(value.displaySettings,"Display settings",["theme","background","textScale","elementScale","modelScale","glass"]);
+      assertSaveCodeObject(value.displaySettings,"Display settings",["theme","background","textScale","elementScale","modelScale","glass","jiggle","jiggleIntensity","glassTransparency","reduceMotion"]);
       const settings=value.displaySettings;
       if(!Object.hasOwn(displayThemes,settings.theme)||typeof settings.background!=="string"||!/^#[\da-f]{6}$/i.test(settings.background)
         ||!Number.isFinite(settings.textScale)||settings.textScale<.85||settings.textScale>1.25
         ||!Number.isFinite(settings.elementScale)||settings.elementScale<.75||settings.elementScale>1.3
         ||!Number.isFinite(settings.modelScale)||settings.modelScale<.75||settings.modelScale>1.25
-        ||("glass" in settings&&typeof settings.glass!=="boolean")) {
+        ||("glass" in settings&&typeof settings.glass!=="boolean")
+        ||("jiggle" in settings&&typeof settings.jiggle!=="boolean")
+        ||("jiggleIntensity" in settings&&(!Number.isFinite(settings.jiggleIntensity)||settings.jiggleIntensity<0||settings.jiggleIntensity>100))
+        ||("glassTransparency" in settings&&(!Number.isFinite(settings.glassTransparency)||settings.glassTransparency<0||settings.glassTransparency>45))
+        ||("reduceMotion" in settings&&typeof settings.reduceMotion!=="boolean")) {
         throw new Error("Display settings are invalid.");
       }
       if(!["en","es","zh-CN","zh-TW"].includes(value.language))throw new Error("The save code language is invalid.");
@@ -10714,7 +10773,14 @@
         version:1,
         learningProgress:{version:1,totalXp:value.learningProgress.totalXp,completed:learningCompleted,run:learningRun},
         lessonChallenges:{version:1,completed:challengeCompleted,run:challengeRun},
-        displaySettings:{...settings,glass:settings.glass!==false},
+        displaySettings:{
+          ...settings,
+          glass:settings.glass!==false,
+          jiggle:settings.jiggle===true,
+          jiggleIntensity:settings.jiggleIntensity??defaultDisplaySettings.jiggleIntensity,
+          glassTransparency:settings.glassTransparency??defaultDisplaySettings.glassTransparency,
+          reduceMotion:settings.reduceMotion===true
+        },
         language:value.language,
         studyStreak:{version:1,current:streak.current,longest:streak.longest,lastStudyDate:streak.lastStudyDate}
       };
@@ -10868,17 +10934,25 @@
       const root = document.documentElement;
       root.dataset.theme = displaySettings.theme;
       root.dataset.glass = displaySettings.glass ? "on" : "off";
+      root.dataset.jiggle = displaySettings.jiggle ? "on" : "off";
       root.style.setProperty("--page",displaySettings.background);
       root.style.setProperty("--text-scale",String(displaySettings.textScale));
       root.style.setProperty("--element-scale",String(displaySettings.elementScale));
       root.style.setProperty("--model-scale",String(displaySettings.modelScale));
+      root.style.setProperty("--glass-jiggle-intensity",String(displaySettings.jiggleIntensity/100));
+      root.style.setProperty("--glass-transparency",`${displaySettings.glassTransparency}%`);
       document.querySelector('meta[name="theme-color"]').content = displaySettings.background;
       document.getElementById("themeSelect").value = displaySettings.theme;
       document.getElementById("backgroundColor").value = displaySettings.background;
       document.getElementById("glassEffectsToggle").checked = displaySettings.glass;
+      document.getElementById("glassJiggleToggle").checked = displaySettings.jiggle;
       for (const [key,label] of [["textScale","textScaleValue"],["elementScale","elementScaleValue"],["modelScale","modelScaleValue"]]) {
         document.getElementById(key).value = String(displaySettings[key]);
         document.getElementById(label).textContent = `${Math.round(displaySettings[key]*100)}%`;
+      }
+      for (const [key,label] of [["jiggleIntensity","glassJiggleIntensityValue"],["glassTransparency","glassTransparencyValue"]]) {
+        document.getElementById(key==="jiggleIntensity"?"glassJiggleIntensity":"glassTransparency").value = String(displaySettings[key]);
+        document.getElementById(label).textContent = `${displaySettings[key]}%`;
       }
     }
 
@@ -10908,6 +10982,18 @@
         displaySettings.glass = event.currentTarget.checked;
         applyDisplaySettings();
         saveDisplaySettings();
+      });
+      document.getElementById("glassJiggleToggle").addEventListener("change",event=>{
+        displaySettings.jiggle = event.currentTarget.checked;
+        applyDisplaySettings();
+        saveDisplaySettings();
+      });
+      [["glassJiggleIntensity","jiggleIntensity"],["glassTransparency","glassTransparency"]].forEach(([id,key])=>{
+        document.getElementById(id).addEventListener("input",event=>{
+          displaySettings[key] = Number(event.currentTarget.value);
+          applyDisplaySettings();
+          saveDisplaySettings();
+        });
       });
       document.getElementById("resetSettings").addEventListener("click",()=>{
         displaySettings = {...defaultDisplaySettings};
