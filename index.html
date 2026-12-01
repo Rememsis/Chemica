@@ -2329,14 +2329,14 @@
       <button class="page-tab" id="flashcardsTab" type="button" role="tab" aria-label="Flashcards" data-icon="▤" aria-selected="false" aria-controls="flashcardsPage" tabindex="-1"><span class="page-tab-label">Flashcards</span></button>
       <button class="page-tab" id="learningTab" type="button" role="tab" aria-label="Learning path" data-icon="➤" aria-selected="false" aria-controls="learningPage" tabindex="-1"><span class="page-tab-label">Learning path</span></button>
       <button class="page-tab" id="lessonsTab" type="button" role="tab" aria-label="Practice Quizzes" data-icon="✓" aria-selected="false" aria-controls="lessonsPage" tabindex="-1"><span class="page-tab-label">Practice Quizzes</span></button>
-      <button class="page-tab" id="chemaiTab" type="button" role="tab" aria-label="Chema AI (Beta)" data-icon="✳" aria-selected="false" aria-controls="chemaiPage" tabindex="-1"><span class="page-tab-label">Chema AI<span class="update-badge">Updated!</span><span class="update-badge">Beta 4</span></span></button>
+      <button class="page-tab" id="chemaiTab" type="button" role="tab" data-icon="✳" aria-selected="false" aria-controls="chemaiPage" tabindex="-1"><span class="page-tab-label">Chema <span class="update-badge">Updated!</span> <span class="update-badge">Beta 4</span></span></button>
     </div>
     <div class="nav-section" role="presentation">
       <span class="nav-section-label" aria-hidden="true">More</span>
       <button class="page-tab" id="updatesTab" type="button" role="tab" aria-label="Update log" data-icon="◷" aria-selected="false" aria-controls="updatesPage" tabindex="-1"><span class="page-tab-label">Update log</span></button>
       <button class="page-tab" id="feedbackTab" type="button" role="tab" aria-label="Feedback" data-icon="✉" aria-selected="false" aria-controls="feedbackPage" tabindex="-1"><span class="page-tab-label">Feedback</span></button>
       <button class="page-tab" id="aboutTab" type="button" role="tab" aria-label="About me" data-icon="◎" aria-selected="false" aria-controls="aboutPage" tabindex="-1"><span class="page-tab-label">About me</span></button>
-      <button class="page-tab" id="settingsTab" type="button" role="tab" aria-label="Settings" data-icon="⚙" aria-selected="false" aria-controls="settingsPage" tabindex="-1"><span class="page-tab-label">Settings<span class="update-badge">New Settings!</span></span></button>
+      <button class="page-tab" id="settingsTab" type="button" role="tab" aria-label="Settings" data-icon="⚙" aria-selected="false" aria-controls="settingsPage" tabindex="-1"><span class("page-tab-label">Settings<span class("update-badge">New Settings!</span></span></button>
     </div>
   </nav>
   <button class="menu-scrim" id="menuScrim" type="button" aria-label="Close navigation" tabindex="-1"></button>
@@ -3759,7 +3759,7 @@
     <section class="intro thermo-intro">
       <div>
         <p class="eyebrow">Your chemistry study buddy</p>
-        <h1>Meet <em>Chema AI.</em></h1>
+        <h1>Meet <em>Chema, Your Study Buddy.</em></h1>
         <p class="intro-copy">Ask about elements, bonding, molecular shapes, states of matter, stoichiometry, thermochemistry, or lab safety. Chema’s built-in guide answers right in your browser and can jump you to the matching page.</p>
       </div>
       <div class="intro-aside" aria-label="Assistant details"><div class="stat"><strong>24/7</strong><span>study help</span></div></div>
@@ -3767,7 +3767,7 @@
     <section class="chema-layout" aria-label="Chema chemistry assistant">
       <article class="molecule-card chema-chat">
         <div class="chema-chat-head"><h2>Ask Chema <span class="update-badge">Beta 4</span></h2><button class="chema-reset" id="chemaClear" type="button">Clear chat</button></div>
-        <p class="chema-status" id="chemaStatus" role="status">Built-in guide mode · Your questions stay private, not anywhere else. · Chema AI may make mistakes. </p>
+        <p class="chema-status" id="chemaStatus" role="status">Built-in guide mode · Your questions stay private, not anywhere else. · Chema may make mistakes. </p>
         <div class="chema-transcript" id="chemaTranscript" role="log" aria-live="polite" aria-relevant="additions text"></div>
         <form class="chema-form" id="chemaForm">
           <label for="chemaInput" class="sr-only">Ask a chemistry question</label>
@@ -3797,7 +3797,7 @@
           <button class="chema-prompt" type="button">How many valence electrons are in NH4+?</button>
           <button class="chema-prompt" type="button">Why does NO3- have resonance structures?</button>
         </div></article>
-        <article class="molecule-card"><h2>About Chema</h2><p id="chemaPrivacy">Chema uses its built-in chemistry guide. Your questions stay in this browser and are not sent to an AI service. Don’t include personal or sensitive information.</p></article>
+        <article class="molecule-card"><h2>About Chema</h2><p id="chemaPrivacy">Chema uses its built-in chemistry guide. Your questions stay in this browser and are not sent to any other service. Don’t include personal or sensitive information.</p></article>
       </aside>
     </section>
   </main>
@@ -3809,7 +3809,7 @@
     <section class="update-list" aria-label="Website updates">
       <article class="molecule-card update-entry"><p>Version 2.0.2</p><h2>New settings<span class="update-badge">LATEST</span><span class="update-badge">MINOR UPDATE</span></h2><p>Added a transparency and liquid slider to change the intensity. Also add a reduce motion</p></article>
       <article class="molecule-card update-entry"><p>Version 2.0.1</p><h2>Bug Fix to Virtual Lab Sandbox<span class="update-badge">MINOR UPDATE</span></h2><p>Fixed the Virtual Sandbox due to limited "Mix Predictions" and improved the Site Guide. </p></article>
-      <article class="molecule-card update-entry"><p>Version 2.0.0</p><h2>UI Overhaul and Added 5 New Tools<span class="update-badge">MAJOR UPDATE</span></h2><p>Redesigned the entire site to glassmorphic design, added 5 new themes, and added 2 New tools for Stoichiometry, added a Acids, bases & pH and Solutions & solubility section, with a interactive virtual sandbox (beta 1). Improved Chema AI (Beta 4), and added a streak to learning path. If you want to save your progress accross platforms, theres now a feature where you can copy a unique code and paste it into your other devices, which will load EVERY progress and setting you had on the previous device. Updated the reset phrase to "Reset_Progress" avoiding confusions </p></article>
+      <article class="molecule-card update-entry"><p>Version 2.0.0</p><h2>UI Overhaul and Added 5 New Tools<span class="update-badge">MAJOR UPDATE</span></h2><p>Redesigned the entire site to glassmorphic design, added 5 new themes, and added 2 New tools for Stoichiometry, added a Acids, bases & pH and Solutions & solubility section, with a interactive virtual sandbox (beta 1). Improved Chema (Beta 4), and added a streak to learning path. If you want to save your progress accross platforms, theres now a feature where you can copy a unique code and paste it into your other devices, which will load EVERY progress and setting you had on the previous device. Updated the reset phrase to "Reset_Progress" avoiding confusions </p></article>
       <article class="molecule-card update-entry"><p>Version 1.5.5</p><h2>Anion Valance fix<span class="update-badge">MINOR UPDATE</span></h2><p>Fixed a bug where Hydride ion (H⁻ anion-ion) had 8 valance electrons instead of 2</p></article>
       <article class="molecule-card update-entry"><p>Version 1.5.4</p><h2>Moved Socials<span class="update-badge">MINOR UPDATE</span></h2><p>Moved Socials To the sidebar, and added a Youtube Page (Yes we have a Youtube Channel now!)</p></article>
       <article class="molecule-card update-entry"><p>Version 1.5.3</p><h2>Polished Flashcard Count and Bug Fixes<span class="update-badge">MINOR UPDATE</span></h2><p>Improved the flashcard count display and fixed several bugs, like spectrum confusion for Elements 104-118, Periodic Table dissappearing all of a sudden, and dropdowns not working.</p></article>
@@ -3818,11 +3818,11 @@
       <article class="molecule-card update-entry"><p>Version 1.5.0</p><h2>New Topics and a Smarter Chema<span class="update-badge">NEW TOPIC</span><span class="update-badge">MINOR UPDATE</span></h2><p>Added a Stoichiometry and the Mole lesson, and a States of Matter page with an interactive particle explorer. Chema can now explain phase changes, balance equations, and solve more mole calculations. Fixed a bug where there was 6 lone pairs on the chlorine atom for CH₃Cl</p></article>
       <article class="molecule-card update-entry"><p>Version 1.4.2</p><h2>More Bug Fixes<span class="update-badge">MINOR UPDATE</span></h2><p>The spectrum not showing up is patched; included an API. The ability to add 3 bonds to oxygen is patched. Rearranged Practice Quiz so numbers matched the Learning Path and Lessons. Properties and Reaction have been split, so more data can be fitted. Issues with translation not functioning properly is patched. </p></article>
       <article class="molecule-card update-entry"><p>Version 1.4.1</p><h2>Bug Fixes<span class="update-badge">MINOR UPDATE</span></h2><p>Fixed a bug where you are able to select double and triple bonds when hydrogen was selected, and translation issues. </p></article>
-      <article class="molecule-card update-entry"><p>Version 1.4.0</p><h2>New Learning Path and Flashcard Mode and more Bug Fixes<span class="update-badge">MAJOR UPDATE</span></h2><p>Introducing a Learning Path to help you learn the concepts, or review if you forget, and a Flashcard Mode to review key concepts. Chema AI is now in beta 2, introducing more features. Multiple bug fixes regarding translation in questions, AI, and descriptions, and Element taking up entire screen with the spectrum not showing data. Fixed the Guide so that it doesnt take up the entire screen. Language selection is also added on the welcome screen for first time users. </p></article>
-      <article class="molecule-card update-entry"><p>Version 1.3.0</p><h2>Four Supported Languages! Plus a Welcome Popup<span class="update-badge">MAJOR UPDATE</span></h2><p>Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users with a guide. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema AI functionality. Included more questions and added a "Show Periodic Table" feature for questions that may require it.</p></article>
+      <article class="molecule-card update-entry"><p>Version 1.4.0</p><h2>New Learning Path and Flashcard Mode and more Bug Fixes<span class="update-badge">MAJOR UPDATE</span></h2><p>Introducing a Learning Path to help you learn the concepts, or review if you forget, and a Flashcard Mode to review key concepts. Chema is now in beta 2, introducing more features. Multiple bug fixes regarding translation in questions, AI, and descriptions, and Element taking up entire screen with the spectrum not showing data. Fixed the Guide so that it doesnt take up the entire screen. Language selection is also added on the welcome screen for first time users. </p></article>
+      <article class="molecule-card update-entry"><p>Version 1.3.0</p><h2>Four Supported Languages! Plus a Welcome Popup<span class="update-badge">MAJOR UPDATE</span></h2><p>Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users with a guide. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema's functionality. Included more questions and added a "Show Periodic Table" feature for questions that may require it.</p></article>
       <article class="molecule-card update-entry"><p>Version 1.2.1</p><h2>Bug fixes to Menu and more science lab rules/equipment<span class="update-badge">MINOR UPDATE</span></h2><p>Fixed issues with the menu navigation and updated science lab rules and equipment information.</p></article>
       <article class="molecule-card update-entry"><p>Version 1.2.0</p><h2>New Menu Layout and More Tools, Added 3D interactive models instead of 2D<span class="update-badge">MAJOR UPDATE</span></h2><p>Easily Navigate through the lessons. Also added new resources and new rules for science labs. Switched to Interactive 3D models instead of 2D.</p></article>
-      <article class="molecule-card update-entry"><p>Version 1.1.0</p><h2>Meet Chema AI <span class="update-badge">Beta</span></h2><p>Ask chemistry questions, get guided explanations, and jump straight to the matching lesson.</p></article>
+      <article class="molecule-card update-entry"><p>Version 1.1.0</p><h2>Meet Chema, your study helper <span class="update-badge">Beta</span></h2><p>Ask chemistry questions, get guided explanations, and jump straight to the matching lesson.</p></article>
       <article class="molecule-card update-entry"><p>Version 1.0.0</p><h2>Released to Public<span class="update-badge">First Release</span></h2><p>Initial Release to Public</p></article>
     </section>
   </main>
@@ -12852,7 +12852,7 @@
       "Types of bonds":"Tipos de enlace",
       "Learning path":"Ruta de aprendizaje",
       "Practice Quizzes":"Cuestionarios de práctica",
-      "Chema AI (Beta)":"Chema AI (beta)",
+      "Chema (Beta)":"Chema (beta)",
       "Update log":"Registro de cambios",
       "Feedback":"Comentarios",
       "About me":"Acerca de mí",
@@ -13480,9 +13480,9 @@
       "Maybe later":"Quizás más tarde",
       "Close update notice":"Cerrar aviso de actualización",
       "Version 1.3.0 - Four Supported Languages!":"Versión 1.3.0: ¡cuatro idiomas disponibles!",
-      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema AI functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"El sitio ahora está disponible en inglés, español, chino simplificado y chino tradicional. Se añadió una bienvenida para quienes visitan el sitio por primera vez, se corrigieron problemas del menú, se mejoró Chema AI, se agregaron preguntas y se añadió la opción «Mostrar tabla periódica» para las preguntas que la necesiten.",
+      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"El sitio ahora está disponible en inglés, español, chino simplificado y chino tradicional. Se añadió una bienvenida para quienes visitan el sitio por primera vez, se corrigieron problemas del menú, se mejoró Chema, se agregaron preguntas y se añadió la opción «Mostrar tabla periódica» para las preguntas que la necesiten.",
       "Version 1.3.0 - Four Supported Languages! Plus a Welcome Popup":"Versión 1.3.0: ¡cuatro idiomas y una ventana de bienvenida!",
-      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users with a guide. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema AI functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"El sitio ahora está disponible en inglés, español, chino simplificado y chino tradicional. Se añadió una ventana de bienvenida con una guía para quienes lo visitan por primera vez, se corrigieron problemas del menú, se mejoró Chema AI, se agregaron preguntas y se añadió la opción «Mostrar tabla periódica» cuando sea necesaria.",
+      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users with a guide. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"El sitio ahora está disponible en inglés, español, chino simplificado y chino tradicional. Se añadió una ventana de bienvenida con una guía para quienes lo visitan por primera vez, se corrigieron problemas del menú, se mejoró Chema, se agregaron preguntas y se añadió la opción «Mostrar tabla periódica» cuando sea necesaria.",
       "Solid":"Sólido",
       "Liquid":"Líquido",
       "Gas":"Gas",
@@ -13514,7 +13514,7 @@
       "Types of bonds":"化学键类型",
       "Learning path":"学习路径",
       "Practice Quizzes":"练习测验",
-      "Chema AI (Beta)":"Chema AI（测试版）",
+      "Chema (Beta)":"Chema (测试版）",
       "Update log":"更新日志",
       "Feedback":"意见反馈",
       "About me":"关于我",
@@ -14137,9 +14137,9 @@
       "Maybe later":"稍后再说",
       "Close update notice":"关闭更新通知",
       "Version 1.3.0 - Four Supported Languages!":"版本 1.3.0：现支持四种语言！",
-      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema AI functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"网站现支持英语、西班牙语、简体中文和繁体中文。新增首次访问欢迎提示，修复了菜单显示不全的问题，改进了 Chema AI，增加了更多题目，并为需要参考元素周期表的题目添加了“显示元素周期表”功能。",
+      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"网站现支持英语、西班牙语、简体中文和繁体中文。新增首次访问欢迎提示，修复了菜单显示不全的问题，改进了 Chema，增加了更多题目，并为需要参考元素周期表的题目添加了“显示元素周期表”功能。",
       "Version 1.3.0 - Four Supported Languages! Plus a Welcome Popup":"版本 1.3.0：现支持四种语言并新增欢迎弹窗！",
-      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users with a guide. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema AI functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"网站现支持英语、西班牙语、简体中文和繁体中文。新增首次访问欢迎弹窗及使用指南，修复菜单显示不全的问题，改进 Chema AI，增加更多题目，并为需要参考元素周期表的题目添加“显示元素周期表”功能。",
+      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users with a guide. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"网站现支持英语、西班牙语、简体中文和繁体中文。新增首次访问欢迎弹窗及使用指南，修复菜单显示不全的问题，改进 Chema，增加更多题目，并为需要参考元素周期表的题目添加“显示元素周期表”功能。",
       "Solid":"固体",
       "Liquid":"液体",
       "Gas":"气体",
@@ -14204,9 +14204,9 @@
       "Maybe later":"稍後再說",
       "Close update notice":"關閉更新通知",
       "Version 1.3.0 - Four Supported Languages!":"版本 1.3.0：現支援四種語言！",
-      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema AI functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"網站現已支援英文、西班牙文、簡體中文與繁體中文。新增首次造訪歡迎視窗、修正選單顯示不完整的問題、改進 Chema AI、增加題目，並新增「顯示元素週期表」功能，供需要參考週期表的題目使用。",
+      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"網站現已支援英文、西班牙文、簡體中文與繁體中文。新增首次造訪歡迎視窗、修正選單顯示不完整的問題、改進 Chema AI、增加題目，並新增「顯示元素週期表」功能，供需要參考週期表的題目使用。",
       "Version 1.3.0 - Four Supported Languages! Plus a Welcome Popup":"版本 1.3.0：現支援四種語言並新增歡迎視窗！",
-      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users with a guide. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema AI functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"網站現已支援英文、西班牙文、簡體中文與繁體中文。新增首次造訪歡迎視窗與使用指南、修正選單顯示不完整的問題、改進 Chema AI、增加題目，並新增「顯示元素週期表」功能，供需要參考週期表的題目使用。"
+      "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users with a guide. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.":"網站現已支援英文、西班牙文、簡體中文與繁體中文。新增首次造訪歡迎視窗與使用指南、修正選單顯示不完整的問題、改進 Chema 、增加題目，並新增「顯示元素週期表」功能，供需要參考週期表的題目使用。"
     });
     const simplifiedChineseElementNames=[
       "氢","氦","锂","铍","硼","碳","氮","氧","氟","氖",
@@ -18246,13 +18246,13 @@
           "Ask about elements, bonding, molecular shapes, states of matter, stoichiometry, thermochemistry, or lab safety. Chema’s built-in guide answers right in your browser and can jump you to the matching page.":"Pregunta sobre elementos, enlaces, formas moleculares, estados de la materia, estequiometría, termoquímica o seguridad de laboratorio. La guía integrada de Chema responde directamente en tu navegador y puede llevarte a la página correspondiente.",
           "Ask Chema (Beta 4)":"Pregunta a Chema (beta 4)","Ask a chemistry question":"Haz una pregunta de química","Ask a chemistry question…":"Haz una pregunta de química…","Ask":"Preguntar","Clear chat":"Borrar chat","Try asking":"Prueba a preguntar",
           "Chema chemistry assistant":"Asistente de química Chema","Assistant details":"Detalles del asistente",
-          "Chema uses its built-in chemistry guide. Your questions stay in this browser and are not sent to an AI service. Don’t include personal or sensitive information.":"Chema utiliza una guía de química integrada. Tus preguntas permanecen en este navegador y no se envían a ningún servicio de IA. No incluyas información personal ni confidencial.",
+          "Chema uses its built-in chemistry guide. Your questions stay in this browser and are not sent to any other service. Don’t include personal or sensitive information.":"Chema utiliza una guía de química integrada. Tus preguntas permanecen en este navegador y no se envían a ningún servicio de IA. No incluyas información personal ni confidencial.",
           "How do I find neutrons?":"¿Cómo encuentro los neutrones?","Find the molar mass of Ca(OH)2":"Calcula la masa molar de Ca(OH)2","How do I convert grams to moles?":"¿Cómo convierto gramos a moles?","How many electrons are in Fe3+?":"¿Cuántos electrones hay en Fe3+?","Why is water bent and polar?":"¿Por qué el agua tiene forma angular y es polar?","Show me a Bohr model of oxygen":"Muéstrame el modelo de Bohr del oxígeno","How do Lewis dots show bonding?":"¿Cómo muestran los puntos de Lewis los enlaces?","Explain VSEPR and lone pairs":"Explica VSEPR y los pares solitarios","What makes a molecule polar?":"¿Qué hace que una molécula sea polar?","Compare ionic and covalent bonds":"Compara los enlaces iónicos y covalentes","How does calorimetry work?":"¿Cómo funciona la calorimetría?","What happens to particles when water boils?":"¿Qué ocurre con las partículas cuando hierve el agua?","Balance H2 + O2 -> H2O":"Balancea H2 + O2 -> H2O","What should I do after a lab splash?":"¿Qué debo hacer si ocurre una salpicadura en el laboratorio?","study help":"ayuda para estudiar"
         }: {
           "Ask about elements, bonding, molecular shapes, states of matter, stoichiometry, thermochemistry, or lab safety. Chema’s built-in guide answers right in your browser and can jump you to the matching page.":"可以询问元素、化学键、分子形状、物质状态、化学计量、热化学或实验室安全。Chema 的内置指南会在浏览器中直接回答，并可跳转到相关页面。",
           "Ask Chema (Beta 4)":"向 Chema 提问（测试版 4）","Ask a chemistry question":"提出化学问题","Ask a chemistry question…":"提出化学问题…","Ask":"提问","Clear chat":"清除对话","Try asking":"试着这样提问",
           "Chema chemistry assistant":"Chema 化学助手","Assistant details":"助手信息",
-          "Chema uses its built-in chemistry guide. Your questions stay in this browser and are not sent to an AI service. Don’t include personal or sensitive information.":"Chema 使用内置化学指南。你的问题只保留在此浏览器中，不会发送给任何 AI 服务。请勿输入个人或敏感信息。",
+          "Chema uses its built-in chemistry guide. Your questions stay in this browser and are not sent to any other service. Don’t include personal or sensitive information.":"Chema 使用内置化学指南。你的问题只保留在此浏览器中，不会发送给任何其他服务。请勿输入个人或敏感信息。",
           "How do I find neutrons?":"如何求中子数？","Find the molar mass of Ca(OH)2":"计算 Ca(OH)2 的摩尔质量","How do I convert grams to moles?":"如何将克换算为摩尔？","How many electrons are in Fe3+?":"Fe3+ 有多少个电子？","Why is water bent and polar?":"为什么水分子是弯曲且有极性的？","Show me a Bohr model of oxygen":"展示氧原子的玻尔模型","How do Lewis dots show bonding?":"路易斯点式如何表示成键？","Explain VSEPR and lone pairs":"解释 VSEPR 和孤对电子","What makes a molecule polar?":"什么因素使分子具有极性？","Compare ionic and covalent bonds":"比较离子键和共价键","How does calorimetry work?":"量热法如何运作？","What happens to particles when water boils?":"水沸腾时粒子会发生什么变化？","Balance H2 + O2 -> H2O":"配平 H2 + O2 -> H2O","What should I do after a lab splash?":"实验室发生化学品飞溅后该怎么办？","study help":"学习帮助"
         };
         Object.assign(activeLanguage==="es"?spanishText:activeLanguage==="zh-TW"?traditionalChineseText:simplifiedChineseText,
