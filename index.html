@@ -273,7 +273,7 @@
       scrollbar-color: #3a4439 transparent;
       scrollbar-width: thin;
     }
-    .table-inner { min-width: 970px; }
+    .table-inner { min-width: 1250px; }
     .group-labels, .periodic-grid { display: grid; grid-template-columns: repeat(18, minmax(0, 1fr)); gap: calc(5px * var(--element-scale)); }
     .group-labels { margin-bottom: 6px; }
     .group-label { color: #687168; font-size: 9px; text-align: center; }
@@ -704,7 +704,10 @@
     .ion-catalog-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 5px 9px; padding: 12px 13px 10px; border-bottom: 1px solid rgba(235,239,224,.07); }
     .ion-catalog-heading strong { color: #dfe6db; font-size: 10px; }
     .ion-catalog-heading span { color: #727d73; font-size: 8px; }
+    .ion-search-wrap { display: block; margin: 9px 10px 0; }
+    .ion-search { width: 100%; height: 36px; font-size: 10px; }
     .ion-catalog-grid { display: grid; max-height: 410px; grid-template-columns: repeat(auto-fill,minmax(91px,1fr)); gap: 6px; padding: 10px; overflow-y: auto; overscroll-behavior: contain; scrollbar-color: #3a4439 transparent; scrollbar-width: thin; }
+    .ion-catalog-empty { grid-column: 1 / -1; margin: 0; padding: 18px 8px; color: #8d988c; font-size: 9px; line-height: 1.5; text-align: center; }
     .ion-catalog-button { display: grid; min-width: 0; min-height: 55px; align-content: center; justify-items: start; gap: 3px; padding: 7px 8px; border: 1px solid rgba(235,239,224,.075); border-radius: 9px; color: #c8d0c4; background: linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.012)); text-align: left; cursor: pointer; transition: border-color .2s var(--motion-ease),background .2s var(--motion-ease),transform .2s var(--motion-ease),box-shadow .2s var(--motion-ease); }
     .ion-catalog-button:hover { transform: translateY(-1px); border-color: rgba(201,239,119,.32); background: rgba(201,239,119,.055); }
     .ion-catalog-button:focus-visible { outline: 2px solid rgba(201,239,119,.78); outline-offset: 2px; }
@@ -1643,6 +1646,17 @@
       --accent-ink: #10251f;
       --ambient-glow: rgba(94, 195, 165, .16);
       --radius: 20px;
+      --category-alkali: color-mix(in srgb, #a84454 90%, var(--accent) 10%);
+      --category-alkaline-earth: color-mix(in srgb, #8f6030 90%, var(--accent) 10%);
+      --category-transition: color-mix(in srgb, #776b24 90%, var(--accent) 10%);
+      --category-post-transition: color-mix(in srgb, #425c9e 90%, var(--accent) 10%);
+      --category-metalloid: color-mix(in srgb, #16766c 90%, var(--accent) 10%);
+      --category-nonmetal: color-mix(in srgb, #3e752d 90%, var(--accent) 10%);
+      --category-halogen: color-mix(in srgb, #76651e 90%, var(--accent) 10%);
+      --category-noble-gas: color-mix(in srgb, #67418c 90%, var(--accent) 10%);
+      --category-lanthanide: color-mix(in srgb, #b26521 90%, var(--accent) 10%);
+      --category-actinide: color-mix(in srgb, #933d68 90%, var(--accent) 10%);
+      --category-unknown: color-mix(in srgb, #393944 90%, var(--accent) 10%);
     }
 
     :root[data-theme="ocean"] {
@@ -1899,6 +1913,112 @@
       background: linear-gradient(145deg, color-mix(in srgb, var(--surface-raised) calc(78% - var(--glass-transparency, 0%)), transparent), color-mix(in srgb, var(--surface) calc(72% - var(--glass-transparency, 0%)), transparent));
       box-shadow: 0 22px 60px rgba(0,0,0,.15), inset 0 1px rgba(255,255,255,.025);
     }
+    .table-shell {
+      padding: 14px;
+      background:
+        radial-gradient(ellipse at 50% 0, color-mix(in srgb, var(--accent) 8%, transparent), transparent 62%),
+        linear-gradient(145deg, color-mix(in srgb, var(--surface-raised) calc(82% - var(--glass-transparency, 0%)), transparent), color-mix(in srgb, var(--surface) calc(78% - var(--glass-transparency, 0%)), transparent));
+    }
+    .table-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 2px 3px 14px;
+    }
+    .table-control-copy { display: grid; gap: 4px; }
+    .table-control-title { color: var(--ink); font-size: 11px; font-weight: 680; }
+    .table-control-hint { color: var(--muted); font-size: 9px; }
+    .display-mode {
+      display: inline-flex;
+      gap: 3px;
+      padding: 3px;
+      border: 1px solid color-mix(in srgb, var(--accent) 17%, var(--line));
+      border-radius: 12px;
+      background: color-mix(in srgb, var(--page) 62%, var(--surface));
+    }
+    .display-mode button {
+      min-height: 31px;
+      padding: 0 11px;
+      border: 1px solid transparent;
+      border-radius: 9px;
+      color: var(--muted);
+      background: transparent;
+      font-size: 9px;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    .display-mode button[aria-pressed="true"] {
+      border-color: color-mix(in srgb, var(--accent) 32%, transparent);
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 11%, var(--surface));
+      box-shadow: inset 0 1px color-mix(in srgb, white 8%, transparent);
+    }
+    .table-inner { position: relative; }
+    .group-label { color: color-mix(in srgb, var(--muted) 78%, var(--accent)); }
+    .element {
+      border-color: color-mix(in srgb, var(--tile-color) 82%, var(--accent) 18%);
+      border-radius: 10px;
+      background: linear-gradient(145deg, var(--tile-color), color-mix(in srgb, var(--tile-color) 90%, var(--page) 10%));
+      box-shadow: inset 0 1px color-mix(in srgb, white 10%, transparent), 0 7px 15px rgba(0,0,0,.19);
+    }
+    .element::after {
+      position: absolute;
+      top: 0;
+      left: 24%;
+      right: 24%;
+      height: 2px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--accent) 76%, white);
+      content: "";
+      opacity: .58;
+      pointer-events: none;
+    }
+    .element:hover, .element:focus-visible {
+      box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 60%, transparent), 0 13px 27px rgba(0,0,0,.28);
+      outline-color: color-mix(in srgb, var(--accent) 82%, white);
+    }
+    .element.is-match { box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 80%, white), 0 0 18px color-mix(in srgb, var(--accent) 30%, transparent); }
+    .element-name, .element-mass, .element-position { display: none; }
+    .periodic-grid[data-density="full"] { grid-template-rows: repeat(9, minmax(calc(64px * var(--element-scale)), 1fr)); }
+    .periodic-grid[data-density="full"] .element {
+      min-height: calc(64px * var(--element-scale));
+      gap: 2px;
+      padding: 6px 3px 4px;
+      border-radius: 10px;
+    }
+    .periodic-grid[data-density="full"] .element-name {
+      display: block;
+      margin-top: 1px;
+      color: rgba(255,255,255,.92);
+      font-size: calc(clamp(6px, .75vw, 8px) * var(--element-scale));
+      font-weight: 570;
+    }
+    .periodic-grid[data-density="full"] .element-mass {
+      display: block;
+      color: rgba(255,255,255,.84);
+      font-size: calc(7px * var(--element-scale));
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+    .periodic-grid[data-density="full"] .element-position {
+      display: block;
+      color: rgba(255,255,255,.72);
+      font-size: calc(6px * var(--element-scale));
+      line-height: 1;
+    }
+    #periodicPage:not([hidden]) ~ #contactNudge { width: min(250px,calc(100vw - 32px)); }
+    #periodicPage:not([hidden]) ~ #contactNudge .contact-nudge-card {
+      padding: 13px;
+      background: color-mix(in srgb,var(--surface-raised) 78%,transparent);
+    }
+    .placeholder {
+      border-color: color-mix(in srgb, var(--accent) 28%, var(--line));
+      background: color-mix(in srgb, var(--accent) 4%, var(--surface));
+    }
+    .placeholder:hover { background: color-mix(in srgb, var(--accent) 11%, var(--surface)); }
+    .legend-dot { box-shadow: 0 0 10px color-mix(in srgb, var(--dot) 42%, transparent); }
     .study-lesson-card, .lesson-card, .thermo-lesson, .lab-rule-card, .lab-material-card,
     .virtual-lab-panel, .chem-interactive, .thermo-card, .molecule-card, .property-example,
     .balancing-rule, .solution-tool {
@@ -2318,28 +2438,28 @@
       <span class="nav-section-label" aria-hidden="true">Explore</span>
       <button class="page-tab" id="periodicTab" type="button" role="tab" aria-label="Periodic table" data-icon="▦" aria-selected="true" aria-controls="periodicPage"><span class="page-tab-label">Periodic table</span><span class="update-badge">Updated!</span></button></button>
       <button class="page-tab" id="bohrTab" type="button" role="tab" aria-label="Bohr model" data-icon="◎" aria-selected="false" aria-controls="bohrPage" tabindex="-1"><span class="page-tab-label">Bohr model</span></button>
-      <button class="page-tab" id="lewisTab" type="button" role="tab" aria-label="Lewis diagrams" data-icon="∴" aria-selected="false" aria-controls="lewisPage" tabindex="-1"><span class="page-tab-label">Lewis diagrams</span></button>
-      <button class="page-tab" id="moleculeTab" type="button" role="tab" aria-label="Molecular shapes" data-icon="◇" aria-selected="false" aria-controls="moleculePage" tabindex="-1"><span class="page-tab-label">Molecular shapes</span></button>
-      <button class="page-tab" id="builderTab" type="button" role="tab" aria-label="Build an AXE molecule" data-icon="⌬" aria-selected="false" aria-controls="builderPage" tabindex="-1"><span class="page-tab-label">Build an AXE molecule</span></button>
+      <button class="page-tab" id="lewisTab" type="button" role="tab" aria-label="Lewis diagrams" data-icon="∴" aria-selected="false" aria-controls="lewisPage" tabindex="-1"><span class="page-tab-label">Lewis diagrams</span><span class="update-badge">New Molecules!</span></button>
+      <button class="page-tab" id="moleculeTab" type="button" role="tab" aria-label="Molecular shapes" data-icon="◇" aria-selected="false" aria-controls="moleculePage" tabindex="-1"><span class="page-tab-label">Molecular shapes</span><span class="update-badge">New Molecules!</span></button>
+      <button class="page-tab" id="builderTab" type="button" role="tab" aria-label="Build an AXE molecule" data-icon="⌬" aria-selected="false" aria-controls="builderPage" tabindex="-1"><span class="page-tab-label">Build an AXE molecule</span><span class="update-badge">Updated!</span></button>
       <button class="page-tab" id="thermoTab" type="button" role="tab" aria-label="Thermochemistry" data-icon="↗" aria-selected="false" aria-controls="thermoPage" tabindex="-1"><span class="page-tab-label">Thermochemistry</span></button>
       <button class="page-tab" id="labTab" type="button" role="tab" aria-label="Science lab" data-icon="⚗" aria-selected="false" aria-controls="labPage" tabindex="-1"><span class="page-tab-label">Science lab</span></button>
       <button class="page-tab" id="bondsTab" type="button" role="tab" aria-label="Types of bonds" data-icon="∞" aria-selected="false" aria-controls="bondsPage" tabindex="-1"><span class="page-tab-label">Types of bonds</span></button>
       <button class="page-tab" id="propertiesTab" type="button" role="tab" aria-label="Properties" data-icon="◈" aria-selected="false" aria-controls="propertiesPage" tabindex="-1"><span class="page-tab-label">Properties</span></button>
       <button class="page-tab" id="reactionsTab" type="button" role="tab" aria-label="Chemical reactions" data-icon="⇌" aria-selected="false" aria-controls="reactionsPage" tabindex="-1"><span class="page-tab-label">Chemical reactions</span></button>
-      <button class="page-tab" id="stoichiometryTab" type="button" role="tab" aria-label="Stoichiometry" data-icon="⚖" aria-selected="false" aria-controls="stoichiometryPage" tabindex="-1"><span class="page-tab-label">Stoichiometry<span class="update-badge">New Tools!</span></span></button>
+      <button class="page-tab" id="stoichiometryTab" type="button" role="tab" aria-label="Stoichiometry" data-icon="⚖" aria-selected="false" aria-controls="stoichiometryPage" tabindex="-1"><span class="page-tab-label">Stoichiometry</span></button>
       <button class="page-tab" id="statesMatterTab" type="button" role="tab" aria-label="States of Matter" data-icon="◌" aria-selected="false" aria-controls="statesMatterPage" tabindex="-1"><span class="page-tab-label">States of Matter</span></button>
       <button class="page-tab" id="ionsTab" type="button" role="tab" aria-label="Ions" data-icon="⊕" aria-selected="false" aria-controls="ionsPage" tabindex="-1"><span class="page-tab-label">Ions</span></button>
-      <button class="page-tab" id="acidsBasesTab" type="button" role="tab" aria-label="Acids, bases &amp; pH" data-icon="pH" aria-selected="false" aria-controls="acidsBasesPage" tabindex="-1"><span class="page-tab-label">Acids, bases &amp; pH<span class="update-badge">New!</span></span></button>
-      <button class="page-tab" id="solutionsTab" type="button" role="tab" aria-label="Solutions &amp; solubility" data-icon="∿" aria-selected="false" aria-controls="solutionsPage" tabindex="-1"><span class="page-tab-label">Solutions &amp; solubility<span class="update-badge">New!</span></span></button>
+      <button class="page-tab" id="acidsBasesTab" type="button" role="tab" aria-label="Acids, bases &amp; pH" data-icon="pH" aria-selected="false" aria-controls="acidsBasesPage" tabindex="-1"><span class="page-tab-label">Acids, bases &amp; pH</span></button>
+      <button class="page-tab" id="solutionsTab" type="button" role="tab" aria-label="Solutions &amp; solubility" data-icon="∿" aria-selected="false" aria-controls="solutionsPage" tabindex="-1"><span class="page-tab-label">Solutions &amp; solubility</span></button>
     </div>
     <div class="nav-section" role="presentation">
       <span class="nav-section-label" aria-hidden="true">Study</span>
-      <button class="page-tab" id="virtualLabTab" type="button" role="tab" aria-label="Virtual lab" data-icon="⚗" aria-selected="false" aria-controls="virtualLabPage" tabindex="-1"><span class="page-tab-label">Virtual lab<span class="update-badge">New!</span><span class="update-badge">Beta 2</span></span></button>
+      <button class="page-tab" id="virtualLabTab" type="button" role="tab" aria-label="Virtual lab" data-icon="⚗" aria-selected="false" aria-controls="virtualLabPage" tabindex="-1"><span class="page-tab-label">Virtual lab<span class="update-badge">Beta 2</span></span></button>
       <button class="page-tab" id="studyLessonsTab" type="button" role="tab" aria-label="Lessons" data-icon="📖" aria-selected="false" aria-controls="studyLessonsPage" tabindex="-1"><span class="page-tab-label">Lessons</span></button>
       <button class="page-tab" id="flashcardsTab" type="button" role="tab" aria-label="Flashcards" data-icon="▤" aria-selected="false" aria-controls="flashcardsPage" tabindex="-1"><span class="page-tab-label">Flashcards</span></button>
       <button class="page-tab" id="learningTab" type="button" role="tab" aria-label="Learning path" data-icon="➤" aria-selected="false" aria-controls="learningPage" tabindex="-1"><span class="page-tab-label">Learning path</span></button>
       <button class="page-tab" id="lessonsTab" type="button" role="tab" aria-label="Practice Quizzes" data-icon="✓" aria-selected="false" aria-controls="lessonsPage" tabindex="-1"><span class="page-tab-label">Practice Quizzes</span></button>
-      <button class="page-tab" id="chemaiTab" type="button" role="tab" data-icon="✳" aria-selected="false" aria-controls="chemaiPage" tabindex="-1"><span class="page-tab-label">Chema <span class="update-badge">Updated!</span> <span class="update-badge">Beta 4</span></span></button>
+      <button class="page-tab" id="chemaiTab" type="button" role="tab" data-icon="✳" aria-selected="false" aria-controls="chemaiPage" tabindex="-1"><span class="page-tab-label">Chema <span class="update-badge">Updated!</span> <span class="update-badge">Beta 5</span></span></button>
     </div>
     <div class="nav-section" role="presentation">
       <span class="nav-section-label" aria-hidden="true">More</span>
@@ -2384,6 +2504,16 @@
     </section>
 
     <section class="table-shell" aria-label="Periodic table of elements">
+      <div class="table-controls">
+        <div class="table-control-copy">
+          <span class="table-control-title">Element cards</span>
+          <span class="table-control-hint">Choose how much information appears.</span>
+        </div>
+        <div class="display-mode" role="group" aria-label="Element tile detail">
+          <button type="button" data-tile-density="minimal" aria-pressed="true">Minimal</button>
+          <button type="button" data-tile-density="full" aria-pressed="false">Full data</button>
+        </div>
+      </div>
       <div class="table-inner">
         <div class="group-labels" id="groupLabels" aria-hidden="true"></div>
         <div class="periodic-grid" id="periodicGrid"></div>
@@ -2601,9 +2731,9 @@
   <main id="builderPage" role="tabpanel" aria-labelledby="builderTab" hidden>
     <section class="intro builder-intro">
       <div>
-        <p class="eyebrow">Your atoms, your arrangement</p>
+        <p class="eyebrow">Your domains, your arrangement</p>
         <h1>Build an <em>AXE molecule.</em></h1>
-        <p class="intro-copy">Choose a central atom, add bonded atoms and lone pairs, and watch VSEPR turn your AXE formula into a molecular shape.</p>
+        <p class="intro-copy">Set the bonded atoms (X) and lone pairs (E) around a generic central atom (A) to explore its VSEPR shape.</p>
       </div>
       <div class="intro-aside" aria-label="Builder limits">
         <div class="stat"><strong>2–6</strong><span>electron domains</span></div>
@@ -2611,42 +2741,20 @@
       </div>
     </section>
 
-    <section class="builder-presets" aria-label="Start from an example">
-      <span class="builder-presets-label">Start with an example</span>
-      <button class="builder-preset" type="button" data-builder-preset="water">H₂O · AX₂E₂</button>
-      <button class="builder-preset" type="button" data-builder-preset="ammonia">NH₃ · AX₃E</button>
-      <button class="builder-preset" type="button" data-builder-preset="methane">CH₄ · AX₄</button>
-      <button class="builder-preset" type="button" data-builder-preset="sulfur-hexafluoride">SF₆ · AX₆</button>
-      <button class="builder-preset" type="button" data-builder-preset="xenon-tetrafluoride">XeF₄ · AX₄E₂</button>
-      <button class="builder-preset" type="button" data-builder-preset="chlorine-trifluoride">ClF₃ · AX₃E₂</button>
+    <section class="builder-presets" aria-label="Common AXE arrangements">
+      <span class="builder-presets-label">Choose an AXE pattern</span>
+      <button class="builder-preset" type="button" data-builder-preset="bent">AX₂E₂ · Bent</button>
+      <button class="builder-preset" type="button" data-builder-preset="pyramidal">AX₃E · Trigonal pyramidal</button>
+      <button class="builder-preset" type="button" data-builder-preset="tetrahedral">AX₄ · Tetrahedral</button>
+      <button class="builder-preset" type="button" data-builder-preset="octahedral">AX₆ · Octahedral</button>
+      <button class="builder-preset" type="button" data-builder-preset="square-planar">AX₄E₂ · Square planar</button>
+      <button class="builder-preset" type="button" data-builder-preset="t-shaped">AX₃E₂ · T-shaped</button>
     </section>
 
     <section class="builder-workbench" aria-label="Build and preview an AXE molecule">
       <article class="molecule-card builder-controls">
         <h2>Choose your domains</h2>
-        <p>A is the center, X counts bonded atoms, and E counts lone pairs on the center. Keep the total at six domains or fewer.</p>
-        <div class="builder-field">
-          <label for="builderCentral">Central atom (A)</label>
-          <select class="builder-select" id="builderCentral">
-            <option value="C">Carbon (C)</option>
-            <option value="N">Nitrogen (N)</option>
-            <option value="O" selected>Oxygen (O)</option>
-            <option value="S">Sulfur (S)</option>
-            <option value="P">Phosphorus (P)</option>
-            <option value="Cl">Chlorine (Cl)</option>
-            <option value="Xe">Xenon (Xe)</option>
-          </select>
-        </div>
-        <div class="builder-field">
-          <label for="builderLigand">Bonded atom type (X)</label>
-          <select class="builder-select" id="builderLigand">
-            <option value="H" selected>Hydrogen (H)</option>
-            <option value="F">Fluorine (F)</option>
-            <option value="Cl">Chlorine (Cl)</option>
-            <option value="O">Oxygen (O)</option>
-            <option value="N">Nitrogen (N)</option>
-          </select>
-        </div>
+        <p>A is the generic central atom, X represents each bonded atom, and E represents each lone pair. Keep the total at six electron domains or fewer.</p>
         <div class="builder-field">
           <div class="builder-range-head">
             <label for="builderX">Bonded atoms (X)</label>
@@ -2663,7 +2771,7 @@
           <input class="builder-range" id="builderE" type="range" min="0" max="4" step="1" value="2">
           <div class="builder-range-ends"><span>0 pairs</span><span id="builderEMax">4 pairs max</span></div>
         </div>
-        <button class="builder-reset" id="builderReset" type="button">Reset to H₂O</button>
+        <button class="builder-reset" id="builderReset" type="button">Reset to AX₂E₂</button>
       </article>
       <div class="builder-result">
         <section class="molecule-overview builder-result-overview" aria-live="polite">
@@ -2683,92 +2791,6 @@
         </article>
         <p class="builder-note" id="builderAngle"></p>
       </div>
-      <script>
-        (() => {
-          const centralSelect = document.getElementById('builderCentral');
-          const ligandSelect = document.getElementById('builderLigand');
-          const xSlider = document.getElementById('builderX');
-          const eSlider = document.getElementById('builderE');
-          const eMaxLabel = document.getElementById('builderEMax');
-          const controlsCard = document.querySelector('.builder-controls');
-
-          // Add a clean status pill showing the active rule for the chosen central atom
-          const ruleHint = document.createElement('p');
-          ruleHint.className = 'builder-rule-hint';
-          ruleHint.style.cssText = 'font-size: 0.85rem; color: var(--accent, #c9ef77); margin: -4px 0 12px; opacity: 0.9;';
-          centralSelect.parentElement?.insertAdjacentElement('afterend', ruleHint);
-
-          const ATOM_LIMITS = {
-            C:  { maxDomains: 4, maxX: 4, note: 'Carbon (Period 2): up to 4 total domains (X + E ≤ 4)' },
-            N:  { maxDomains: 4, maxX: 4, note: 'Nitrogen (Period 2): up to 4 total domains (X + E ≤ 4)' },
-            O:  { maxDomains: 4, maxX: 3, note: 'Oxygen (Period 2): up to 3 bonded atoms, 4 domains max' },
-            P:  { maxDomains: 6, maxX: 6, note: 'Phosphorus (Period 3): expanded octet up to 6 domains' },
-            S:  { maxDomains: 6, maxX: 6, note: 'Sulfur (Period 3): expanded octet up to 6 domains' },
-            Cl: { maxDomains: 6, maxX: 6, note: 'Chlorine (Period 3): expanded octet up to 6 domains' },
-            Xe: { maxDomains: 6, maxX: 6, note: 'Xenon (Period 5): expanded octet up to 6 domains' }
-          };
-
-          function syncSliders(source) {
-            const atom = centralSelect.value;
-            const limit = ATOM_LIMITS[atom] || { maxDomains: 6, maxX: 6, note: '' };
-            ruleHint.textContent = limit.note;
-
-            // 1. Update X slider max and right-end label cleanly
-            xSlider.min = 2;
-            xSlider.max = limit.maxX;
-            const xEndSpan = xSlider.parentElement?.querySelector('.builder-range-ends span:last-child');
-            if (xEndSpan) xEndSpan.textContent = `${limit.maxX} atoms`;
-
-            let x = Math.min(Math.max(Number(xSlider.value), 2), limit.maxX);
-            xSlider.value = x;
-
-            // 2. Keep E slider anchored at min = 0 so the track scale never looks broken
-            const allowedMaxE = Math.max(0, limit.maxDomains - x);
-            eSlider.min = 0;
-            eSlider.max = Math.max(1, allowedMaxE); // Keep track width > 0 so thumb renders properly
-
-            let e = Math.min(Math.max(Number(eSlider.value), 0), allowedMaxE);
-            eSlider.value = e;
-
-            // Visually lock E slider only when 0 pairs is the sole option (e.g., X = 4 on Carbon)
-            const isELocked = allowedMaxE === 0;
-            eSlider.disabled = isELocked;
-            eSlider.style.opacity = isELocked ? '0.45' : '1';
-
-            // 3. Let native app update first, then fix the bottom-right label so it stays accurate
-            if (source !== 'native') {
-              xSlider.dispatchEvent(new Event('input', { bubbles: true }));
-              eSlider.dispatchEvent(new Event('input', { bubbles: true }));
-            }
-
-            requestAnimationFrame(() => {
-              if (eMaxLabel) {
-                eMaxLabel.textContent = isELocked
-                  ? '0 pairs (full)'
-                  : `${allowedMaxE} ${allowedMaxE === 1 ? 'pair' : 'pairs'} max`;
-              }
-          });
-        }
-
-        centralSelect.addEventListener('change', () => syncSliders('central'), true);
-        ligandSelect.addEventListener('change', () => syncSliders('ligand'), true);
-
-        xSlider.addEventListener('input', (ev) => {
-          if (ev.isTrusted) syncSliders('x');
-        }, true);
-
-        eSlider.addEventListener('input', (ev) => {
-          if (ev.isTrusted) syncSliders('e');
-        }, true);
-
-        document.getElementById('builderReset')?.addEventListener('click', () => {
-          setTimeout(() => syncSliders('reset'), 0);
-        });
-
-        syncSliders('init');
-      })();
-
-    </script>
     </section>
 
     <section class="diagram-grid builder-diagrams" aria-label="Generated Lewis and VSEPR diagrams">
@@ -2781,80 +2803,7 @@
         <div class="diagram-box" id="builderVsepr"></div>
       </article>
     </section>
-    <p class="molecule-footnote">The builder is an AXE/VSEPR learning model, not a chemical-validity checker. Bond order is shown as single in the Lewis sketch; real valence, resonance, bond angles, polarity, and 3D structure depend on the specific molecule.</p>
-    <script>
-    (() => {
-      const centralSelect = document.getElementById('builderCentral');
-      const xSlider = document.getElementById('builderX');
-      const eSlider = document.getElementById('builderE');
-      const eMaxLabel = document.getElementById('builderEMax');
-
-      // Elements before Phosphorus (Period 2) obey the octet rule (max 4 X)
-      const OCTET_LIMITED_ELEMENTS = new Set(['C', 'N', 'O']);
-      const EXPANDED_MAX_X = 8; // Max bonded atoms for P, S, Cl, Xe, etc.
-
-      // Unlock base slider ranges
-      xSlider.min = 0;
-      eSlider.min = 0;
-      eSlider.max = 4;
-      if (eMaxLabel) eMaxLabel.textContent = '4 pairs max';
-
-      // Keep eSlider from being forcibly clamped down by the original app
-      const originalMaxDesc = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'max');
-      Object.defineProperty(eSlider, 'max', {
-        get() { return originalMaxDesc.get.call(this); },
-        set(val) { originalMaxDesc.set.call(this, Math.max(Number(val), 4)); }
-      });
-
-      // Update X slider limit based on the selected central atom
-      function applyElementValenceRules() {
-        const atom = centralSelect.value;
-        const isOctetLimited = OCTET_LIMITED_ELEMENTS.has(atom);
-        const maxX = isOctetLimited ? 4 : EXPANDED_MAX_X;
-
-        xSlider.max = maxX;
-
-        // Update the right-hand label ("4 atoms" vs "8 atoms")
-        const xEnds = xSlider.parentElement?.querySelector('.builder-range-ends span:last-child');
-        if (xEnds) xEnds.textContent = `${maxX} atoms`;
-
-        // If current X exceeds the new limit (e.g., switching from Xe to O), clamp it down
-        if (Number(xSlider.value) > maxX) {
-          xSlider.value = maxX;
-        }
-
-        // Trigger the app's native UI/3D update
-        xSlider.dispatchEvent(new Event('input', { bubbles: true }));
-      }
-
-      // Listen for central atom changes (capture phase ensures we update max before the app reads it)
-      centralSelect.addEventListener('change', applyElementValenceRules, true);
-
-      // Add the XeF6 (AX6E1) preset button to test expanded valence
-      const presetBar = document.querySelector('.builder-presets');
-      if (presetBar && !document.querySelector('[data-builder-preset="xenon-hexafluoride"]')) {
-        const xef6Btn = document.createElement('button');
-        xef6Btn.className = 'builder-preset';
-        xef6Btn.type = 'button';
-        xef6Btn.dataset.builderPreset = 'xenon-hexafluoride';
-        xef6Btn.textContent = 'XeF₆ · AX₆E';
-        xef6Btn.onclick = () => {
-          centralSelect.value = 'Xe';
-          document.getElementById('builderLigand').value = 'F';
-          applyElementValenceRules();
-          xSlider.value = 6;
-          eSlider.value = 1;
-          xSlider.dispatchEvent(new Event('input', { bubbles: true }));
-          eSlider.dispatchEvent(new Event('input', { bubbles: true }));
-        };
-        presetBar.appendChild(xef6Btn);
-      }
-
-      // Run once on startup for the currently selected atom
-      applyElementValenceRules();
-      console.log('✅ Valence rules active: C/N/O capped at 4 X; P/S/Cl/Xe unlocked.');
-    })();
-    </script>
+    <p class="molecule-footnote">A is a generic central atom, X represents bonded atoms, and E represents lone pairs. This visualizes VSEPR arrangements rather than a specific chemical formula.</p>
   </main>
 
   <main id="thermoPage" role="tabpanel" aria-labelledby="thermoTab" hidden>
@@ -3770,7 +3719,7 @@
       <div>
         <p class="eyebrow">Your chemistry study buddy</p>
         <h1>Meet <em>Chema, Your Study Buddy.</em></h1>
-        <p class="intro-copy">Ask about elements, bonding, molecular shapes, states of matter, stoichiometry, thermochemistry, or lab safety. Chema’s built-in guide answers right in your browser and can jump you to the matching page.</p>
+        <p class="intro-copy">Ask about elements, reactions, or convert between word sentences and chemical equations, plus bonding, molecular shapes, states of matter, stoichiometry, thermochemistry, and lab safety. Chema’s built-in guide answers right in your browser and can jump you to the matching page.</p>
       </div>
       <div class="intro-aside" aria-label="Assistant details"><div class="stat"><strong>24/7</strong><span>study help</span></div></div>
     </section>
@@ -3792,6 +3741,8 @@
           <button class="chema-prompt" type="button">How do I convert grams to moles?</button>
           <button class="chema-prompt" type="button">What happens to particles when water boils?</button>
           <button class="chema-prompt" type="button">Balance H2 + O2 -&gt; H2O</button>
+          <button class="chema-prompt" type="button">Write an equation for hydrogen reacting with oxygen to form water</button>
+          <button class="chema-prompt" type="button">Turn 2H2 + O2 -&gt; 2H2O into a word sentence</button>
           <button class="chema-prompt" type="button">How many electrons are in Fe3+?</button>
           <button class="chema-prompt" type="button">Why is water bent and polar?</button>
           <button class="chema-prompt" type="button">Show me a Bohr model of oxygen</button>
@@ -3817,7 +3768,8 @@
       <div><p class="eyebrow">Fresh from the lab</p><h1>Update <em>log.</em></h1><p class="intro-copy">A quick record of what’s new in your chemistry guide.</p></div>
     </section>
     <section class="update-list" aria-label="Website updates">
-      <article class="molecule-card update-entry"><p>Version 2.0.3</p><h2>Updated Periodic Table<span class="update-badge">LATEST</span><span class="update-badge">MINOR UPDATE</span></h2><p>Added density and information facts for elements. Bug fixes to overlapping inputs</p></article>
+      <article class="molecule-card update-entry"><p>Version 2.1.0</p><h2>Added More Molecules and redesigned Periodic table and AXE builder<span class="update-badge">LATEST</span><span class="update-badge">MAJOR UPDATE</span></h2><p>Added More Molecules to 3 Sections and changed AXE builder to use AXE, not other elements to avoid impossible molecules. Redesigned the Periodic Table to have minimal and full versions. Chema can now form chemical equation and sentences from your equation/sentences</p></article>
+      <article class="molecule-card update-entry"><p>Version 2.0.3</p><h2>Updated Periodic Table<span class="update-badge">MINOR UPDATE</span></h2><p>Added density and information facts for elements. Bug fixes to overlapping inputs</p></article>
       <article class="molecule-card update-entry"><p>Version 2.0.2</p><h2>New settings<span class="update-badge">MINOR UPDATE</span></h2><p>Added a transparency and liquid slider to change the intensity. Also add a reduce motion</p></article>
       <article class="molecule-card update-entry"><p>Version 2.0.1</p><h2>Bug Fix to Virtual Lab Sandbox<span class="update-badge">MINOR UPDATE</span></h2><p>Fixed the Virtual Sandbox due to limited "Mix Predictions" and improved the Site Guide. </p></article>
       <article class="molecule-card update-entry"><p>Version 2.0.0</p><h2>UI Overhaul and Added 5 New Tools<span class="update-badge">MAJOR UPDATE</span></h2><p>Redesigned the entire site to glassmorphic design, added 5 new themes, and added 2 New tools for Stoichiometry, added a Acids, bases & pH and Solutions & solubility section, with a interactive virtual sandbox (beta 1). Improved Chema (Beta 4), and added a streak to learning path. If you want to save your progress accross platforms, theres now a feature where you can copy a unique code and paste it into your other devices, which will load EVERY progress and setting you had on the previous device. Updated the reset phrase to "Reset_Progress" avoiding confusions </p></article>
@@ -4468,6 +4420,10 @@
       <div class="ion-explorer-layout">
         <section class="ion-catalog-panel" aria-label="Ion collection">
           <div class="ion-catalog-heading"><strong>Ion collection</strong><span>Select an ion to inspect it</span></div>
+          <label class="search-wrap ion-search-wrap">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.7" cy="8.7" r="5.6" stroke="currentColor" stroke-width="1.5"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <input class="search ion-search" id="ionSearch" type="search" placeholder="Search ions by name or formula…" aria-label="Search ions" aria-controls="ionCatalogGrid" autocomplete="off">
+          </label>
           <div class="ion-catalog-grid" id="ionCatalogGrid" aria-label="Available ions"></div>
         </section>
         <article class="ion-detail-card" aria-live="polite">
@@ -4844,17 +4800,17 @@
   <script>
     let activeLanguage="en";
     const categoryColors = {
-      "Alkali metal": "#a84454",
-      "Alkaline earth metal": "#8f6030",
-      "Transition metal": "#776b24",
-      "Post-transition metal": "#425c9e",
-      "Metalloid": "#16766c",
-      "Reactive nonmetal": "#3e752d",
-      "Halogen": "#76651e",
-      "Noble gas": "#67418c",
-      "Lanthanide": "#b26521",
-      "Actinide": "#933d68",
-      "Unknown": "#393944"
+      "Alkali metal": "var(--category-alkali)",
+      "Alkaline earth metal": "var(--category-alkaline-earth)",
+      "Transition metal": "var(--category-transition)",
+      "Post-transition metal": "var(--category-post-transition)",
+      "Metalloid": "var(--category-metalloid)",
+      "Reactive nonmetal": "var(--category-nonmetal)",
+      "Halogen": "var(--category-halogen)",
+      "Noble gas": "var(--category-noble-gas)",
+      "Lanthanide": "var(--category-lanthanide)",
+      "Actinide": "var(--category-actinide)",
+      "Unknown": "var(--category-unknown)"
     };
 
     const rawElements = [
@@ -5161,7 +5117,7 @@
         tile.style.gridRow = String(element.period);
         tile.style.setProperty("--tile-color", categoryColors[element.category]);
         tile.setAttribute("aria-label", `${element.number}, ${element.name}, ${element.category}`);
-        tile.innerHTML = `<span class="atomic-number">${element.number}</span><span class="element-symbol">${element.symbol}</span><span class="element-name">${element.name}</span>`;
+        tile.innerHTML = `<span class="atomic-number">${element.number}</span><span class="element-symbol">${element.symbol}</span><span class="element-name">${element.name}</span><span class="element-mass">${element.mass} u</span><span class="element-position">P${element.period}</span>`;
         tile.addEventListener("click", () => selectElement(element.number));
         grid.append(tile);
       });
@@ -5187,6 +5143,39 @@
         option.textContent = category;
         select.append(option);
       });
+    }
+
+    const tileDensityStorageKey = "Chemicafe-element-tile-density-v1";
+    function setTileDensity(density, persist = true) {
+      if (!["minimal", "full"].includes(density)) throw new Error(`Unsupported element tile density: ${density}`);
+      grid.dataset.density = density;
+      document.querySelectorAll("[data-tile-density]").forEach(button => {
+        button.setAttribute("aria-pressed", String(button.dataset.tileDensity === density));
+      });
+      if (persist) {
+        try {
+          localStorage.setItem(tileDensityStorageKey, density);
+        } catch (error) {
+          console.error("Could not save the element tile display preference.", error);
+        }
+      }
+    }
+
+    function initializeTileDensity() {
+      let density = "minimal";
+      try {
+        const saved = localStorage.getItem(tileDensityStorageKey);
+        if (saved !== null) {
+          if (!["minimal", "full"].includes(saved)) throw new Error("Saved element tile density is invalid.");
+          density = saved;
+        }
+      } catch (error) {
+        console.error("Could not load the element tile display preference.", error);
+      }
+      document.querySelectorAll("[data-tile-density]").forEach(button => {
+        button.addEventListener("click", () => setTileDensity(button.dataset.tileDensity));
+      });
+      setTileDensity(density, false);
     }
 
     function setCategory(category) {
@@ -6388,6 +6377,33 @@
         imf:["Dipole–dipole","London dispersion"],imfNote:"IF₅ is a real example of an AX₅E square-pyramidal molecule.",
         atoms:[{symbol:"I",x:250,y:155,partial:"δ+",central:true,lonePairs:[-90]},{symbol:"F",x:250,y:35,partial:"δ−",lonePairs:[]},{symbol:"F",x:130,y:155,partial:"δ−",lonePairs:[]},{symbol:"F",x:370,y:155,partial:"δ−",lonePairs:[]},{symbol:"F",x:190,y:230,partial:"δ−",lonePairs:[]},{symbol:"F",x:310,y:230,partial:"δ−",lonePairs:[]}],
         bonds:[[0,1,1],[0,2,1],[0,3,1],[0,4,1],[0,5,1]],dipole:{from:[250,265],to:[250,195]},cancel:false
+      },
+            {
+        id:"sulfur-trioxide",name:"Sulfur trioxide",formula:"SO₃",axe:"AX₃",electronGeometry:"Trigonal planar",shape:"Trigonal planar",angle:"120°",
+        central:"S",summary:"Three S–O bonding domains lie in one plane, 120° apart. Resonance makes all three S–O bonds equivalent.",
+        polarity:"Nonpolar molecule",dipoleText:"The three equal S–O bond dipoles cancel in the trigonal plane.",
+        bondDipoles:"Each bond points toward O; three equal vectors 120° apart sum to zero.",
+        imf:["London dispersion"],imfNote:"Compare with SO₂: adding one more oxygen removes the lone pair and the net dipole.",
+        atoms:[{symbol:"S",x:250,y:155,partial:"δ+",central:true,lonePairs:[]},{symbol:"O",x:250,y:45,partial:"δ−",lonePairs:[-150,-30]},{symbol:"O",x:120,y:230,partial:"δ−",lonePairs:[120,180]},{symbol:"O",x:380,y:230,partial:"δ−",lonePairs:[0,60]}],
+        bonds:[[0,1,2],[0,2,2],[0,3,2]],dipole:null,cancel:true
+      },
+      {
+        id:"phosphorus-trichloride",name:"Phosphorus trichloride",formula:"PCl₃",axe:"AX₃E",electronGeometry:"Tetrahedral",shape:"Trigonal pyramidal",angle:"≈100°",
+        central:"P",summary:"Three P–Cl bonds and one lone pair make four electron domains, giving a trigonal-pyramidal molecule.",
+        polarity:"Polar",dipoleText:"The pyramidal shape keeps the P–Cl bond dipoles from cancelling.",
+        bondDipoles:"The three bond dipoles point toward Cl and do not sum to zero in the pyramid.",
+        imf:["Dipole–dipole","London dispersion"],imfNote:"Compare with BCl₃: the lone pair on P changes planar and nonpolar into pyramidal and polar.",
+        atoms:[{symbol:"P",x:250,y:150,partial:"δ+",central:true,lonePairs:[-90]},{symbol:"Cl",x:150,y:215,partial:"δ−",lonePairs:[90,150,210]},{symbol:"Cl",x:250,y:260,partial:"δ−",lonePairs:[30,90,150]},{symbol:"Cl",x:350,y:215,partial:"δ−",lonePairs:[-30,30,90]}],
+        bonds:[[0,1,1],[0,2,1],[0,3,1]],dipole:{from:[425,110],to:[425,200]},cancel:false
+      },
+      {
+        id:"dichloromethane",name:"Dichloromethane",formula:"CH₂Cl₂",axe:"AX₄",electronGeometry:"Tetrahedral",shape:"Tetrahedral at carbon",angle:"≈109.5°",
+        central:"C",summary:"Carbon has four bonding domains, but two are C–Cl and two are C–H, so the tetrahedron is not symmetric in charge.",
+        polarity:"Polar",dipoleText:"The net dipole points toward the side with both chlorines.",
+        bondDipoles:"The two C–Cl dipoles add together and are not cancelled by the weak C–H dipoles.",
+        imf:["Dipole–dipole","London dispersion"],imfNote:"Same shape as CCl₄ and CH₄, but polar: shape alone doesn't decide polarity.",
+        atoms:[{symbol:"C",x:250,y:155,partial:"δ+",central:true,lonePairs:[]},{symbol:"Cl",x:130,y:75,partial:"δ−",lonePairs:[155,-145,-85]},{symbol:"Cl",x:370,y:75,partial:"δ−",lonePairs:[-95,-35,25]},{symbol:"H",x:140,y:232,partial:"δ+",lonePairs:[]},{symbol:"H",x:360,y:232,partial:"δ+",lonePairs:[]}],
+        bonds:[[0,1,1],[0,2,1],[0,3,1],[0,4,1]],dipole:{from:[250,262],to:[250,190]},cancel:false
       }
     ];
 
@@ -6540,12 +6556,12 @@
     }
 
     const builderPresets = {
-      water:{central:"O",ligand:"H",x:2,e:2},
-      ammonia:{central:"N",ligand:"H",x:3,e:1},
-      methane:{central:"C",ligand:"H",x:4,e:0},
-      "sulfur-hexafluoride":{central:"S",ligand:"F",x:6,e:0},
-      "xenon-tetrafluoride":{central:"Xe",ligand:"F",x:4,e:2},
-      "chlorine-trifluoride":{central:"Cl",ligand:"F",x:3,e:2}
+      bent:{x:2,e:2},
+      pyramidal:{x:3,e:1},
+      tetrahedral:{x:4,e:0},
+      octahedral:{x:6,e:0},
+      "square-planar":{x:4,e:2},
+      "t-shaped":{x:3,e:2}
     };
 
     function builderGeometry(domains, lonePairs) {
@@ -6576,12 +6592,6 @@
     function builderAxe(x, e) {
       const subscript = value => String(value).replace(/[0-9]/g,digit=>"₀₁₂₃₄₅₆₇₈₉"[Number(digit)]);
       return `AX${x===1?"":subscript(x)}${e?`E${e===1?"":subscript(e)}`:""}`;
-    }
-
-    function builderFormula(central, ligand, x) {
-      const subscript = count => count > 1 ? String(count).replace(/[0-9]/g,digit=>"₀₁₂₃₄₅₆₇₈₉"[Number(digit)]) : "";
-      if (ligand==="H"&&(central==="O"||central==="S")) return `H${subscript(x)}${central}`;
-      return central===ligand ? `${central}${subscript(x+1)}` : `${central}${ligand}${subscript(x)}`;
     }
 
     function builderDomainSlots(domains) {
@@ -6624,13 +6634,12 @@
     }
 
     function renderBuilder() {
-      const central = document.getElementById("builderCentral").value;
-      const ligand = document.getElementById("builderLigand").value;
       const x = Number(document.getElementById("builderX").value);
       const e = Number(document.getElementById("builderE").value);
       const domains = x + e;
       const {electronGeometry,shape,angle} = builderGeometry(domains,e);
       const axe = builderAxe(x,e);
+      const central = "A";
       const slots = builderDomainSlots(domains);
       const lonePairSlots = builderLonePairSlots(slots,domains,e);
       const lonePairSet = new Set(lonePairSlots);
@@ -6638,21 +6647,20 @@
       const bonds = [];
       slots.filter(slot=>!lonePairSet.has(slot)).forEach(slot=>{
         const atomIndex = atoms.length;
-        atoms.push({symbol:ligand,x:slot.x,y:slot.y,lonePairs:[]});
+        atoms.push({symbol:"X",x:slot.x,y:slot.y,lonePairs:[]});
         bonds.push([0,atomIndex,1]);
       });
-      const formula = builderFormula(central,ligand,x);
       const molecule = {
-        name:`${central} center · ${x} bonded atom${x===1?"":"s"}`,
-        formula,axe,electronGeometry,shape,angle,central,
+        name:`${axe} arrangement`,
+        formula:axe,axe,electronGeometry,shape,angle,central,
         atoms,bonds
       };
 
       document.getElementById("builderXValue").textContent = `${x} atom${x===1?"":"s"}`;
       document.getElementById("builderEValue").textContent = `${e} pair${e===1?"":"s"}`;
       document.getElementById("builderName").textContent = `${shape} shape`;
-      document.getElementById("builderFormula").textContent = formula;
-      document.getElementById("builderSummary").textContent = `${axe}: ${x} bonding domain${x===1?"":"s"} and ${e} lone pair${e===1?"":"s"} give ${domains} electron domains around ${central}.`;
+      document.getElementById("builderFormula").textContent = axe;
+      document.getElementById("builderSummary").textContent = `${axe}: ${x} bonded atom${x===1?"":"s"} and ${e} lone pair${e===1?"":"s"} around A make ${domains} electron domains.`;
       document.getElementById("builderAxe").textContent = axe;
       document.getElementById("builderElectronGeometry").textContent = electronGeometry;
       document.getElementById("builderShape").textContent = shape;
@@ -6665,14 +6673,14 @@
     function setBuilderPreset(preset) {
       const controls = builderPresets[preset];
       if (!controls) return;
-      document.getElementById("builderCentral").value = controls.central;
-      document.getElementById("builderLigand").value = controls.ligand;
       const xControl = document.getElementById("builderX");
       const eControl = document.getElementById("builderE");
       xControl.value = controls.x;
       const maxLonePairs = 6 - controls.x;
       eControl.max = String(maxLonePairs);
       eControl.value = controls.e;
+      eControl.disabled = maxLonePairs === 0;
+      eControl.style.opacity = eControl.disabled ? "0.45" : "1";
       document.getElementById("builderEMax").textContent = `${maxLonePairs} pair${maxLonePairs===1?"":"s"} max`;
       renderBuilder();
     }
@@ -6684,16 +6692,17 @@
         const maxLonePairs = 6 - Number(xControl.value);
         eControl.max = String(maxLonePairs);
         if (Number(eControl.value)>maxLonePairs) eControl.value = String(maxLonePairs);
+        eControl.disabled = maxLonePairs === 0;
+        eControl.style.opacity = eControl.disabled ? "0.45" : "1";
         document.getElementById("builderEMax").textContent = `${maxLonePairs} pair${maxLonePairs===1?"":"s"} max`;
         renderBuilder();
       };
-      ["builderCentral","builderLigand"].forEach(id=>document.getElementById(id).addEventListener("change",renderBuilder));
       xControl.addEventListener("input",updateControls);
       eControl.addEventListener("input",renderBuilder);
       document.querySelectorAll("[data-builder-preset]").forEach(button=>{
         button.addEventListener("click",()=>setBuilderPreset(button.dataset.builderPreset));
       });
-      document.getElementById("builderReset").addEventListener("click",()=>setBuilderPreset("water"));
+      document.getElementById("builderReset").addEventListener("click",()=>setBuilderPreset("bent"));
       updateControls();
     }
 
@@ -8436,6 +8445,61 @@
         name:"Carbon disulfide",formula:"CS₂",description:"Carbon forms a double bond to each sulfur; each sulfur has two lone pairs.",
         atoms:[{symbol:"C",x:250,y:165,lonePairs:[]},{symbol:"S",x:115,y:165,lonePairs:[90,270]},{symbol:"S",x:385,y:165,lonePairs:[90,270]}],
         bonds:[{from:0,to:1,order:2},{from:0,to:2,order:2}]
+      },
+            carbonMonoxide:{
+        name:"Carbon monoxide",formula:"CO",description:"Carbon and oxygen share a triple bond and each keeps one lone pair. Formal charges are −1 on carbon and +1 on oxygen.",
+        atoms:[{symbol:"C",x:190,y:165,lonePairs:[180]},{symbol:"O",x:310,y:165,lonePairs:[0]}],
+        bonds:[{from:0,to:1,order:3}]
+      },
+      hydrogenFluoride:{
+        name:"Hydrogen fluoride",formula:"HF",description:"Hydrogen and fluorine share one bonding pair; fluorine has three lone pairs.",
+        atoms:[{symbol:"H",x:165,y:165,lonePairs:[]},{symbol:"F",x:335,y:165,lonePairs:[0,90,270]}],
+        bonds:[{from:0,to:1,order:1}]
+      },
+      sulfurDioxide:{
+        name:"Sulfur dioxide",formula:"SO₂",description:"One resonance structure: sulfur has one double bond, one single bond and a lone pair, giving a bent shape. The double bond can sit on either oxygen.",
+        atoms:[{symbol:"S",x:250,y:140,lonePairs:[270]},{symbol:"O",x:145,y:225,lonePairs:[90,165,240]},{symbol:"O",x:355,y:225,lonePairs:[0,90]}],
+        bonds:[{from:0,to:1,order:1},{from:0,to:2,order:2}]
+      },
+      ozone:{
+        name:"Ozone",formula:"O₃",description:"A classic resonance example. The central oxygen has one double bond, one single bond and a lone pair, and the two resonance forms swap the bonds.",
+        atoms:[{symbol:"O",x:250,y:140,lonePairs:[270]},{symbol:"O",x:145,y:225,lonePairs:[90,165,240]},{symbol:"O",x:355,y:225,lonePairs:[0,90]}],
+        bonds:[{from:0,to:1,order:1},{from:0,to:2,order:2}]
+      },
+      carbonTetrachloride:{
+        name:"Carbon tetrachloride",formula:"CCl₄",description:"Carbon forms four single bonds to chlorine, and each chlorine keeps three lone pairs.",
+        atoms:[{symbol:"C",x:250,y:165,lonePairs:[]},{symbol:"Cl",x:250,y:70,lonePairs:[180,270,0]},{symbol:"Cl",x:250,y:260,lonePairs:[0,90,180]},{symbol:"Cl",x:145,y:165,lonePairs:[90,180,270]},{symbol:"Cl",x:355,y:165,lonePairs:[270,0,90]}],
+        bonds:[{from:0,to:1,order:1},{from:0,to:2,order:1},{from:0,to:3,order:1},{from:0,to:4,order:1}]
+      },
+      berylliumChloride:{
+        name:"Beryllium chloride",formula:"BeCl₂",description:"Beryllium forms two single bonds and has only four valence electrons, an incomplete octet.",
+        atoms:[{symbol:"Be",x:250,y:165,lonePairs:[]},{symbol:"Cl",x:130,y:165,lonePairs:[90,180,270]},{symbol:"Cl",x:370,y:165,lonePairs:[270,0,90]}],
+        bonds:[{from:0,to:1,order:1},{from:0,to:2,order:1}]
+      },
+      phosphorusPentachloride:{
+        name:"Phosphorus pentachloride",formula:"PCl₅",description:"Phosphorus forms five single bonds, an expanded octet with 10 electrons. The shape is trigonal bipyramidal.",
+        atoms:[{symbol:"P",x:250,y:165,lonePairs:[]},{symbol:"Cl",x:250,y:65,lonePairs:[180,270,0]},{symbol:"Cl",x:250,y:265,lonePairs:[0,90,180]},{symbol:"Cl",x:135,y:165,lonePairs:[90,180,270]},{symbol:"Cl",x:355,y:115,lonePairs:[275,335,35]},{symbol:"Cl",x:355,y:215,lonePairs:[325,25,85]}],
+        bonds:[{from:0,to:1,order:1},{from:0,to:2,order:1},{from:0,to:3,order:1},{from:0,to:4,order:1},{from:0,to:5,order:1}]
+      },
+      sulfurHexafluoride:{
+        name:"Sulfur hexafluoride",formula:"SF₆",description:"Sulfur forms six single bonds, an expanded octet with 12 electrons. The shape is octahedral.",
+        atoms:[{symbol:"S",x:250,y:165,lonePairs:[]},{symbol:"F",x:355,y:165,lonePairs:[300,0,60]},{symbol:"F",x:302,y:256,lonePairs:[0,60,120]},{symbol:"F",x:198,y:256,lonePairs:[60,120,180]},{symbol:"F",x:145,y:165,lonePairs:[120,180,240]},{symbol:"F",x:198,y:74,lonePairs:[180,240,300]},{symbol:"F",x:302,y:74,lonePairs:[240,300,0]}],
+        bonds:[{from:0,to:1,order:1},{from:0,to:2,order:1},{from:0,to:3,order:1},{from:0,to:4,order:1},{from:0,to:5,order:1},{from:0,to:6,order:1}]
+      },
+      xenonDifluoride:{
+        name:"Xenon difluoride",formula:"XeF₂",description:"Xenon forms two single bonds and keeps three lone pairs. The shape is linear.",
+        atoms:[{symbol:"Xe",x:250,y:165,lonePairs:[90,210,330]},{symbol:"F",x:130,y:165,lonePairs:[90,180,270]},{symbol:"F",x:370,y:165,lonePairs:[270,0,90]}],
+        bonds:[{from:0,to:1,order:1},{from:0,to:2,order:1}]
+      },
+      xenonTetrafluoride:{
+        name:"Xenon tetrafluoride",formula:"XeF₄",description:"Xenon forms four single bonds and keeps two lone pairs (12 electrons total). The shape is square planar.",
+        atoms:[{symbol:"Xe",x:250,y:165,lonePairs:[45,225]},{symbol:"F",x:250,y:65,lonePairs:[180,270,0]},{symbol:"F",x:250,y:265,lonePairs:[0,90,180]},{symbol:"F",x:145,y:165,lonePairs:[90,180,270]},{symbol:"F",x:355,y:165,lonePairs:[270,0,90]}],
+        bonds:[{from:0,to:1,order:1},{from:0,to:2,order:1},{from:0,to:3,order:1},{from:0,to:4,order:1}]
+      },
+      methanol:{
+        name:"Methanol",formula:"CH₃OH",description:"Carbon forms three C–H bonds and one C–O bond. Oxygen bonds to one hydrogen and keeps two lone pairs.",
+        atoms:[{symbol:"C",x:200,y:165,lonePairs:[]},{symbol:"O",x:310,y:165,lonePairs:[260,325]},{symbol:"H",x:200,y:70,lonePairs:[]},{symbol:"H",x:105,y:165,lonePairs:[]},{symbol:"H",x:200,y:260,lonePairs:[]},{symbol:"H",x:390,y:225,lonePairs:[]}],
+        bonds:[{from:0,to:1,order:1},{from:0,to:2,order:1},{from:0,to:3,order:1},{from:0,to:4,order:1},{from:1,to:5,order:1}]
       }
     };
 
@@ -11233,10 +11297,47 @@
       {id:"C2O4-2",formula:"C₂O₄²⁻",name:"Oxalate ion",charge:-2,kind:"poly-anion",atoms:{C:2,O:4}},
       {id:"CrO4-2",formula:"CrO₄²⁻",name:"Chromate ion",charge:-2,kind:"poly-anion",atoms:{Cr:1,O:4}},
       {id:"Cr2O7-2",formula:"Cr₂O₇²⁻",name:"Dichromate ion",charge:-2,kind:"poly-anion",atoms:{Cr:2,O:7}},
-      {id:"O2-2",formula:"O₂²⁻",name:"Peroxide ion",charge:-2,kind:"poly-anion",atoms:{O:2}}
+      {id:"O2-2",formula:"O₂²⁻",name:"Peroxide ion",charge:-2,kind:"poly-anion",atoms:{O:2}},,
+            // more monatomic cations
+      {id:"Cs+",formula:"Cs⁺",name:"Cesium ion",charge:1,kind:"mono-cation",atoms:{Cs:1}},
+      {id:"Rb+",formula:"Rb⁺",name:"Rubidium ion",charge:1,kind:"mono-cation",atoms:{Rb:1}},
+      {id:"Sr2+",formula:"Sr²⁺",name:"Strontium ion",charge:2,kind:"mono-cation",atoms:{Sr:1}},
+      {id:"Ni2+",formula:"Ni²⁺",name:"Nickel(II) ion",charge:2,kind:"mono-cation",atoms:{Ni:1}},
+      {id:"Co2+",formula:"Co²⁺",name:"Cobalt(II) ion",charge:2,kind:"mono-cation",atoms:{Co:1}},
+      {id:"Co3+",formula:"Co³⁺",name:"Cobalt(III) ion",charge:3,kind:"mono-cation",atoms:{Co:1}},
+      {id:"Mn2+",formula:"Mn²⁺",name:"Manganese(II) ion",charge:2,kind:"mono-cation",atoms:{Mn:1}},
+      {id:"Cr3+",formula:"Cr³⁺",name:"Chromium(III) ion",charge:3,kind:"mono-cation",atoms:{Cr:1}},
+      {id:"Cd2+",formula:"Cd²⁺",name:"Cadmium ion",charge:2,kind:"mono-cation",atoms:{Cd:1}},
+      {id:"Hg2+",formula:"Hg²⁺",name:"Mercury(II) ion",charge:2,kind:"mono-cation",atoms:{Hg:1}},
+      {id:"Sn4+",formula:"Sn⁴⁺",name:"Tin(IV) ion",charge:4,kind:"mono-cation",atoms:{Sn:1}},
+      {id:"Pb4+",formula:"Pb⁴⁺",name:"Lead(IV) ion",charge:4,kind:"mono-cation",atoms:{Pb:1}},
+      {id:"Au3+",formula:"Au³⁺",name:"Gold(III) ion",charge:3,kind:"mono-cation",atoms:{Au:1}},
+
+      // polyatomic cation
+      {id:"Hg2+2",formula:"Hg₂²⁺",name:"Mercury(I) ion",charge:2,kind:"poly-cation",atoms:{Hg:2}},
+
+      // monatomic anion
+      {id:"Se2-",formula:"Se²⁻",name:"Selenide ion",charge:-2,kind:"mono-anion",atoms:{Se:1}},
+
+      // polyatomic anions
+      {id:"HS-",formula:"HS⁻",name:"Hydrogen sulfide ion",charge:-1,kind:"poly-anion",atoms:{H:1,S:1}},
+      {id:"SCN-",formula:"SCN⁻",name:"Thiocyanate ion",charge:-1,kind:"poly-anion",atoms:{S:1,C:1,N:1}},
+      {id:"OCN-",formula:"OCN⁻",name:"Cyanate ion",charge:-1,kind:"poly-anion",atoms:{O:1,C:1,N:1}},
+      {id:"HCOO-",formula:"HCOO⁻",name:"Formate ion",charge:-1,kind:"poly-anion",atoms:{H:1,C:1,O:2}},
+      {id:"HSO3-",formula:"HSO₃⁻",name:"Hydrogen sulfite ion",charge:-1,kind:"poly-anion",atoms:{H:1,S:1,O:3}},
+      {id:"S2O3-2",formula:"S₂O₃²⁻",name:"Thiosulfate ion",charge:-2,kind:"poly-anion",atoms:{S:2,O:3}},
+      {id:"BrO3-",formula:"BrO₃⁻",name:"Bromate ion",charge:-1,kind:"poly-anion",atoms:{Br:1,O:3}},
+      {id:"IO3-",formula:"IO₃⁻",name:"Iodate ion",charge:-1,kind:"poly-anion",atoms:{I:1,O:3}},
+      {id:"IO4-",formula:"IO₄⁻",name:"Periodate ion",charge:-1,kind:"poly-anion",atoms:{I:1,O:4}},
+      {id:"MnO4-2",formula:"MnO₄²⁻",name:"Manganate ion",charge:-2,kind:"poly-anion",atoms:{Mn:1,O:4}},
+      {id:"SiO3-2",formula:"SiO₃²⁻",name:"Silicate ion",charge:-2,kind:"poly-anion",atoms:{Si:1,O:3}},
+      {id:"PO3-3",formula:"PO₃³⁻",name:"Phosphite ion",charge:-3,kind:"poly-anion",atoms:{P:1,O:3}},
+      {id:"AsO4-3",formula:"AsO₄³⁻",name:"Arsenate ion",charge:-3,kind:"poly-anion",atoms:{As:1,O:4}},
+      {id:"BO3-3",formula:"BO₃³⁻",name:"Borate ion",charge:-3,kind:"poly-anion",atoms:{B:1,O:3}}
     ];
     let activeIonId="SO4-2";
     let activeIonFilter="all";
+    let activeIonSearch="";
     const matterStateDetails={
       solid:{title:"Solid",description:"Particles are tightly packed and vibrate around fixed positions. The sample keeps its own shape and volume."},
       liquid:{title:"Liquid",description:"Particles stay close together but can move past one another. The sample flows, keeps a fixed volume, and takes its container’s shape."},
@@ -11493,14 +11594,49 @@
       return translateValue(({ "mono-cation":"Monatomic cation","mono-anion":"Monatomic anion","poly-cation":"Polyatomic cation","poly-anion":"Polyatomic anion"})[ion.kind]);
     }
     function visibleIons() {
-      if(activeIonFilter==="polyatomic")return ionCatalog.filter(ion=>ion.kind.startsWith("poly-"));
-      if(activeIonFilter==="mono-cation"||activeIonFilter==="mono-anion")return ionCatalog.filter(ion=>ion.kind===activeIonFilter);
-      return ionCatalog;
+      let candidates=ionCatalog;
+      if(activeIonFilter==="polyatomic")candidates=ionCatalog.filter(ion=>ion.kind.startsWith("poly-"));
+      else if(activeIonFilter==="mono-cation"||activeIonFilter==="mono-anion")candidates=ionCatalog.filter(ion=>ion.kind===activeIonFilter);
+      const query=normalizeIonSearch(activeIonSearch);
+      const formulaQuery=normalizeIonFormula(activeIonSearch);
+      if(!query)return candidates;
+      return candidates.filter(ion=>{
+        const elementNames=Object.keys(ion.atoms).flatMap(symbol=>{
+          const element=elements.find(item=>item.symbol===symbol);
+          return [symbol,element?.name||"",element?translateValue(element.name):""];
+        });
+        const searchable=normalizeIonSearch(`${ion.name} ${translateValue(ion.name)} ${ion.kind} ${ion.charge} ${elementNames.join(" ")}`);
+        return normalizeIonFormula(ion.formula).includes(formulaQuery)||searchable.includes(query);
+      });
+    }
+    function normalizeIonFormula(value) {
+      return String(value)
+        .replace(/[₀₁₂₃₄₅₆₇₈₉]/g,digit=>String("₀₁₂₃₄₅₆₇₈₉".indexOf(digit)))
+        .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g,digit=>String("⁰¹²³⁴⁵⁶⁷⁸⁹".indexOf(digit)))
+        .replace(/⁺/g,"+").replace(/⁻/g,"-").replace(/[−–—]/g,"-")
+        .replace(/[^A-Za-z0-9+-]/g,"");
+    }
+    function normalizeIonSearch(value) {
+      return String(value).toLocaleLowerCase().normalize("NFD")
+        .replace(/[\u0300-\u036f]/g,"")
+        .replace(/[₀₁₂₃₄₅₆₇₈₉]/g,digit=>String("₀₁₂₃₄₅₆₇₈₉".indexOf(digit)))
+        .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g,digit=>String("⁰¹²³⁴⁵⁶⁷⁸⁹".indexOf(digit)))
+        .replace(/[−–—]/g,"-")
+        .replace(/[^a-z0-9\u3400-\u9fff+-]/g,"");
     }
     function renderIonCatalog() {
       const catalog=document.getElementById("ionCatalogGrid");
       catalog.replaceChildren();
-      visibleIons().forEach(ion=>{
+      const ions=visibleIons();
+      if(!ions.length) {
+        const empty=document.createElement("p");
+        empty.className="ion-catalog-empty";
+        empty.setAttribute("role","status");
+        empty.textContent=translateValue("No ions match your search.");
+        catalog.append(empty);
+        return;
+      }
+      ions.forEach(ion=>{
         const button=document.createElement("button");
         button.type="button";
         button.className="ion-catalog-button";
@@ -11613,7 +11749,14 @@
         const button=event.target.closest("[data-ion-filter]");
         if(!button)return;
         activeIonFilter=button.dataset.ionFilter;
-        if(!visibleIons().some(ion=>ion.id===activeIonId))activeIonId=visibleIons()[0].id;
+        const matches=visibleIons();
+        if(matches.length&&!matches.some(ion=>ion.id===activeIonId))activeIonId=matches[0].id;
+        renderIonExplorer();
+      });
+      document.getElementById("ionSearch").addEventListener("input",event=>{
+        activeIonSearch=event.target.value;
+        const matches=visibleIons();
+        if(matches.length&&!matches.some(ion=>ion.id===activeIonId))activeIonId=matches[0].id;
         renderIonExplorer();
       });
       document.getElementById("ionCatalogGrid").addEventListener("click",event=>{
@@ -11944,10 +12087,13 @@
 
     const chemaSpanishTerms = [
       ["cuántos","how many"],["cuántas","how many"],["cuánto","how many"],["salpicadura","splash"],["salpicó","splash"],["ojos","eyes"],["piel","skin"],["ácido","chemical"],
+      ["ecuación química","chemical equation"],["ecuación","equation"],["reacción","reaction"],["palabras","words"],["oración","sentence"],["frase","sentence"],["escribir","write"],["escribe","write"],["traducir","translate"],["traduce","translate"],
+      ["reaccionando con","reacting with"],["reacciona con","reacts with"],["reaccionan con","react with"],["para producir","to produce"],["para formar","to form"],["se descompone en","decomposes into"],
       ["estados de la materia","states of matter"],["estados de agregación","states of matter"],["estado de la materia","state of matter"],["cambio de estado","phase change"],["cambio de fase","phase change"],["cambios de fase","phase changes"],["sólido","solid"],["sólida","solid"],["líquido","liquid"],["líquida","liquid"],["gaseoso","gas"],["gaseosa","gas"],["partículas","particles"],["hielo","ice"],["fusión","melting"],["derretir","melt"],["congelación","freezing"],["congelar","freeze"],["evaporación","evaporation"],["evaporar","evaporate"],["ebullición","boiling"],["hirviendo","boiling"],["hierve","boiling"],["hervir","boil"],["condensación","condensation"],["sublimación","sublimation"],["deposición","deposition"],["comparar","compare"],["diferencia","difference"],["balancear","balance"],["balancea","balance"],
       ["masa atómica promedio","average atomic mass"],["estequiometría","stoichiometry"],["proporción molar","mole ratio"],["reactivo limitante","limiting reactant"],["composición porcentual","percent composition"],["porcentaje en masa","mass percent"],["rendimiento teórico","theoretical yield"],["reactivo en exceso","excess reactant"],["punto de equivalencia","equivalence point"],["concentración de iones hidrógeno","hydrogen ion concentration"],["concentración de hidróxido","hydroxide concentration"],["ácidos","acids"],["bases","bases"],["ácido","acid"],["ácida","acidic"],["básico","basic"],["básica","basic"],["resonancia","resonance"],["deslocalizado","delocalized"],["electrones de valencia","valence electrons"],["carga neta","net charge"],["convertir","convert"],["laboratorio","lab"],["seguridad","safety"],["grados celsius","°C"],["promedio ponderado","weighted average"],["número atómico","atomic number"],["masa molar","molar mass"],["masa de fórmula","formula mass"],["calor específico","specific heat"],["calorimetría","calorimetry"],["configuración electrónica","electron configuration"],["tabla periódica","periodic table"],["electronegatividad","electronegativity"],["radio atómico","atomic radius"],["enlace covalente","covalent bond"],["enlace iónico","ionic bond"],["enlace metálico","metallic bond"],["puente de hidrógeno","hydrogen bond"],["par solitario","lone pair"],["geometría molecular","molecular geometry"],["forma molecular","molecular shape"],["abundancia isotópica","isotope abundance"],["neutrones","neutrons"],["neutrón","neutron"],["protones","protons"],["protón","proton"],["electrones","electrons"],["electrón","electron"],["isótopos","isotopes"],["isótopo","isotope"],["átomos","atoms"],["átomo","atom"],["moléculas","molecules"],["molécula","molecule"],["elementos","elements"],["elemento","element"],["iones","ions"],["ion","ion"],["calor","heat"],["energía","energy"],["masa","mass"],["moles","moles"],["mol","mol"],["gramos","grams"],["gramo","gram"],["polaridad","polarity"],["polar","polar"],["enlace","bond"],["forma","shape"],["electrón","electron"],["neutro","neutral"],["neutra","neutral"],["reactivo","reactant"],["reactiva","reactant"],["limitante","limiting"],["carbono","carbon"],["oxígeno","oxygen"],["hidrógeno","hydrogen"],["hierro","iron"],["cobre","copper"],["sodio","sodium"],["cloro","chlorine"],["agua","water"]
     ];
     const chemaChineseTerms = [
+      ["化学方程式","chemical equation"],["文字方程式","word equation"],["反应生成"," to produce "],["分解成"," decomposes into "],["分解为"," decomposes into "],["翻译","translate"],["句子","sentence"],["文字","words"],["方程式","equation"],["写出","write"],["与"," and "],["和"," and "],["反应"," react "],["生成"," produce "],
       ["物质的状态","states of matter"],["物质状态","states of matter"],["物态变化","phase change"],["相变","phase change"],["百分组成","percent composition"],["质量百分比","mass percent"],["理论产量","theoretical yield"],["过量反应物","excess reactant"],["当量点","equivalence point"],["氢离子浓度","hydrogen ion concentration"],["氢氧根浓度","hydroxide concentration"],["酸性","acidic"],["碱性","basic"],["酸","acid"],["碱","base"],["共振","resonance"],["离域","delocalized"],["价电子","valence electrons"],["净电荷","net charge"],["固态","solid"],["固体","solid"],["液态","liquid"],["液体","liquid"],["气态","gas"],["气体","gas"],["等离子体","plasma"],["熔化","melting"],["融化","melting"],["凝固","freezing"],["冻结","freezing"],["蒸发","evaporation"],["沸腾","boiling"],["凝结","condensation"],["升华","sublimation"],["凝华","deposition"],["室温","room temperature"],["冰","ice"],["比较","compare"],["区别","difference"],["配平","balance"],
       ["平均原子質量","average atomic mass"],["化學計量","stoichiometry"],["化学计量","stoichiometry"],["限量反應物","limiting reactant"],["限量反应物","limiting reactant"],["摩爾比","mole ratio"],["摩尔比","mole ratio"],["原子序數","atomic number"],["摩爾質量","molar mass"],["比熱容","specific heat"],["量熱法","calorimetry"],["電子排布","electron configuration"],["電子構型","electron configuration"],["元素週期表","periodic table"],["電負性","electronegativity"],["原子半徑","atomic radius"],["共價鍵","covalent bond"],["離子鍵","ionic bond"],["金屬鍵","metallic bond"],["氫鍵","hydrogen bond"],["孤對電子","lone pair"],["分子幾何","molecular geometry"],["分子形狀","molecular shape"],["同位素豐度","isotope abundance"],["質子","proton"],["電子","electron"],["同位素","isotope"],["原子","atom"],["分子","molecule"],["元素","element"],["離子","ion"],["熱量","heat"],["能量","energy"],["質量","mass"],["摩爾","mol"],["克","g"],["多少","how many "],["幾多","how many "],["碳","carbon"],["氧","oxygen"],["氫","hydrogen"],["鐵","iron"],["銅","copper"],["鈉","sodium"],["氯","chlorine"],["水","water"],
       ["摄氏度","°C"],["攝氏度","°C"],["濺到","splash"],["溅到","splash"],["濺","splash"],["溅","splash"],["眼睛","eyes"],["化學品","chemical"],["化学品","chemical"],["實驗室","lab"],["实验室","lab"],["安全","safety"],["平均原子質量","average atomic mass"],["平均原子质量","average atomic mass"],["加權平均","weighted average"],["加权平均","weighted average"],["原子序數","atomic number"],["摩爾質量","molar mass"],["摩尔质量","molar mass"],["式量","formula mass"],["比熱容","specific heat"],["比热容","specific heat"],["量熱法","calorimetry"],["量热法","calorimetry"],["電子排布","electron configuration"],["电子排布","electron configuration"],["電子構型","electron configuration"],["电子构型","electron configuration"],["元素週期表","periodic table"],["元素周期表","periodic table"],["電負性","electronegativity"],["电负性","electronegativity"],["原子半徑","atomic radius"],["原子半径","atomic radius"],["共價鍵","covalent bond"],["共价键","covalent bond"],["離子鍵","ionic bond"],["离子键","ionic bond"],["金屬鍵","metallic bond"],["金属键","metallic bond"],["氫鍵","hydrogen bond"],["氢键","hydrogen bond"],["孤對電子","lone pair"],["孤对电子","lone pair"],["分子幾何","molecular geometry"],["分子几何","molecular geometry"],["分子形狀","molecular shape"],["分子形状","molecular shape"],["同位素豐度","isotope abundance"],["同位素丰度","isotope abundance"],["中子","neutron"],["質子","proton"],["质子","proton"],["電子","electron"],["电子","electron"],["同位素","isotope"],["原子","atom"],["分子","molecule"],["元素","element"],["離子","ion"],["离子","ion"],["熱量","heat"],["热量","heat"],["能量","energy"],["質量","mass"],["质量","mass"],["摩爾","mol"],["摩尔","mol"],["克","g"],["极性","polarity"],["極性","polarity"],["極性分子","polar molecule"],["键","bond"],["鍵","bond"],["形状","shape"],["形狀","shape"],["碳","carbon"],["氧","oxygen"],["氢","hydrogen"],["氫","hydrogen"],["铁","iron"],["鐵","iron"],["铜","copper"],["銅","copper"],["钠","sodium"],["鈉","sodium"],["氯","chlorine"],["水","water"]
@@ -12282,9 +12428,9 @@
     }
 
     function chemaJumpLabel(tab) {
-      const pageName=({periodic:"Periodic table",bohr:"Bohr model",lewis:"Lewis diagrams",molecule:"Molecular shapes",builder:"AXE builder",thermo:"Thermochemistry",lab:"Science lab",bonds:"Types of bonds",stoichiometry:"Stoichiometry",statesMatter:"States of Matter",ions:"Ions",acidsBases:"Acids, bases & pH",learning:"Learning path"})[tab]||"guide";
-      if(activeLanguage==="es")return `Abrir ${({periodic:"tabla periódica",bohr:"modelo de Bohr",lewis:"diagramas de Lewis",molecule:"formas moleculares",builder:"constructor AXE",thermo:"termoquímica",lab:"laboratorio",bonds:"tipos de enlaces",stoichiometry:"estequiometría",statesMatter:"estados de la materia",ions:"iones",acidsBases:"ácidos, bases y pH",learning:"ruta de aprendizaje"})[tab]||"guía"}`;
-      if(activeLanguage.startsWith("zh-"))return `打开${({periodic:"元素周期表",bohr:"玻尔模型",lewis:"路易斯结构",molecule:"分子形状",builder:"AXE 构建器",thermo:"热化学",lab:"实验室",bonds:"化学键类型",stoichiometry:"化学计量",statesMatter:"物质状态",ions:"离子",acidsBases:"酸、碱与 pH",learning:"学习路径"})[tab]||"指南"}`;
+      const pageName=({periodic:"Periodic table",bohr:"Bohr model",lewis:"Lewis diagrams",molecule:"Molecular shapes",builder:"AXE builder",thermo:"Thermochemistry",lab:"Science lab",bonds:"Types of bonds",reactions:"Chemical reactions",stoichiometry:"Stoichiometry",statesMatter:"States of Matter",ions:"Ions",acidsBases:"Acids, bases & pH",learning:"Learning path"})[tab]||"guide";
+      if(activeLanguage==="es")return `Abrir ${({periodic:"tabla periódica",bohr:"modelo de Bohr",lewis:"diagramas de Lewis",molecule:"formas moleculares",builder:"constructor AXE",thermo:"termoquímica",lab:"laboratorio",bonds:"tipos de enlaces",reactions:"reacciones químicas",stoichiometry:"estequiometría",statesMatter:"estados de la materia",ions:"iones",acidsBases:"ácidos, bases y pH",learning:"ruta de aprendizaje"})[tab]||"guía"}`;
+      if(activeLanguage.startsWith("zh-"))return `打开${({periodic:"元素周期表",bohr:"玻尔模型",lewis:"路易斯结构",molecule:"分子形状",builder:"AXE 构建器",thermo:"热化学",lab:"实验室",bonds:"化学键类型",reactions:"化学反应",stoichiometry:"化学计量",statesMatter:"物质状态",ions:"离子",acidsBases:"酸、碱与 pH",learning:"学习路径"})[tab]||"指南"}`;
       return `Open ${pageName}`;
     }
 
@@ -12312,9 +12458,207 @@
       if(/stoich|mole|mol\b|avogadro|limiting reactant|mole ratio|percent composition|theoretical yield/.test(text))return "stoichiometry";
       if(/calorimetry|thermochem|enthalpy|entropy|gibbs|heat|energy/.test(text))return "thermo";
       if(/ionic|covalent|metallic|bond/.test(text))return "bonds";
+      if(/equation|reaction|reacts? with|reacting with|decompos|combust|burns?/.test(text))return "reactions";
       if(/lesson|quiz|learn|practice/.test(text))return "learning";
       if(/element|periodic table|atomic number|proton|neutron|electron|isotope|ion/.test(text))return "periodic";
       return null;
+    }
+
+    const chemaDiatomicElements=new Set(["H","N","O","F","Cl","Br","I"]);
+    const chemaCommonReactionCompounds=[
+      {formula:"H2O",name:"Water",aliases:["water","steam","water vapor"]},
+      {formula:"H2O2",name:"Hydrogen peroxide",aliases:["hydrogen peroxide"]},
+      {formula:"CO2",name:"Carbon dioxide",aliases:["carbon dioxide"]},
+      {formula:"CO",name:"Carbon monoxide",aliases:["carbon monoxide"]},
+      {formula:"CH4",name:"Methane",aliases:["methane","natural gas"]},
+      {formula:"C2H6",name:"Ethane",aliases:["ethane"]},
+      {formula:"C3H8",name:"Propane",aliases:["propane"]},
+      {formula:"C2H6O",name:"Ethanol",aliases:["ethanol","ethyl alcohol"]},
+      {formula:"NH3",name:"Ammonia",aliases:["ammonia"]},
+      {formula:"NaCl",name:"Sodium chloride",aliases:["sodium chloride","table salt"]},
+      {formula:"HCl",name:"Hydrogen chloride",aliases:["hydrogen chloride","hydrochloric acid"]},
+      {formula:"NaOH",name:"Sodium hydroxide",aliases:["sodium hydroxide","lye"]},
+      {formula:"H2SO4",name:"Sulfuric acid",aliases:["sulfuric acid"]},
+      {formula:"HNO3",name:"Nitric acid",aliases:["nitric acid"]},
+      {formula:"CaCO3",name:"Calcium carbonate",aliases:["calcium carbonate","limestone","chalk"]},
+      {formula:"CaO",name:"Calcium oxide",aliases:["calcium oxide","quicklime"]},
+      {formula:"MgO",name:"Magnesium oxide",aliases:["magnesium oxide"]},
+      {formula:"Al2O3",name:"Aluminum oxide",aliases:["aluminum oxide","aluminium oxide"]},
+      {formula:"Fe2O3",name:"Iron(III) oxide",aliases:["iron(iii) oxide","iron oxide","rust","ferric oxide"]},
+      {formula:"FeO",name:"Iron(II) oxide",aliases:["iron(ii) oxide"]},
+      {formula:"MgCl2",name:"Magnesium chloride",aliases:["magnesium chloride"]},
+      {formula:"ZnCl2",name:"Zinc chloride",aliases:["zinc chloride"]},
+      {formula:"ZnS",name:"Zinc sulfide",aliases:["zinc sulfide","zinc sulphide"]},
+      {formula:"FeS",name:"Iron(II) sulfide",aliases:["iron sulfide","iron(ii) sulfide","iron sulphide"]},
+      {formula:"AgNO3",name:"Silver nitrate",aliases:["silver nitrate"]},
+      {formula:"NaNO3",name:"Sodium nitrate",aliases:["sodium nitrate"]},
+      {formula:"AgCl",name:"Silver chloride",aliases:["silver chloride"]},
+      {formula:"KClO3",name:"Potassium chlorate",aliases:["potassium chlorate"]},
+      {formula:"KCl",name:"Potassium chloride",aliases:["potassium chloride"]},
+      {formula:"KMnO4",name:"Potassium permanganate",aliases:["potassium permanganate"]},
+      {formula:"SO2",name:"Sulfur dioxide",aliases:["sulfur dioxide","sulphur dioxide"]},
+      {formula:"SO3",name:"Sulfur trioxide",aliases:["sulfur trioxide","sulphur trioxide"]},
+      {formula:"C6H12O6",name:"Glucose",aliases:["glucose"]},
+      {formula:"CH3COOH",name:"Acetic acid",aliases:["acetic acid","ethanoic acid"]},
+      {formula:"Ca(OH)2",name:"Calcium hydroxide",aliases:["calcium hydroxide","slaked lime"]},
+      {formula:"NaHCO3",name:"Sodium bicarbonate",aliases:["sodium bicarbonate","sodium hydrogen carbonate","baking soda"]},
+      {formula:"Na2CO3",name:"Sodium carbonate",aliases:["sodium carbonate","washing soda"]},
+      {formula:"CaCl2",name:"Calcium chloride",aliases:["calcium chloride"]},
+      {formula:"NH4Cl",name:"Ammonium chloride",aliases:["ammonium chloride"]},
+      {formula:"BaCl2",name:"Barium chloride",aliases:["barium chloride"]},
+      {formula:"Na2SO4",name:"Sodium sulfate",aliases:["sodium sulfate","sodium sulphate"]},
+      {formula:"BaSO4",name:"Barium sulfate",aliases:["barium sulfate","barium sulphate"]}
+    ];
+    const chemaReactionSpecies=[
+      ...elements.map(element=>({
+        formula:chemaDiatomicElements.has(element.symbol)?`${element.symbol}2`:element.symbol,
+        name:element.name,
+        aliases:[element.name.toLowerCase(),...(element.name==="Aluminium"?["aluminum"]:[])]
+      })),
+      ...chemaCommonReactionCompounds
+    ];
+    const chemaReactionNames=new Map(chemaReactionSpecies.map(species=>[species.formula,species.name]));
+    const chemaSpeciesAliases=chemaReactionSpecies.flatMap(species=>species.aliases.map(alias=>({alias:alias.toLowerCase(),species})));
+    const chemaInferredProducts=new Map([
+      ["H2|O2",["H2O"]],["Cl2|Na",["NaCl"]],["Al|O2",["Al2O3"]],["C|O2",["CO2"]],
+      ["H2|N2",["NH3"]],["HCl|NaOH",["NaCl","H2O"]],["AgNO3|NaCl",["AgCl","NaNO3"]],
+      ["BaCl2|Na2SO4",["BaSO4","NaCl"]],["HCl|Zn",["ZnCl2","H2"]],["Mg|O2",["MgO"]]
+    ]);
+
+    function findChemaReactionSpecies(text) {
+      const candidates=[];
+      for(const {alias,species} of chemaSpeciesAliases) {
+        const pattern=new RegExp(`(^|[^a-z])${alias.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}(?=$|[^a-z])`,"g");
+        let match;
+        while((match=pattern.exec(text))!==null)
+          candidates.push({start:match.index+match[1].length,end:pattern.lastIndex,species});
+      }
+      candidates.sort((first,second)=>first.start-second.start||second.end-first.end);
+      const found=[];
+      const formulas=new Set();
+      let occupiedUntil=-1;
+      for(const candidate of candidates) {
+        if(candidate.start<occupiedUntil||formulas.has(candidate.species.formula))continue;
+        found.push(candidate.species);
+        formulas.add(candidate.species.formula);
+        occupiedUntil=candidate.end;
+      }
+      return found;
+    }
+
+    function chemaReactionSentence(reactants,products) {
+      const spanish=activeLanguage==="es";
+      const chinese=activeLanguage.startsWith("zh-");
+      const formatSide=terms=>terms.map(term=>{
+        const localizedName=translateValue(chemaReactionNames.get(term.formula)||term.formula);
+        const name=chinese?localizedName:localizedName.toLocaleLowerCase();
+        return spanish?`${term.coefficient} mol de ${name}`:`${term.coefficient} mol ${name}`;
+      }).join(spanish?" y ":chinese?"和":" and ");
+      const left=formatSide(reactants);
+      const right=formatSide(products);
+      if(spanish)
+        return reactants.length===1
+          ?products.length===1
+            ?`Oración química: ${left} se transforma en ${right}.`
+            :`Oración química: ${left} se descompone para formar ${right}.`
+          :`Oración química: ${left} reaccionan para formar ${right}.`;
+      if(chinese)
+        return reactants.length===1
+          ?products.length===1
+            ?`文字方程式：${left}转化为${right}。`
+            :`文字方程式：${left}分解生成${right}。`
+          :`文字方程式：${left}反应生成${right}。`;
+      return reactants.length===1
+        ?products.length===1
+          ?`Word sentence: ${left} changes into ${right}.`
+          :`Word sentence: ${left} decomposes to form ${right}.`
+        :`Word sentence: ${left} react to form ${right}.`;
+    }
+
+    function chemaEquationToWords(equationMatch) {
+      try {
+        const reaction=parseChemicalEquation(`${equationMatch[1]} → ${equationMatch[2]}`);
+        const sentence=chemaReactionSentence(reaction.reactants,reaction.products);
+        const balanceNote=isChemicalEquationBalanced(reaction)
+          ?(activeLanguage==="es"?"La ecuación está balanceada.":activeLanguage.startsWith("zh-")?"该方程式已配平。":"The equation is balanced.")
+          :(activeLanguage==="es"?"La ecuación no está balanceada tal como está escrita.":activeLanguage.startsWith("zh-")?"该方程式目前未配平。":"The equation is not balanced as written.");
+        const unknownNames=[...reaction.reactants,...reaction.products]
+          .filter(term=>!chemaReactionNames.has(term.formula))
+          .map(term=>term.formula);
+        const fallbackNote=unknownNames.length
+          ?(activeLanguage==="es"
+            ?`\nNo tengo nombres comunes para estas fórmulas, así que las dejo tal como aparecen: ${[...new Set(unknownNames)].join(", ")}.`
+            :activeLanguage.startsWith("zh-")
+              ?`\n内置词典中没有这些化学式的常用名称，因此保留原式：${[...new Set(unknownNames)].join("、")}。`
+              :`\nI don’t have common names for these formulas, so I’ve left them as written: ${[...new Set(unknownNames)].join(", ")}.`)
+          :"";
+        return `${sentence}\n${balanceNote}${fallbackNote}`;
+      } catch(error) {
+        if(!(error instanceof Error))throw error;
+        return `I couldn’t translate that equation: ${error.message} This converter supports neutral chemical formulas.`;
+      }
+    }
+
+    function chemaEquationFromWords(question) {
+      const text=normalizeChemaQuestion(question).toLowerCase();
+      const equationIntent=/\bequation\b/.test(text);
+      const excludedCalculation=/limiting reactant|stoichiometry|mole ratio|theoretical yield|molar mass/.test(text);
+      if(excludedCalculation)return null;
+      const species=findChemaReactionSpecies(text);
+      const reactionMarker=/\b(?:to\s+(?:produce|form|make)|(?:produce|produces|producing|produced|form|forms|forming|formed|yield|yields|make|makes|generate|generates|create|creates)\s+|result(?:s)?\s+in\s+|products?\s+(?:are|include|:)\s*)/i;
+      const decompositionMarker=/\b(?:decompos(?:e|es|ed|ing|ition)\s+into|breaks?\s+down\s+into|splits?\s+into)\s*/i;
+      let marker=text.match(decompositionMarker)||text.match(reactionMarker);
+      if(marker&&!findChemaReactionSpecies(text.slice(0,marker.index)).length)marker=null;
+      const reactionCue=/\b(?:react(?:s|ed|ing)?|combine[sd]?|decompos(?:e|es|ed|ing|ition)|burn(?:s|ed|ing)?|combust(?:s|ed|ing)?|produces?|producing|produced|yields?|generates?|creates?)\b/i.test(text);
+      if(!equationIntent&&!reactionCue)return null;
+      if(!species.length)return null;
+
+      let reactants=[];
+      let products=[];
+      if(marker) {
+        reactants=findChemaReactionSpecies(text.slice(0,marker.index));
+        products=findChemaReactionSpecies(text.slice(marker.index+marker[0].length));
+      } else {
+        reactants=species;
+      }
+      if(!reactants.length)return null;
+
+      if(!products.length) {
+        const decomposition=/\b(?:decompos(?:e|es|ed|ing|ition)|breaks?\s+down|splits?)\b/i.test(text);
+        const combustion=/\b(?:burn(?:s|ed|ing)?|combust(?:s|ed|ing|ion)?)\b/i.test(text);
+        if(decomposition&&reactants.length===1) {
+          const knownDecompositions={
+            H2O:["H2","O2"],H2O2:["H2O","O2"],CaCO3:["CaO","CO2"],KClO3:["KCl","O2"]
+          };
+          products=(knownDecompositions[reactants[0].formula]||[]).map(formula=>chemaReactionSpecies.find(item=>item.formula===formula));
+        } else if(combustion&&reactants.some(item=>item.formula==="O2")) {
+          const fuel=reactants.find(item=>{
+            try {
+              const atoms=parseChemicalFormula(item.formula);
+              return atoms.C>0&&atoms.H>0;
+            } catch(error) {
+              if(!(error instanceof Error))throw error;
+              return false;
+            }
+          });
+          if(fuel)products=["CO2","H2O"].map(formula=>chemaReactionSpecies.find(item=>item.formula===formula));
+        }
+        if(!products.length) {
+          const key=reactants.map(item=>item.formula).sort().join("|");
+          products=(chemaInferredProducts.get(key)||[]).map(formula=>chemaReactionSpecies.find(item=>item.formula===formula));
+        }
+      }
+      if(!products.length)
+        return "I need the products to make a reliable equation. Name both sides, for example “hydrogen reacts with oxygen to form water.” I infer products only for common reactions.";
+      try {
+        const equation=balanceChemicalEquation(`${reactants.map(item=>item.formula).join(" + ")} → ${products.map(item=>item.formula).join(" + ")}`);
+        const balancedReaction=parseChemicalEquation(equation);
+        const label=activeLanguage==="es"?"Ecuación química balanceada:":activeLanguage.startsWith("zh-")?"配平后的化学方程式：":"Balanced chemical equation:";
+        return `${label} ${equation}\n${chemaReactionSentence(balancedReaction.reactants,balancedReaction.products)}`;
+      } catch(error) {
+        if(!(error instanceof Error))throw error;
+        return `I found the substances but couldn’t balance this reaction: ${error.message}`;
+      }
     }
 
     function answerChemaOffline(question) {
@@ -12363,7 +12707,8 @@
 
       const equationTermPattern=String.raw`(?:\d+\s*)?${formulaPattern}`;
       const equationPattern=new RegExp(`(${equationTermPattern}(?:\\s*\\+\\s*${equationTermPattern})*)\\s*(?:\\u2192|->|=>|=)\\s*(${equationTermPattern}(?:\\s*\\+\\s*${equationTermPattern})*)`);
-      const equationMatch=question.match(equationPattern);
+      const equationQuestion=normalizeSubscripts(question).replace(/\s*\((?:aq|s|l|g)\)/gi,"");
+      const equationMatch=equationQuestion.match(equationPattern);
       if(/balance(?:d|ing)?(?:\s+(?:this|the))?\s+(?:chemical\s+)?equation|balance\s+[A-Z]/i.test(question)||/is\s+.+\s+balanced|check\s+(?:this\s+)?equation|verify\s+(?:this\s+)?equation/i.test(question)) {
         if(!equationMatch)return "To balance an equation, count each element on both sides, change coefficients (never subscripts), then recount. Send the unbalanced equation, for example H2 + O2 -> H2O, and I can balance it.";
         try {
@@ -12373,6 +12718,10 @@
           return "I couldn’t balance that input. Check that each side contains valid chemical formulas and one reaction arrow, then try again in the Chemical Reactions equation balancer.";
         }
       }
+      if(equationMatch&&/\b(?:word|sentence|in words|into words|translate|describe|read)\b/i.test(text))
+        return chemaEquationToWords(equationMatch);
+      const wordReactionEquation=chemaEquationFromWords(question);
+      if(wordReactionEquation)return wordReactionEquation;
       if(/\bph\b|\bpoh\b|hydrogen ion concentration|hydroxide concentration|acidity|alkaline|acidic solution|basic solution/.test(text)) {
         const concentrationPattern=String.raw`(\d+(?:\.\d+)?(?:e[+-]?\d+)?)`;
         const hydrogenMatch=question.match(new RegExp(String.raw`(?:\[H\s*\+\s*\]|H\+|hydrogen(?:\s+ion)?\s+concentration)\s*(?:=|is|of)?\s*${concentrationPattern}`,"i"));
@@ -12763,6 +13112,7 @@
     });
 
     renderElements();
+    initializeTileDensity();
     renderLegend();
     updateFilters();
 
@@ -16854,7 +17204,7 @@
       "Added interactive Lewis electron-dot diagrams to the ion explorer. Diagrams update with the selected ion and show shared bonds, lone pairs, brackets, and overall charge.":"Se añadieron diagramas de puntos electrónicos de Lewis interactivos al explorador de iones. Los diagramas cambian con el ion seleccionado y muestran enlaces, pares solitarios, corchetes y la carga total.",
       "Version 1.5.3":"Versión 1.5.3",
       "Filter the collection, then select an ion to inspect its charge and atom counts. Polyatomic ions are groups of bonded atoms; the atom-count diagram is not a bond structure.":"Filtra la colección y selecciona un ion para examinar su carga y cantidad de átomos. Los iones poliatómicos son grupos de átomos enlazados; el diagrama de conteo no representa su estructura de enlaces.",
-      "Filter ions":"Filtrar iones","All ions":"Todos los iones","Monatomic cations":"Cationes monoatómicos","Monatomic anions":"Aniones monoatómicos","Polyatomic ions":"Iones poliatómicos",
+      "Filter ions":"Filtrar iones","Search ions":"Buscar iones","Search ions by name or formula…":"Buscar iones por nombre o fórmula…","No ions match your search.":"No hay iones que coincidan con la búsqueda.","All ions":"Todos los iones","Monatomic cations":"Cationes monoatómicos","Monatomic anions":"Aniones monoatómicos","Polyatomic ions":"Iones poliatómicos",
       "Monatomic cation":"Catión monoatómico","Monatomic anion":"Anión monoatómico","Polyatomic cation":"Catión poliatómico","Polyatomic anion":"Anión poliatómico",
       "A bonded group of atoms with an overall charge; it is counted as one ion in a formula.":"Grupo de átomos enlazados con una carga total; se cuenta como un solo ion en una fórmula.",
       "A single atom whose net charge comes from the difference between its protons and electrons.":"Átomo individual cuya carga neta depende de la diferencia entre sus protones y electrones.",
@@ -16897,7 +17247,7 @@
       "Added interactive Lewis electron-dot diagrams to the ion explorer. Diagrams update with the selected ion and show shared bonds, lone pairs, brackets, and overall charge.":"离子探索器新增互动式路易斯电子点式结构图。图示会随所选离子更新，并显示共价键、孤对电子、方括号和总电荷。",
       "Version 1.5.3":"版本 1.5.3",
       "Filter the collection, then select an ion to inspect its charge and atom counts. Polyatomic ions are groups of bonded atoms; the atom-count diagram is not a bond structure.":"筛选离子列表，然后选择一种离子查看其电荷和原子数量。多原子离子是由多个原子键合形成的粒子；原子数量图并非键结构图。",
-      "Filter ions":"筛选离子","All ions":"所有离子","Monatomic cations":"单原子阳离子","Monatomic anions":"单原子阴离子","Polyatomic ions":"多原子离子",
+      "Filter ions":"筛选离子","Search ions":"搜索离子","Search ions by name or formula…":"按名称或化学式搜索离子…","No ions match your search.":"没有找到匹配的离子。","All ions":"所有离子","Monatomic cations":"单原子阳离子","Monatomic anions":"单原子阴离子","Polyatomic ions":"多原子离子",
       "Monatomic cation":"单原子阳离子","Monatomic anion":"单原子阴离子","Polyatomic cation":"多原子阳离子","Polyatomic anion":"多原子阴离子",
       "A bonded group of atoms with an overall charge; it is counted as one ion in a formula.":"由多个原子键合而成、具有总电荷的粒子；在化学式中作为一个离子计数。",
       "A single atom whose net charge comes from the difference between its protons and electrons.":"由质子数与电子数之差产生净电荷的单个原子。",
@@ -18263,6 +18613,53 @@
     Object.assign(spanishText,newFeatureStatusSpanishText);
     Object.assign(simplifiedChineseText,newFeatureStatusChineseText);
     Object.assign(traditionalChineseText,Object.fromEntries(Object.entries(newFeatureStatusChineseText).map(([source,target])=>[source,toTraditionalChinese(target)])));
+    const tileDensitySpanishText = {
+      "Element cards":"Tarjetas de elementos",
+      "Choose how much information appears.":"Elige cuánta información mostrar.",
+      "Element tile detail":"Detalle de las tarjetas de elementos",
+      "Minimal":"Mínimo",
+      "Full data":"Datos completos"
+    };
+    const tileDensityChineseText = {
+      "Element cards":"元素卡片",
+      "Choose how much information appears.":"选择要显示的信息量。",
+      "Element tile detail":"元素卡片信息",
+      "Minimal":"精简",
+      "Full data":"完整数据"
+    };
+    const builderSpanishText = {
+      "Your domains, your arrangement":"Tus dominios, tu disposición",
+      "Set the bonded atoms (X) and lone pairs (E) around a generic central atom (A) to explore its VSEPR shape.":"Ajusta los átomos enlazados (X) y pares solitarios (E) alrededor de un átomo central genérico (A) para explorar su forma VSEPR.",
+      "Common AXE arrangements":"Formas AXE comunes",
+      "Choose an AXE pattern":"Elige un patrón AXE",
+      "AX₂E₂ · Bent":"AX₂E₂ · Angular",
+      "AX₃E · Trigonal pyramidal":"AX₃E · Piramidal trigonal",
+      "AX₄ · Tetrahedral":"AX₄ · Tetraédrica",
+      "AX₆ · Octahedral":"AX₆ · Octaédrica",
+      "AX₄E₂ · Square planar":"AX₄E₂ · Cuadrada plana",
+      "AX₃E₂ · T-shaped":"AX₃E₂ · En forma de T",
+      "A is the generic central atom, X represents each bonded atom, and E represents each lone pair. Keep the total at six electron domains or fewer.":"A es el átomo central genérico, X representa cada átomo enlazado y E cada par solitario. Mantén un máximo de seis dominios electrónicos.",
+      "Reset to AX₂E₂":"Restablecer a AX₂E₂",
+      "A is a generic central atom, X represents bonded atoms, and E represents lone pairs. This visualizes VSEPR arrangements rather than a specific chemical formula.":"A es un átomo central genérico, X representa los átomos enlazados y E los pares solitarios. Esto visualiza formas VSEPR, no una fórmula química específica."
+    };
+    const builderChineseText = {
+      "Your domains, your arrangement":"你的电子域与排列",
+      "Set the bonded atoms (X) and lone pairs (E) around a generic central atom (A) to explore its VSEPR shape.":"设置通用中心原子（A）周围的成键原子数（X）和孤对电子数（E），探索其 VSEPR 形状。",
+      "Common AXE arrangements":"常见 AXE 排列",
+      "Choose an AXE pattern":"选择 AXE 模式",
+      "AX₂E₂ · Bent":"AX₂E₂ · 弯曲",
+      "AX₃E · Trigonal pyramidal":"AX₃E · 三角锥形",
+      "AX₄ · Tetrahedral":"AX₄ · 四面体",
+      "AX₆ · Octahedral":"AX₆ · 八面体",
+      "AX₄E₂ · Square planar":"AX₄E₂ · 平面正方形",
+      "AX₃E₂ · T-shaped":"AX₃E₂ · T 形",
+      "A is the generic central atom, X represents each bonded atom, and E represents each lone pair. Keep the total at six electron domains or fewer.":"A 是通用中心原子，X 表示每个成键原子，E 表示每对孤对电子。电子域总数最多为六个。",
+      "Reset to AX₂E₂":"重置为 AX₂E₂",
+      "A is a generic central atom, X represents bonded atoms, and E represents lone pairs. This visualizes VSEPR arrangements rather than a specific chemical formula.":"A 是通用中心原子，X 表示成键原子，E 表示孤对电子。此模型展示 VSEPR 排列，而非特定化学式。"
+    };
+    Object.assign(spanishText,tileDensitySpanishText,builderSpanishText);
+    Object.assign(simplifiedChineseText,tileDensityChineseText,builderChineseText);
+    Object.assign(traditionalChineseText,Object.fromEntries(Object.entries({...tileDensityChineseText,...builderChineseText}).map(([source,target])=>[source,toTraditionalChinese(target)])));
     const originalTextNodes=new WeakMap();
     const originalAttributes=new WeakMap();
     const languageSelect=document.getElementById("languageSelect");
@@ -18385,17 +18782,17 @@
       document.documentElement.lang=activeLanguage==="zh-CN"?"zh-Hans":activeLanguage==="zh-TW"?"zh-Hant":activeLanguage;
       if(activeLanguage!=="en") {
         const localized=activeLanguage==="es"?{
-          "Ask about elements, bonding, molecular shapes, states of matter, stoichiometry, thermochemistry, or lab safety. Chema’s built-in guide answers right in your browser and can jump you to the matching page.":"Pregunta sobre elementos, enlaces, formas moleculares, estados de la materia, estequiometría, termoquímica o seguridad de laboratorio. La guía integrada de Chema responde directamente en tu navegador y puede llevarte a la página correspondiente.",
+          "Ask about elements, reactions, or convert between word sentences and chemical equations, plus bonding, molecular shapes, states of matter, stoichiometry, thermochemistry, and lab safety. Chema’s built-in guide answers right in your browser and can jump you to the matching page.":"Pregunta sobre elementos y reacciones, convierte entre oraciones con nombres de sustancias y ecuaciones químicas, o consulta sobre enlaces, formas moleculares, estados de la materia, estequiometría, termoquímica y seguridad de laboratorio. La guía integrada de Chema responde en tu navegador y puede llevarte a la página correspondiente.",
           "Ask Chema (Beta 4)":"Pregunta a Chema (beta 4)","Ask a chemistry question":"Haz una pregunta de química","Ask a chemistry question…":"Haz una pregunta de química…","Ask":"Preguntar","Clear chat":"Borrar chat","Try asking":"Prueba a preguntar",
           "Chema chemistry assistant":"Asistente de química Chema","Assistant details":"Detalles del asistente",
           "Chema uses its built-in chemistry guide. Your questions stay in this browser and are not sent to any other service. Don’t include personal or sensitive information.":"Chema utiliza una guía de química integrada. Tus preguntas permanecen en este navegador y no se envían a ningún servicio de IA. No incluyas información personal ni confidencial.",
-          "How do I find neutrons?":"¿Cómo encuentro los neutrones?","Find the molar mass of Ca(OH)2":"Calcula la masa molar de Ca(OH)2","How do I convert grams to moles?":"¿Cómo convierto gramos a moles?","How many electrons are in Fe3+?":"¿Cuántos electrones hay en Fe3+?","Why is water bent and polar?":"¿Por qué el agua tiene forma angular y es polar?","Show me a Bohr model of oxygen":"Muéstrame el modelo de Bohr del oxígeno","How do Lewis dots show bonding?":"¿Cómo muestran los puntos de Lewis los enlaces?","Explain VSEPR and lone pairs":"Explica VSEPR y los pares solitarios","What makes a molecule polar?":"¿Qué hace que una molécula sea polar?","Compare ionic and covalent bonds":"Compara los enlaces iónicos y covalentes","How does calorimetry work?":"¿Cómo funciona la calorimetría?","What happens to particles when water boils?":"¿Qué ocurre con las partículas cuando hierve el agua?","Balance H2 + O2 -> H2O":"Balancea H2 + O2 -> H2O","What should I do after a lab splash?":"¿Qué debo hacer si ocurre una salpicadura en el laboratorio?","study help":"ayuda para estudiar"
+          "How do I find neutrons?":"¿Cómo encuentro los neutrones?","Find the molar mass of Ca(OH)2":"Calcula la masa molar de Ca(OH)2","How do I convert grams to moles?":"¿Cómo convierto gramos a moles?","How many electrons are in Fe3+?":"¿Cuántos electrones hay en Fe3+?","Why is water bent and polar?":"¿Por qué el agua tiene forma angular y es polar?","Show me a Bohr model of oxygen":"Muéstrame el modelo de Bohr del oxígeno","How do Lewis dots show bonding?":"¿Cómo muestran los puntos de Lewis los enlaces?","Explain VSEPR and lone pairs":"Explica VSEPR y los pares solitarios","What makes a molecule polar?":"¿Qué hace que una molécula sea polar?","Compare ionic and covalent bonds":"Compara los enlaces iónicos y covalentes","How does calorimetry work?":"¿Cómo funciona la calorimetría?","What happens to particles when water boils?":"¿Qué ocurre con las partículas cuando hierve el agua?","Balance H2 + O2 -> H2O":"Balancea H2 + O2 -> H2O","Write an equation for hydrogen reacting with oxygen to form water":"Escribe una ecuación para la reacción del hidrógeno con oxígeno que forma agua","Turn 2H2 + O2 -> 2H2O into a word sentence":"Convierte 2H2 + O2 -> 2H2O en una oración con los nombres de las sustancias","What should I do after a lab splash?":"¿Qué debo hacer si ocurre una salpicadura en el laboratorio?","study help":"ayuda para estudiar"
         }: {
-          "Ask about elements, bonding, molecular shapes, states of matter, stoichiometry, thermochemistry, or lab safety. Chema’s built-in guide answers right in your browser and can jump you to the matching page.":"可以询问元素、化学键、分子形状、物质状态、化学计量、热化学或实验室安全。Chema 的内置指南会在浏览器中直接回答，并可跳转到相关页面。",
+          "Ask about elements, reactions, or convert between word sentences and chemical equations, plus bonding, molecular shapes, states of matter, stoichiometry, thermochemistry, and lab safety. Chema’s built-in guide answers right in your browser and can jump you to the matching page.":"可以询问元素和化学反应，也可以在文字方程式与化学方程式之间转换，还可以询问化学键、分子形状、物质状态、化学计量、热化学或实验室安全。Chema 的内置指南会在浏览器中直接回答，并可跳转到相关页面。",
           "Ask Chema (Beta 4)":"向 Chema 提问（测试版 4）","Ask a chemistry question":"提出化学问题","Ask a chemistry question…":"提出化学问题…","Ask":"提问","Clear chat":"清除对话","Try asking":"试着这样提问",
           "Chema chemistry assistant":"Chema 化学助手","Assistant details":"助手信息",
           "Chema uses its built-in chemistry guide. Your questions stay in this browser and are not sent to any other service. Don’t include personal or sensitive information.":"Chema 使用内置化学指南。你的问题只保留在此浏览器中，不会发送给任何其他服务。请勿输入个人或敏感信息。",
-          "How do I find neutrons?":"如何求中子数？","Find the molar mass of Ca(OH)2":"计算 Ca(OH)2 的摩尔质量","How do I convert grams to moles?":"如何将克换算为摩尔？","How many electrons are in Fe3+?":"Fe3+ 有多少个电子？","Why is water bent and polar?":"为什么水分子是弯曲且有极性的？","Show me a Bohr model of oxygen":"展示氧原子的玻尔模型","How do Lewis dots show bonding?":"路易斯点式如何表示成键？","Explain VSEPR and lone pairs":"解释 VSEPR 和孤对电子","What makes a molecule polar?":"什么因素使分子具有极性？","Compare ionic and covalent bonds":"比较离子键和共价键","How does calorimetry work?":"量热法如何运作？","What happens to particles when water boils?":"水沸腾时粒子会发生什么变化？","Balance H2 + O2 -> H2O":"配平 H2 + O2 -> H2O","What should I do after a lab splash?":"实验室发生化学品飞溅后该怎么办？","study help":"学习帮助"
+          "How do I find neutrons?":"如何求中子数？","Find the molar mass of Ca(OH)2":"计算 Ca(OH)2 的摩尔质量","How do I convert grams to moles?":"如何将克换算为摩尔？","How many electrons are in Fe3+?":"Fe3+ 有多少个电子？","Why is water bent and polar?":"为什么水分子是弯曲且有极性的？","Show me a Bohr model of oxygen":"展示氧原子的玻尔模型","How do Lewis dots show bonding?":"路易斯点式如何表示成键？","Explain VSEPR and lone pairs":"解释 VSEPR 和孤对电子","What makes a molecule polar?":"什么因素使分子具有极性？","Compare ionic and covalent bonds":"比较离子键和共价键","How does calorimetry work?":"量热法如何运作？","What happens to particles when water boils?":"水沸腾时粒子会发生什么变化？","Balance H2 + O2 -> H2O":"配平 H2 + O2 -> H2O","Write an equation for hydrogen reacting with oxygen to form water":"根据氢气与氧气生成水写出化学方程式","Turn 2H2 + O2 -> 2H2O into a word sentence":"把 2H2 + O2 -> 2H2O 改写成文字方程式","What should I do after a lab splash?":"实验室发生化学品飞溅后该怎么办？","study help":"学习帮助"
         };
         Object.assign(activeLanguage==="es"?spanishText:activeLanguage==="zh-TW"?traditionalChineseText:simplifiedChineseText,
           activeLanguage==="zh-TW"?Object.fromEntries(Object.entries(localized).map(([source,target])=>[source,toTraditionalChinese(target)])):localized);
@@ -18686,13 +19083,14 @@
     try {
       const THREE = await import("https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js");
       const atomColors = {
+        A:0x9be4d0,X:0xb69ce5,
         H: 0xf0eee8, Be: 0x79a89a, B: 0xe7a399, C: 0x8e989e, N: 0x739bf2, O: 0xf06f67,
         F: 0x8ccf8a, Si: 0xb59c8b, P: 0xe9a64d, S: 0xe5cf63,
         Cl: 0x85c987, Br: 0x9b694f, I: 0x9a78bd, Xe: 0xb69ce5,
         Li:0xb76ec6,Na:0x9f87d5,K:0xb980dc,Ag:0xc4d0dc,Mg:0x57c6b0,Ca:0x52c8c0,Ba:0x38bcae,
         Zn:0x69a8cc,Al:0x91a7bb,Fe:0xe37c49,Cu:0xd08b53,Sn:0xabb9c5,Pb:0x8c9cae,Mn:0x9a7ce0,Cr:0x6bb98b
       };
-      const atomRadii = {H:0.18,Be:0.27,B:0.28,C:0.3,N:0.29,O:0.3,F:0.27,Si:0.34,P:0.34,S:0.33,Cl:0.33,Br:0.35,I:0.37,Xe:0.38};
+      const atomRadii = {A:0.36,X:0.29,H:0.18,Be:0.27,B:0.28,C:0.3,N:0.29,O:0.3,F:0.27,Si:0.34,P:0.34,S:0.33,Cl:0.33,Br:0.35,I:0.37,Xe:0.38};
       const views = new Map();
 
       function vectorSlots(domainCount) {
