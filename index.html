@@ -1363,6 +1363,9 @@
     .detail-particle-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-top: 11px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.09); text-align: center; }
     .detail-particle-stats b { display: block; color: #f2f0eb; font-size: 19px; }
     .detail-particle-stats span { color: #8d969e; font-size: 8px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+    .detail-extra-copy { margin: 0; color: #aeb6ab; font-size: 10px; line-height: 1.55; }
+    .detail-extra-copy + .detail-extra-copy { margin-top: 10px; padding-top: 9px; border-top: 1px solid rgba(255,255,255,.045); }
+    .detail-extra-copy strong { display: block; margin-bottom: 3px; color: #8d978b; font-size: 8px; letter-spacing: .07em; text-transform: uppercase; }
     .nuclide-controls { grid-template-columns: 1fr; gap: 9px; margin-top: 0; }
     .nuclide-field label { margin-bottom: 5px; font-size: 9px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
     .nuclide-field select { height: 39px; border-color: rgba(255,255,255,.09); border-radius: 10px; background: #292e37; font-size: 11px; }
@@ -1407,6 +1410,7 @@
       .element { border-radius: 11px; }
     }
     @media (max-width: 760px) {
+      .contact-nudge { position: static; width: min(292px,calc(100% - 24px)); margin: 16px 12px 24px auto; }
       .topbar { gap: 8px; padding-right: 12px; padding-left: 12px; }
       .brand { gap: 7px; }
       .brand-name { font-size: 13px; }
@@ -1964,7 +1968,7 @@
     @media (max-width: 420px) {
       main, body.nav-collapsed main { padding-right: 14px; padding-left: 14px; }
       footer, body.nav-collapsed footer { padding-right: 14px; padding-left: 14px; }
-      .topbar { padding-right: 12px; padding-left: 12px; }
+      .topbar { padding-right: 8px; padding-left: 8px; }
       .intro { padding: 24px 18px; }
       .intro-aside .stat { min-width: 66px; padding-right: 8px; padding-left: 8px; }
       h1 { font-size: clamp(38px, 12vw, 48px); }
@@ -2221,13 +2225,18 @@
     @media (max-width: 760px) {
       #detailDialog {
         width: min(620px,calc(100vw - 20px));
-        height: min(820px,calc(100dvh - 24px));
+        height: auto;
+        max-height: calc(100dvh - 24px);
+        overflow-y: auto;
         border-radius: 24px;
       }
       #detailPanel {
+        display: block;
+        height: auto;
+        min-height: 0;
+        max-height: none;
         grid-template-columns: minmax(0,1fr);
-        grid-template-rows: auto minmax(300px,1fr);
-        overflow: auto;
+        overflow: visible;
       }
       .detail-side { border-right: 0; border-bottom: 1px solid var(--line); }
       .detail-top { min-height: 82px; flex-basis: auto; padding: 12px 16px; }
@@ -2243,6 +2252,7 @@
       }
       .detail-side-content > .detail-info-card:first-child { grid-column: 1; grid-row: 1; }
       .detail-side-content > .detail-info-card:nth-child(2) { grid-column: 2; grid-row: 1; }
+      .detail-side-content > .detail-info-card:nth-child(3) { grid-column: 1 / -1; }
       .detail-side-content > .nuclide-note,
       .detail-side-content > .detail-description { grid-column: 1 / -1; margin: 0; }
       .detail-info-card { padding: 11px; }
@@ -2306,9 +2316,9 @@
             <span>Subscribe on Youtube for Updates!</span>
           </a>
       <span class="nav-section-label" aria-hidden="true">Explore</span>
-      <button class="page-tab" id="periodicTab" type="button" role="tab" aria-label="Periodic table" data-icon="▦" aria-selected="true" aria-controls="periodicPage"><span class="page-tab-label">Periodic table</span></button>
+      <button class="page-tab" id="periodicTab" type="button" role="tab" aria-label="Periodic table" data-icon="▦" aria-selected="true" aria-controls="periodicPage"><span class="page-tab-label">Periodic table</span><span class="update-badge">Updated!</span></button></button>
       <button class="page-tab" id="bohrTab" type="button" role="tab" aria-label="Bohr model" data-icon="◎" aria-selected="false" aria-controls="bohrPage" tabindex="-1"><span class="page-tab-label">Bohr model</span></button>
-      <button class="page-tab" id="lewisTab" type="button" role="tab" aria-label="Lewis diagrams" data-icon="∴" aria-selected="false" aria-controls="lewisPage" tabindex="-1"><span class="page-tab-label">Lewis diagrams</span><span class="update-badge">New Tools!</span></button>
+      <button class="page-tab" id="lewisTab" type="button" role="tab" aria-label="Lewis diagrams" data-icon="∴" aria-selected="false" aria-controls="lewisPage" tabindex="-1"><span class="page-tab-label">Lewis diagrams</span></button>
       <button class="page-tab" id="moleculeTab" type="button" role="tab" aria-label="Molecular shapes" data-icon="◇" aria-selected="false" aria-controls="moleculePage" tabindex="-1"><span class="page-tab-label">Molecular shapes</span></button>
       <button class="page-tab" id="builderTab" type="button" role="tab" aria-label="Build an AXE molecule" data-icon="⌬" aria-selected="false" aria-controls="builderPage" tabindex="-1"><span class="page-tab-label">Build an AXE molecule</span></button>
       <button class="page-tab" id="thermoTab" type="button" role="tab" aria-label="Thermochemistry" data-icon="↗" aria-selected="false" aria-controls="thermoPage" tabindex="-1"><span class="page-tab-label">Thermochemistry</span></button>
@@ -3807,7 +3817,8 @@
       <div><p class="eyebrow">Fresh from the lab</p><h1>Update <em>log.</em></h1><p class="intro-copy">A quick record of what’s new in your chemistry guide.</p></div>
     </section>
     <section class="update-list" aria-label="Website updates">
-      <article class="molecule-card update-entry"><p>Version 2.0.2</p><h2>New settings<span class="update-badge">LATEST</span><span class="update-badge">MINOR UPDATE</span></h2><p>Added a transparency and liquid slider to change the intensity. Also add a reduce motion</p></article>
+      <article class="molecule-card update-entry"><p>Version 2.0.3</p><h2>Updated Periodic Table<span class="update-badge">LATEST</span><span class="update-badge">MINOR UPDATE</span></h2><p>Added density and information facts for elements. Bug fixes to overlapping inputs</p></article>
+      <article class="molecule-card update-entry"><p>Version 2.0.2</p><h2>New settings<span class="update-badge">MINOR UPDATE</span></h2><p>Added a transparency and liquid slider to change the intensity. Also add a reduce motion</p></article>
       <article class="molecule-card update-entry"><p>Version 2.0.1</p><h2>Bug Fix to Virtual Lab Sandbox<span class="update-badge">MINOR UPDATE</span></h2><p>Fixed the Virtual Sandbox due to limited "Mix Predictions" and improved the Site Guide. </p></article>
       <article class="molecule-card update-entry"><p>Version 2.0.0</p><h2>UI Overhaul and Added 5 New Tools<span class="update-badge">MAJOR UPDATE</span></h2><p>Redesigned the entire site to glassmorphic design, added 5 new themes, and added 2 New tools for Stoichiometry, added a Acids, bases & pH and Solutions & solubility section, with a interactive virtual sandbox (beta 1). Improved Chema (Beta 4), and added a streak to learning path. If you want to save your progress accross platforms, theres now a feature where you can copy a unique code and paste it into your other devices, which will load EVERY progress and setting you had on the previous device. Updated the reset phrase to "Reset_Progress" avoiding confusions </p></article>
       <article class="molecule-card update-entry"><p>Version 1.5.5</p><h2>Anion Valance fix<span class="update-badge">MINOR UPDATE</span></h2><p>Fixed a bug where Hydride ion (H⁻ anion-ion) had 8 valance electrons instead of 2</p></article>
@@ -4984,6 +4995,132 @@
     const elements = rawElements.map(([number, symbol, name, category, mass, configuration]) => ({
       number, symbol, name, category, mass, configuration, ...positionByNumber.get(number)
     }));
+    const elementDensities = {
+      H:"0.0899 g/L (gas, STP)",He:"0.1786 g/L (gas, STP)",Li:"0.534 g/cm³",Be:"1.85 g/cm³",B:"2.34 g/cm³",C:"2.27 g/cm³",
+      N:"1.25 g/L (gas, STP)",O:"1.43 g/L (gas, STP)",F:"1.70 g/L (gas, STP)",Ne:"0.900 g/L (gas, STP)",Na:"0.968 g/cm³",Mg:"1.74 g/cm³",
+      Al:"2.70 g/cm³",Si:"2.33 g/cm³",P:"1.82 g/cm³",S:"2.07 g/cm³",Cl:"3.21 g/L (gas, STP)",Ar:"1.78 g/L (gas, STP)",
+      K:"0.862 g/cm³",Ca:"1.55 g/cm³",Sc:"2.99 g/cm³",Ti:"4.51 g/cm³",V:"6.11 g/cm³",Cr:"7.19 g/cm³",Mn:"7.21 g/cm³",
+      Fe:"7.87 g/cm³",Co:"8.90 g/cm³",Ni:"8.91 g/cm³",Cu:"8.96 g/cm³",Zn:"7.14 g/cm³",Ga:"5.91 g/cm³",Ge:"5.32 g/cm³",
+      As:"5.73 g/cm³",Se:"4.81 g/cm³",Br:"3.12 g/cm³",Kr:"3.75 g/L (gas, STP)",Rb:"1.53 g/cm³",Sr:"2.64 g/cm³",
+      Y:"4.47 g/cm³",Zr:"6.52 g/cm³",Nb:"8.57 g/cm³",Mo:"10.28 g/cm³",Tc:"11.5 g/cm³",Ru:"12.37 g/cm³",Rh:"12.41 g/cm³",
+      Pd:"12.02 g/cm³",Ag:"10.49 g/cm³",Cd:"8.65 g/cm³",In:"7.31 g/cm³",Sn:"7.29 g/cm³",Sb:"6.69 g/cm³",Te:"6.24 g/cm³",
+      I:"4.93 g/cm³",Xe:"5.89 g/L (gas, STP)",Cs:"1.93 g/cm³",Ba:"3.62 g/cm³",La:"6.15 g/cm³",Ce:"6.77 g/cm³",
+      Pr:"6.77 g/cm³",Nd:"7.01 g/cm³",Pm:"7.26 g/cm³",Sm:"7.52 g/cm³",Eu:"5.24 g/cm³",Gd:"7.90 g/cm³",Tb:"8.23 g/cm³",
+      Dy:"8.55 g/cm³",Ho:"8.80 g/cm³",Er:"9.07 g/cm³",Tm:"9.32 g/cm³",Yb:"6.90 g/cm³",Lu:"9.84 g/cm³",Hf:"13.31 g/cm³",
+      Ta:"16.69 g/cm³",W:"19.25 g/cm³",Re:"21.02 g/cm³",Os:"22.59 g/cm³",Ir:"22.56 g/cm³",Pt:"21.45 g/cm³",
+      Au:"19.32 g/cm³",Hg:"13.53 g/cm³",Tl:"11.85 g/cm³",Pb:"11.34 g/cm³",Bi:"9.78 g/cm³",Po:"9.20 g/cm³",
+      At:"About 7 g/cm³ (estimated)",Rn:"9.73 g/L (gas, STP)",Fr:"About 2.5 g/cm³ (estimated)",Ra:"5.5 g/cm³",
+      Ac:"10.1 g/cm³",Th:"11.7 g/cm³",Pa:"15.4 g/cm³",U:"19.1 g/cm³",Np:"20.5 g/cm³",Pu:"19.8 g/cm³",
+      Am:"13.7 g/cm³",Cm:"13.5 g/cm³",Bk:"14.8 g/cm³",Cf:"15.1 g/cm³"
+    };
+    const elementOccurrences = {
+      H:"Most hydrogen is bound in water and organic compounds; it is also abundant in stars and interstellar gas.",
+      He:"Found in natural gas deposits and in trace amounts in air; much of Earth's helium comes from radioactive decay underground.",
+      C:"Present in living things, carbonate rocks, fossil fuels, and atmospheric carbon dioxide.",
+      N:"Makes up about 78% of Earth's atmosphere as nitrogen gas.",
+      O:"About 21% of air; also abundant in water, rocks, and living organisms.",
+      Na:"Occurs in minerals and dissolved salts, especially sodium chloride in seawater and rock salt.",
+      Mg:"Found in minerals such as dolomite and magnesite, seawater, and chlorophyll.",
+      Al:"Common in Earth's crust, mainly in aluminosilicate minerals and bauxite ore.",
+      Si:"A major component of silica and silicate minerals, including sand, quartz, and many rocks.",
+      P:"Found in phosphate minerals and in DNA, bones, teeth, and cell membranes.",
+      S:"Occurs in sulfide and sulfate minerals, volcanic regions, and living organisms.",
+      Cl:"Found mainly as chloride salts in seawater and rock salt; chlorine gas is uncommon in nature.",
+      K:"Present in feldspar and mica minerals, soils, and living cells.",
+      Ca:"Common in limestone, chalk, marble, shells, bones, and teeth.",
+      Fe:"Abundant in Earth's core and crust; mined from iron ores such as hematite and magnetite.",
+      Cu:"Occurs in copper ores and, less commonly, as native copper; essential in trace amounts in organisms.",
+      Zn:"Found in ores such as sphalerite and in trace amounts in living organisms.",
+      Ag:"Occurs in silver ores and sometimes as native silver; often recovered with lead, copper, and zinc ores.",
+      Au:"Found in quartz veins and alluvial deposits, sometimes as native metal.",
+      Hg:"Occurs mainly in cinnabar ore; small amounts can enter air and water from natural and human sources.",
+      Br:"Found as bromide salts in seawater and salt-lake brines.",
+      I:"Present in seawater, marine organisms, and iodine-rich mineral deposits.",
+      U:"Occurs in minerals such as uraninite in Earth's crust; trace amounts are also found in seawater.",
+      Tc:"Extremely scarce in nature; tiny traces are produced by spontaneous fission of uranium.",
+      Pm:"Only minute natural traces occur in uranium ores; most promethium is produced in nuclear reactors.",
+      "At":"Extremely rare radioactive decay product in Earth's crust.",
+      Rn:"Produced by radioactive decay of uranium and radium in rocks and soil; can seep into buildings.",
+      "Po":"Occurs in trace amounts in uranium ores as part of radioactive decay chains.",
+      "Fr":"Occurs only in tiny, short-lived traces in uranium and actinium decay chains."
+    };
+    const elementFacts = {
+      H:"The lightest element; its most common isotope has one proton and no neutron.",
+      He:"Used in balloons and cryogenic cooling; unlike hydrogen, it is nonflammable.",
+      Li:"A very light metal used in rechargeable batteries.",
+      B:"Boron compounds are used in heat-resistant glass and detergents.",
+      C:"Can form exceptionally hard diamond or soft graphite: different structures of the same element.",
+      N:"Liquid nitrogen is used for rapid cooling; nitrogen gas is relatively unreactive under ordinary conditions.",
+      O:"Oxygen supports combustion, but it does not itself burn.",
+      F:"The most electronegative element; fluoride is added to some dental products to help protect enamel.",
+      Ne:"An electric discharge makes neon glow reddish-orange; many different sign colors use other gases or coatings.",
+      Na:"A soft, reactive metal; table salt is a compound of sodium and chlorine, not metallic sodium.",
+      Mg:"Burns with an intense white light and is used in lightweight alloys.",
+      Al:"Forms a thin protective oxide layer that helps resist corrosion.",
+      Si:"A semiconductor central to computer chips and solar cells.",
+      P:"White phosphorus can ignite in air, while red phosphorus is much less reactive.",
+      S:"Sulfur compounds contribute to the smell of some volcanic gases and rotten eggs.",
+      Cl:"Used to disinfect water in carefully controlled amounts; concentrated chlorine is toxic.",
+      K:"Potassium ions are essential for nerve and muscle function.",
+      Ca:"Calcium compounds form much of the mineral structure of bones and teeth.",
+      Fe:"Iron is a key component of hemoglobin and is strongly attracted to magnets in common forms.",
+      Co:"Cobalt is part of vitamin B₁₂ and gives some glass and ceramics a deep blue color.",
+      Ni:"Used in corrosion-resistant alloys and some rechargeable batteries.",
+      Cu:"Excellent electrical conductor; its surface can develop a green patina over time.",
+      Ga:"Can melt in a warm hand because its melting point is just above room temperature.",
+      Ge:"A metalloid used in fiber optics and specialized semiconductor devices.",
+      Br:"The only nonmetal that is liquid near room temperature.",
+      Kr:"A noble gas used in some lamps and photographic flashes.",
+      Tc:"The first element made artificially; technetium-99m is widely used in medical imaging.",
+      Ag:"The best electrical conductor among the elements.",
+      I:"Needed in small amounts by the body to make thyroid hormones.",
+      Xe:"A heavy noble gas used in some lamps and ion-propulsion systems.",
+      W:"Has the highest melting point of all metals.",
+      Pt:"A valuable catalyst used in vehicle emission-control systems and chemical processes.",
+      Au:"A corrosion-resistant, malleable metal used in electronics and jewelry.",
+      Hg:"The only metal liquid at standard room temperature; its vapor is hazardous.",
+      Pb:"Dense and toxic; exposure is especially harmful to children's development.",
+      Bi:"Its compounds are used in some medicines; bismuth is less toxic than many neighboring heavy metals.",
+      U:"A naturally radioactive heavy metal; some uranium isotopes can sustain nuclear fission.",
+      Pu:"A radioactive element used in some nuclear fuels and specialized power sources.",
+      Am:"Americium-241 is used in many household smoke detectors."
+    };
+    function elementOccurrence(element) {
+      if (elementOccurrences[element.symbol]) return elementOccurrences[element.symbol];
+      if (element.number > 103) return "A synthetic, short-lived element made a few atoms at a time in specialized laboratories; it has no ordinary natural source.";
+      if (element.number > 92) return "Found only in trace quantities from radioactive processes or produced in nuclear reactors and laboratories.";
+      const occurrenceByCategory = {
+        "Alkali metal":"Occurs in minerals and dissolved salts; its high reactivity means it is not found as a free metal in nature.",
+        "Alkaline earth metal":"Found bound in minerals such as carbonates and silicates, not as a free metal.",
+        "Transition metal":"Usually found in Earth's crust combined in mineral ores; some also occur as native metals.",
+        "Post-transition metal":"Generally found combined in minerals in Earth's crust.",
+        "Metalloid":"Found mainly in minerals and ores in Earth's crust.",
+        "Reactive nonmetal":"Occurs in the atmosphere, water, minerals, or biological compounds, depending on the element.",
+        "Halogen":"Usually found as halide salts in minerals or natural waters rather than as the free element.",
+        "Noble gas":"Present in trace amounts in the atmosphere; some are also produced by radioactive decay in rocks.",
+        "Lanthanide":"Found together in rare-earth mineral ores such as monazite and bastnaesite.",
+        "Actinide":"Radioactive; heavier members are generally produced in reactors or laboratories, while thorium and uranium occur naturally in ores.",
+        "Unknown":"Its natural occurrence and properties are not well established."
+      };
+      return occurrenceByCategory[element.category] || "Occurrence data is not well established.";
+    }
+    function elementFact(element) {
+      if (elementFacts[element.symbol]) return elementFacts[element.symbol];
+      const factByCategory = {
+        "Alkali metal":"Group 1 metals have one outer-shell electron and are generally highly reactive.",
+        "Alkaline earth metal":"Group 2 elements typically form ions with a +2 charge.",
+        "Transition metal":"Transition metals often have multiple oxidation states and form colored compounds.",
+        "Post-transition metal":"These metals are generally softer and have lower melting points than many transition metals.",
+        "Metalloid":"Metalloids have properties between those of metals and nonmetals; several are useful semiconductors.",
+        "Reactive nonmetal":"Nonmetals tend to gain or share electrons in chemical bonds.",
+        "Halogen":"Halogens have seven outer-shell electrons and commonly form salts with metals.",
+        "Noble gas":"Noble gases have filled outer electron shells and are relatively unreactive.",
+        "Lanthanide":"Lanthanides are often called rare-earth elements and commonly show a +3 oxidation state.",
+        "Actinide":"Actinides are radioactive; their nuclear properties are important in research and energy.",
+        "Unknown":"Only very small numbers of atoms have been observed, so many properties remain uncertain."
+      };
+      return factByCategory[element.category] || "Explore its position in the periodic table to compare its properties with neighboring elements.";
+    }
     const grid = document.getElementById("periodicGrid");
     const categories = [...new Set(elements.map(element => element.category))];
     let activeCategory = "all";
@@ -5100,6 +5237,7 @@
               <div class="detail-info-row"><span class="detail-info-label">Type</span><span class="detail-info-value">${element.category}</span></div>
               <div class="detail-info-row"><span class="detail-info-label">Group / period</span><span class="detail-info-value">${element.group || "f-block"} / ${period}</span></div>
               <div class="detail-info-row"><span class="detail-info-label">Atomic mass</span><span class="detail-info-value">${element.mass}</span></div>
+              <div class="detail-info-row"><span class="detail-info-label">Density</span><span class="detail-info-value">${elementDensities[element.symbol] || (element.number > 103 ? "Not reliably measured" : "Data unavailable")}</span></div>
               <div class="detail-info-row"><span class="detail-info-label">Configuration</span><span class="detail-info-value">${element.configuration}</span></div>
               <div class="detail-particle-stats">
                 <div><b>${element.number}</b><span>Protons</span></div>
@@ -5118,6 +5256,11 @@
                   <select id="chargeSelect" aria-label="Select ion charge"></select>
                 </div>
               </div>
+            </section>
+            <section class="detail-info-card" aria-label="Occurrence and notable fact">
+              <p class="detail-extra-copy"><strong>Where it occurs</strong>${elementOccurrence(element)}</p>
+              <p class="detail-extra-copy"><strong>Notable fact</strong>${elementFact(element)}</p>
+              <p class="nuclide-note">Densities are approximate; gas values are at STP (0 °C and 1 atm).</p>
             </section>
             <p class="nuclide-note">Common isotopes and typical monatomic ion charges; lists are representative, not exhaustive.</p>
             <p class="detail-description">${element.name} is element ${element.number} on the periodic table, part of the ${element.category.toLowerCase()} family.</p>
