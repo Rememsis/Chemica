@@ -157,6 +157,8 @@
     button { color: inherit; }
 
     .topbar {
+      position: relative;
+      z-index: 30;
       min-height: 76px;
       display: flex;
       align-items: center;
@@ -186,6 +188,28 @@
     .top-note b { color: var(--accent); font-weight: 650; }
     .language-picker { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font-size: 9px; }
     .language-select { max-width: 128px; height: 34px; padding: 0 25px 0 9px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); background: var(--surface); font-size: 10px; cursor: pointer; }
+    .global-search { position: relative; flex: 1 1 250px; width: min(340px,31vw); max-width: 360px; min-width: 180px; margin: 0 10px; }
+    .global-search-field { position: relative; display: flex; align-items: center; }
+    .global-search-icon { position: absolute; left: 12px; width: 15px; height: 15px; color: #8d958c; pointer-events: none; }
+    .global-search-input { width: 100%; height: 40px; padding: 0 38px; border: 1px solid var(--line); border-radius: 11px; outline: none; color: var(--ink); background: color-mix(in srgb,var(--surface) 88%,transparent); font-size: 11px; transition: border-color .2s var(--motion-ease),box-shadow .2s var(--motion-ease); }
+    .global-search-input:focus { border-color: color-mix(in srgb,var(--accent) 55%,var(--line)); box-shadow: 0 0 0 3px color-mix(in srgb,var(--accent) 10%,transparent); }
+    .global-search-input::placeholder { color: #858e83; }
+    .global-search-toggle { display: none; width: 38px; height: 38px; place-items: center; border: 1px solid var(--line); border-radius: 11px; color: #aeb6ab; background: var(--surface); cursor: pointer; }
+    .global-search-toggle:hover { color: var(--accent); border-color: color-mix(in srgb,var(--accent) 35%,var(--line)); }
+    .global-search-popover { position: absolute; z-index: 60; top: calc(100% + 8px); left: 0; right: 0; padding: 6px; border: 1px solid color-mix(in srgb,var(--accent) 20%,var(--line)); border-radius: 13px; background: color-mix(in srgb,var(--surface-raised) 88%,transparent); box-shadow: 0 18px 48px rgba(0,0,0,.4); backdrop-filter: url(#liquidGlassDistortion) saturate(155%) contrast(108%); }
+    .global-search-popover[hidden] { display: none; }
+    .global-search-status { margin: 4px 8px 7px; color: var(--muted); font-size: 9px; }
+    .global-search-results { display: grid; gap: 3px; max-height: min(62vh,440px); overflow-y: auto; }
+    .global-search-option { display: grid; gap: 3px; width: 100%; padding: 9px 10px; border: 1px solid transparent; border-radius: 9px; color: var(--ink); background: transparent; text-align: left; cursor: pointer; }
+    .global-search-option:hover, .global-search-option[aria-selected="true"] { border-color: color-mix(in srgb,var(--accent) 22%,transparent); background: color-mix(in srgb,var(--accent) 8%,transparent); }
+    .global-search-option-title { font-size: 11px; font-weight: 680; }
+    .global-search-option-context { color: var(--muted); font-size: 9px; }
+    .global-search-option:focus-visible, .global-search-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    @media (max-width: 1050px) and (min-width: 761px) {
+      .topbar { gap: 12px; }
+      .top-note { display: none; }
+      .global-search { flex-basis: 190px; width: min(240px,27vw); min-width: 150px; margin: 0 4px; }
+    }
     .menu-button {
       width: 38px; height: 38px; display: none; place-items: center;
       border: 1px solid var(--line); border-radius: 50%; background: var(--surface);
@@ -193,6 +217,35 @@
       transition: transform .18s var(--motion-ease), border-color .18s var(--motion-ease), background .18s var(--motion-ease);
     }
     .menu-button:hover { border-color: rgba(201,239,119,.3); background: var(--surface-raised); }
+    .popout-tool-button { display: grid; flex: 0 0 38px; color: var(--ink); font-size: 19px; }
+    .popout-status {
+      position: fixed; z-index: 100; top: 82px; right: 16px; max-width: min(360px,calc(100vw - 32px));
+      padding: 11px 14px; border: 1px solid var(--line); border-radius: 12px;
+      color: var(--ink); background: var(--surface-raised); box-shadow: 0 12px 32px rgba(0,0,0,.32);
+      font-size: 11px; line-height: 1.5;
+    }
+    .popout-status[hidden], .popout-bar[hidden] { display: none; }
+    .popout-bar {
+      position: sticky; z-index: 30; top: 0; display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; min-height: 48px; padding: 7px 18px; border-bottom: 1px solid var(--line);
+      color: var(--muted); background: color-mix(in srgb,var(--surface-raised) 92%,transparent);
+      font-size: 10px; letter-spacing: .08em; text-transform: uppercase;
+    }
+    .popout-bar strong { margin-left: 8px; color: var(--ink); font-size: 11px; letter-spacing: 0; text-transform: none; }
+    .popout-close {
+      padding: 7px 11px; border: 1px solid var(--line); border-radius: 9px;
+      color: var(--ink); background: var(--surface); font-size: 10px; cursor: pointer;
+    }
+    .popout-close:hover { color: var(--accent); border-color: var(--accent); }
+    body[data-popout] .topbar,
+    body[data-popout] #pageNavigation,
+    body[data-popout] #menuScrim,
+    body[data-popout] footer,
+    body[data-popout] #contactNudge { display: none !important; }
+    body[data-popout] .popout-bar { display: flex; }
+    body[data-popout] main:not([hidden]) {
+      width: 100%; max-width: none; margin: 0 auto; padding: 24px clamp(16px,3vw,42px) 40px;
+    }
     .nav-toggle {
       width: 38px; height: 38px; display: grid; place-items: center;
       border: 1px solid var(--line); border-radius: 11px; color: #aeb6ab;
@@ -206,7 +259,7 @@
       min-height: calc(100vh - 76px); height: max-content;
       padding: 24px 14px; overflow: visible;
       border-right: 1px solid var(--line); background: rgba(15,18,16,.96);
-      backdrop-filter: blur(18px); transition: width .28s var(--motion-ease), transform .3s var(--motion-ease);
+      backdrop-filter: url(#liquidGlassDistortion) saturate(155%) contrast(108%); transition: width .28s var(--motion-ease), transform .3s var(--motion-ease);
     }
     .nav-section { display: grid; gap: 4px; }
     .nav-section-label { padding: 0 12px 6px; color: #6f796f; font-size: 9px; font-weight: 740; letter-spacing: .14em; text-transform: uppercase; }
@@ -722,13 +775,13 @@
     .ion-model-charge { padding: 5px 8px; border: 1px solid rgba(201,239,119,.2); border-radius: 999px; color: #d2f18f; background: rgba(201,239,119,.07); font: 700 9px ui-monospace,SFMono-Regular,Consolas,monospace; }
     .ion-visual { position: relative; min-width: 0; min-height: 245px; flex: 1; margin-top: 9px; overflow: hidden; border: 1px solid rgba(201,239,119,.1); border-radius: 11px; background: radial-gradient(ellipse at 50% 45%,rgba(119,168,122,.14),transparent 59%),linear-gradient(145deg,rgba(8,13,11,.82),rgba(21,27,24,.92)); isolation: isolate; }
     .ion-visual::before { position: absolute; z-index: -1; inset: 0; background-image: linear-gradient(rgba(230,239,224,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(230,239,224,.025) 1px,transparent 1px); background-size: 28px 28px; content: ""; mask-image: radial-gradient(ellipse at center,#000,transparent 83%); }
-    .ion-model-glow { position: absolute; top: 50%; left: 50%; width: 58%; aspect-ratio: 1; border-radius: 50%; background: rgba(150,205,127,.09); filter: blur(28px); transform: translate(-50%,-50%); pointer-events: none; }
+    .ion-model-glow { position: absolute; top: 50%; left: 50%; width: 58%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle,rgba(150,205,127,.12),rgba(150,205,127,.035) 42%,transparent 72%); transform: translate(-50%,-50%); pointer-events: none; }
     .ion-model-canvas { position: absolute; inset: 0; z-index: 1; touch-action: none; cursor: grab; }
     .ion-model-canvas:active { cursor: grabbing; }
     .ion-model-canvas canvas { display: block; width: 100%; height: 100%; outline: none; }
     .ion-model-canvas canvas:focus-visible { outline: 2px solid rgba(201,239,119,.7); outline-offset: -3px; }
     .ion-visual.model-error { display: grid; place-items: center; padding: 18px; color: #f0bf8c; font-size: 9px; line-height: 1.6; text-align: center; }
-    .ion-model-formula { position: absolute; z-index: 2; right: 9px; bottom: 8px; padding: 5px 7px; border: 1px solid rgba(255,255,255,.09); border-radius: 7px; color: #dfe8dc; background: rgba(9,13,11,.62); font: 650 9px ui-monospace,SFMono-Regular,Consolas,monospace; pointer-events: none; backdrop-filter: blur(8px); }
+    .ion-model-formula { position: absolute; z-index: 2; right: 9px; bottom: 8px; padding: 5px 7px; border: 1px solid rgba(255,255,255,.09); border-radius: 7px; color: #dfe8dc; background: rgba(9,13,11,.62); font: 650 9px ui-monospace,SFMono-Regular,Consolas,monospace; pointer-events: none; backdrop-filter: url(#liquidGlassDistortion) saturate(145%) contrast(105%); }
     .ion-model-caption { margin: 9px 0 0; color: #818d81; font-size: 8px; line-height: 1.5; }
     .ion-model-hint { margin: 4px 0 0; color: #667366; font-size: 8px; }
     .ion-detail-copy { min-width: 0; padding: 17px 15px; }
@@ -971,6 +1024,8 @@
     .bond-scale-end:last-child { text-align: right; }
     .bond-scale-line { height: 5px; border-radius: 99px; background: linear-gradient(90deg,#78b7e7,#c9ef77,#f0a563); }
     .bond-imf-note { margin-top: 14px; padding: 14px 16px; border: 1px solid rgba(201,239,119,.12); border-radius: 12px; color: #a4ada5; background: rgba(201,239,119,.035); font-size: 10px; line-height: 1.65; }
+    .imf-force-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+    .imf-effects-grid { margin-top: 14px; }
     .brand-mark { width: 36px; height: 36px; display: block; border-radius: 9px; object-fit: cover; }
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
     .chema-status { margin: 0; color: #929b91; font-size: 10px; line-height: 1.5; }
@@ -1007,9 +1062,9 @@
     .feedback-contact { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; padding: 0 16px; border: 0; border-radius: 10px; color: var(--accent-ink); background: var(--accent); font-size: 11px; font-weight: 740; text-decoration: none; transition: filter .22s var(--motion-ease), transform .22s var(--motion-ease); }
     .feedback-contact:hover { filter: brightness(1.08); transform: translateY(-1px); }
     .feedback-contact:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-    .contact-nudge { position: fixed; right: max(20px,env(safe-area-inset-right)); bottom: max(20px,env(safe-area-inset-bottom)); z-index: 45; width: min(292px,calc(100vw - 32px)); }
+    .contact-nudge { position: relative; width: min(292px,calc(100vw - 32px)); margin: 0 max(20px,env(safe-area-inset-right)) 20px auto; }
     .contact-nudge[hidden], .contact-nudge-menu[hidden] { display: none; }
-    .contact-nudge-card { position: relative; padding: 16px; border: 1px solid color-mix(in srgb,var(--accent) 25%,var(--line)); border-radius: 15px; background: color-mix(in srgb,var(--surface-raised) 94%,transparent); box-shadow: 0 16px 42px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.035); backdrop-filter: blur(16px); }
+    .contact-nudge-card { position: relative; padding: 16px; border: 1px solid color-mix(in srgb,var(--accent) 25%,var(--line)); border-radius: 15px; background: color-mix(in srgb,var(--surface-raised) 86%,transparent); box-shadow: 0 16px 42px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.035); backdrop-filter: url(#liquidGlassDistortion) saturate(155%) contrast(108%); }
     .contact-nudge-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
     .contact-nudge-kicker { margin: 0; color: var(--accent); font-size: 8px; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
     .contact-nudge-close { width: 27px; height: 27px; display: grid; place-items: center; padding: 0; border: 1px solid var(--line); border-radius: 50%; color: #aab4a8; background: rgba(255,255,255,.035); font-size: 16px; cursor: pointer; }
@@ -1051,6 +1106,8 @@
     .settings-field { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 8px 12px; margin-bottom: 16px; }
     .settings-reset { margin-top: 14px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 9px; color: #c1c8bb; background: rgba(255,255,255,.035); font-size: 10px; cursor: pointer; }
     .settings-reset:hover { color: var(--accent); border-color: var(--accent); }
+    .settings-save-status { min-height: 16px; margin: 9px 0 0; color: #a9d77c; font-size: 9px; line-height: 1.5; }
+    .settings-save-status[data-state="error"] { color: #ffb274; }
     .save-code-layout { margin-top: 12px; }
     .save-code-field { display: grid; gap: 8px; margin-top: 13px; }
     .save-code-field label { color: #d7ddd4; font-size: 10px; font-weight: 650; }
@@ -1068,7 +1125,7 @@
     .settings-danger-button:hover { border-color: #e87f75; background: rgba(178,81,75,.24); }
     .settings-danger-button:focus-visible, .danger-confirm:focus-visible, .danger-cancel:focus-visible { outline: 2px solid #f0a29b; outline-offset: 3px; }
     .danger-dialog { width: min(500px,calc(100% - 28px)); max-width: none; padding: 0; overflow: auto; border: 1px solid rgba(232,127,117,.4); border-radius: 17px; color: var(--ink); background: var(--surface-raised); box-shadow: 0 28px 100px rgba(0,0,0,.5); }
-    .danger-dialog::backdrop { background: rgba(5,8,6,.8); backdrop-filter: blur(6px); }
+    .danger-dialog::backdrop { background: rgba(5,8,6,.8); }
     .danger-content { padding: clamp(22px,5vw,32px); }
     .danger-content h2 { margin: 0; color: #f0a29b; font-size: 21px; letter-spacing: -.04em; }
     .danger-content p { margin: 11px 0; color: #aeb6ab; font-size: 10px; line-height: 1.7; }
@@ -1193,7 +1250,7 @@
     .learning-complete h2 { margin: 0; font-size: 24px; letter-spacing: -.05em; }
     .learning-complete p { margin: 9px auto 18px; color: #aab4a8; font-size: 11px; line-height: 1.65; }
     .welcome-dialog, .update-dialog, .guide-dialog { width: min(520px,calc(100% - 28px)); max-width: none; max-height: min(90vh,760px); padding: 0; overflow: auto; border: 1px solid var(--line); border-radius: 20px; color: var(--ink); background: var(--surface-raised); box-shadow: 0 28px 100px rgba(0,0,0,.5); }
-    .welcome-dialog::backdrop, .update-dialog::backdrop, .guide-dialog::backdrop { background: rgba(5,8,6,.76); backdrop-filter: blur(6px); }
+    .welcome-dialog::backdrop, .update-dialog::backdrop, .guide-dialog::backdrop { background: rgba(5,8,6,.76); }
     .guide-dialog[open] { position: fixed; inset: auto; z-index: 80; width: min(360px,calc(100vw - 24px)); max-height: min(70vh,520px); margin: 0; overflow-y: auto; border-color: rgba(201,239,119,.4); background: linear-gradient(150deg,#202a21,#111713 72%); box-shadow: 0 18px 58px rgba(0,0,0,.52),0 0 0 1px rgba(201,239,119,.1),0 0 34px rgba(201,239,119,.08); }
     .guide-dialog[open]::backdrop { background: transparent; backdrop-filter: none; }
     .guide-dialog .welcome-content { position: relative; padding: 24px 22px 22px; }
@@ -1272,11 +1329,11 @@
       transition: opacity 280ms var(--motion-ease), transform 320ms var(--motion-ease), overlay 320ms allow-discrete, display 320ms allow-discrete;
     }
     .detail-dialog[open] { opacity: 1; transform: translateY(0) scale(1); }
-    .detail-dialog::backdrop { background: rgba(5, 8, 6, 0); backdrop-filter: blur(0); transition: background-color 320ms var(--motion-ease), backdrop-filter 320ms var(--motion-ease), overlay 320ms allow-discrete, display 320ms allow-discrete; }
-    .detail-dialog[open]::backdrop { background: rgba(5, 8, 6, .76); backdrop-filter: blur(5px); }
+    .detail-dialog::backdrop { background: rgba(5, 8, 6, 0); transition: background-color 320ms var(--motion-ease), overlay 320ms allow-discrete, display 320ms allow-discrete; }
+    .detail-dialog[open]::backdrop { background: rgba(5, 8, 6, .76); }
     @starting-style {
       .detail-dialog[open] { opacity: 0; transform: translateY(12px) scale(.975); }
-      .detail-dialog[open]::backdrop { background: rgba(5, 8, 6, 0); backdrop-filter: blur(0); }
+      .detail-dialog[open]::backdrop { background: rgba(5, 8, 6, 0); }
     }
     .detail-panel { position: relative; min-width: 0; overflow: hidden; padding: 23px; border: 1px solid var(--line); border-radius: 17px; background: var(--surface-raised); box-shadow: 0 24px 80px rgba(0,0,0,.4); }
     .detail-panel::after { content: ""; position: absolute; right: -25px; bottom: -50px; width: 150px; height: 150px; border: 1px solid rgba(201,239,119,.11); border-radius: 50%; box-shadow: 0 0 0 20px rgba(201,239,119,.025), 0 0 0 40px rgba(201,239,119,.02); pointer-events: none; }
@@ -1413,12 +1470,21 @@
       .element { border-radius: 11px; }
     }
     @media (max-width: 760px) {
-      .contact-nudge { position: static; width: min(292px,calc(100% - 24px)); margin: 16px 12px 24px auto; }
+      .contact-nudge { width: min(292px,calc(100% - 24px)); margin: 16px 12px 24px auto; }
       .topbar { gap: 8px; padding-right: 12px; padding-left: 12px; }
       .brand { gap: 7px; }
       .brand-name { font-size: 13px; }
       .brand-name span { display: none; }
       .topbar-right { gap: 7px; }
+      .global-search { flex: 0 0 38px; width: 38px; min-width: 38px; margin: 0; }
+      .global-search-input { display: none; }
+      .global-search-toggle { display: grid; }
+      .global-search.is-open { position: absolute; top: calc(100% + 6px); left: 12px; right: 12px; width: auto; max-width: none; min-width: 0; margin: 0; padding: 8px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface-raised); box-shadow: 0 18px 48px rgba(0,0,0,.42); }
+      .global-search.is-open .global-search-input { display: block; }
+      .global-search.is-open .global-search-toggle { position: absolute; z-index: 1; top: 1px; right: 1px; width: 38px; height: 38px; border: 0; background: transparent; }
+      .global-search.is-open .global-search-toggle svg { display: none; }
+      .global-search.is-open .global-search-toggle::after { content: "×"; font-size: 21px; line-height: 1; }
+      .global-search.is-open .global-search-popover { top: calc(100% + 8px); }
       .instagram-top-link { min-height: 32px; }
       .language-picker > span { display: none; }
       .language-select { width: 88px; max-width: 27vw; padding: 0 19px 0 6px; font-size: 9px; }
@@ -1768,7 +1834,7 @@
       padding: 0 clamp(16px, 2.4vw, 38px);
       border-bottom-color: color-mix(in srgb, var(--accent) 13%, var(--line));
       background: color-mix(in srgb, var(--page) calc(82% - var(--glass-transparency, 0%)), transparent);
-      backdrop-filter: blur(22px) saturate(145%);
+      backdrop-filter: url(#liquidGlassDistortion) saturate(150%) contrast(106%);
     }
 
     .brand { gap: 13px; }
@@ -1901,7 +1967,7 @@
       border-radius: 17px;
       background: color-mix(in srgb, var(--surface) calc(92% - var(--glass-transparency, 0%)), transparent);
       box-shadow: 0 12px 35px rgba(0,0,0,.12);
-      backdrop-filter: blur(12px);
+      backdrop-filter: url(#liquidGlassDistortion) saturate(150%) contrast(106%);
     }
     .search, .filter-select, .clear-button, .language-select {
       border-color: color-mix(in srgb, var(--accent) 13%, var(--line));
@@ -2021,20 +2087,13 @@
     .legend-dot { box-shadow: 0 0 10px color-mix(in srgb, var(--dot) 42%, transparent); }
     .study-lesson-card, .lesson-card, .thermo-lesson, .lab-rule-card, .lab-material-card,
     .virtual-lab-panel, .chem-interactive, .thermo-card, .molecule-card, .property-example,
-    .balancing-rule, .solution-tool {
+    .balancing-rule, .solution-tool, .bond-rule, .molecule-overview, .bond-polarity, .reaction-note {
       border-color: color-mix(in srgb, var(--accent) 12%, var(--line));
       box-shadow: 0 12px 35px rgba(0,0,0,.11), inset 0 1px rgba(255,255,255,.018);
     }
     :root[data-glass="on"] .molecule-card {
       background: color-mix(in srgb, var(--surface-raised) calc(78% - var(--glass-transparency, 0%)), transparent);
     }
-    @media (prefers-reduced-motion: no-preference) {
-      :root[data-glass="on"][data-jiggle="on"] :is(.topbar, .page-tabs, .intro, .toolbar, .molecule-card, .study-lesson-card, .lesson-card, .thermo-card, .chem-interactive, .virtual-lab-panel) {
-        rotate: var(--glass-scroll-tilt, 0deg);
-        transition: rotate .48s cubic-bezier(.2,.8,.2,1);
-      }
-    }
-
     button, input, select, textarea { accent-color: var(--accent); }
     button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
       outline: 2px solid color-mix(in srgb, var(--accent) 82%, white);
@@ -2107,10 +2166,10 @@
       top: 0;
       z-index: 40;
       border-bottom-color: color-mix(in srgb,var(--accent) 13%,var(--line));
-      background: color-mix(in srgb,var(--page) calc(76% - var(--glass-transparency, 0%)),transparent);
+      background: color-mix(in srgb,var(--page) calc(72% - var(--glass-transparency, 0%)),transparent);
       box-shadow: 0 8px 28px rgba(0,0,0,.12);
-      backdrop-filter: blur(28px) saturate(170%);
-      -webkit-backdrop-filter: blur(28px) saturate(170%);
+      backdrop-filter: url(#liquidGlassDistortion) saturate(170%) contrast(108%);
+      -webkit-backdrop-filter: url(#liquidGlassDistortion) saturate(170%) contrast(108%);
     }
     .page-tabs {
       background:
@@ -2118,8 +2177,8 @@
         linear-gradient(165deg,color-mix(in srgb,var(--surface-raised) calc(88% - var(--glass-transparency, 0%)),transparent),color-mix(in srgb,var(--surface) calc(78% - var(--glass-transparency, 0%)),transparent));
       border-right-color: color-mix(in srgb,var(--accent) 14%,var(--line));
       box-shadow: 14px 0 40px rgba(0,0,0,.16),inset 0 1px rgba(255,255,255,.14);
-      backdrop-filter: blur(30px) saturate(170%);
-      -webkit-backdrop-filter: blur(30px) saturate(170%);
+      backdrop-filter: url(#liquidGlassDistortion) saturate(170%) contrast(108%);
+      -webkit-backdrop-filter: url(#liquidGlassDistortion) saturate(170%) contrast(108%);
     }
     .page-tab[aria-selected="true"] {
       border-color: color-mix(in srgb,var(--accent) 25%,var(--line));
@@ -2130,23 +2189,71 @@
       background:
         linear-gradient(135deg,rgba(255,255,255,.13),transparent 42%),
         radial-gradient(ellipse at 92% 10%,color-mix(in srgb,var(--accent) 20%,transparent),transparent 34rem),
-        linear-gradient(135deg,color-mix(in srgb,var(--surface-raised) calc(86% - var(--glass-transparency, 0%)),transparent),color-mix(in srgb,var(--surface) calc(76% - var(--glass-transparency, 0%)),transparent));
-      box-shadow: 0 24px 64px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.16),inset 0 0 36px color-mix(in srgb,var(--accent) 5%,transparent);
-      backdrop-filter: blur(28px) saturate(160%);
-      -webkit-backdrop-filter: blur(28px) saturate(160%);
+        linear-gradient(135deg,color-mix(in srgb,var(--surface-raised) calc(80% - var(--glass-transparency, 0%)),transparent),color-mix(in srgb,var(--surface) calc(69% - var(--glass-transparency, 0%)),transparent));
+      box-shadow: 0 24px 64px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.2),inset 0 0 42px color-mix(in srgb,var(--accent) 7%,transparent);
+      backdrop-filter: url(#liquidGlassDistortion) saturate(170%) contrast(108%);
+      -webkit-backdrop-filter: url(#liquidGlassDistortion) saturate(170%) contrast(108%);
     }
     .toolbar, .learning-summary, .learning-unit, .learning-path-card, .learning-aside-card, .learning-question-card,
     .study-lesson-card, .lesson-card, .molecule-card, .thermo-card,
     .property-example, .balancing-rule, .virtual-lab-panel, .solution-tool,
     .chem-interactive, .lab-rule-card, .lab-material-card, .flashcard-setup,
-    .flashcard-study, .flashcard-results, .learning-complete {
-      border-color: color-mix(in srgb,var(--accent) 24%,rgba(255,255,255,.18));
+    .flashcard-study, .flashcard-results, .learning-complete, .thermo-lesson,
+    .bond-rule, .molecule-overview, .bond-polarity, .reaction-note {
+      border-color: color-mix(in srgb,var(--accent) 28%,rgba(255,255,255,.2));
       background:
-        linear-gradient(135deg,rgba(255,255,255,.12),transparent 42%),
-        linear-gradient(145deg,color-mix(in srgb,var(--surface-raised) calc(84% - var(--glass-transparency, 0%)),transparent),color-mix(in srgb,var(--surface) calc(74% - var(--glass-transparency, 0%)),transparent));
-      box-shadow: 0 18px 50px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.14),inset 0 -1px rgba(255,255,255,.035);
-      backdrop-filter: blur(24px) saturate(155%);
-      -webkit-backdrop-filter: blur(24px) saturate(155%);
+        linear-gradient(135deg,rgba(255,255,255,.16),transparent 42%),
+        linear-gradient(145deg,color-mix(in srgb,var(--surface-raised) calc(77% - var(--glass-transparency, 0%)),transparent),color-mix(in srgb,var(--surface) calc(66% - var(--glass-transparency, 0%)),transparent));
+      box-shadow: 0 18px 50px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.19),inset 0 -1px rgba(255,255,255,.045);
+      backdrop-filter: url(#liquidGlassDistortion) saturate(165%) contrast(106%);
+      -webkit-backdrop-filter: url(#liquidGlassDistortion) saturate(165%) contrast(106%);
+    }
+    :root[data-glass="on"] :is(
+      .table-shell, .legend-panel, .settings-danger-zone, .danger-dialog,
+      .global-search.is-open, .global-search-toggle, .global-search-input,
+      .periodic-reference-panel, .periodic-reference-selection, .equipment-panel,
+      .detail-side, .detail-info-card, .atom-section, .atom-canvas-wrap, .atom-dock,
+      .molecule-model, .molecule-model-controls, .molecule-fact, .electron-model-stage,
+      .electron-stat, .lewis-stage, .matter-particle-stage,
+      .ion-catalog-panel, .ion-detail-card, .ion-visual,
+      .ion-lewis-card, .ion-lewis-stage, .ion-facts > div,
+      .virtual-bench-dropzone, .virtual-content-chip, .virtual-lab-result,
+      .contact-nudge-menu, .settings-reset, .builder-select, .molecule-select,
+      .settings-field select
+    ) {
+      backdrop-filter: url(#liquidGlassDistortion) saturate(150%) contrast(106%);
+      -webkit-backdrop-filter: url(#liquidGlassDistortion) saturate(150%) contrast(106%);
+    }
+    :root[data-glass="on"] .molecule-toolbar {
+      border-color: color-mix(in srgb,var(--accent) 32%,rgba(255,255,255,.22));
+      background:
+        linear-gradient(135deg,rgba(255,255,255,.18),transparent 42%),
+        radial-gradient(ellipse at 90% 0,color-mix(in srgb,var(--accent) 13%,transparent),transparent 62%),
+        linear-gradient(145deg,color-mix(in srgb,var(--surface-raised) calc(72% - var(--glass-transparency, 0%)),transparent),color-mix(in srgb,var(--surface) calc(61% - var(--glass-transparency, 0%)),transparent));
+      box-shadow: 0 16px 40px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.2),inset 0 -1px rgba(255,255,255,.06);
+      backdrop-filter: url(#liquidGlassDistortion) saturate(165%) contrast(106%);
+      -webkit-backdrop-filter: url(#liquidGlassDistortion) saturate(165%) contrast(106%);
+    }
+    :root[data-glass="on"] .molecule-select {
+      border-color: color-mix(in srgb,var(--accent) 27%,var(--line));
+      background-color: color-mix(in srgb,var(--surface-raised) calc(66% - var(--glass-transparency, 0%)),transparent);
+    }
+    :root[data-glass="on"] #lewisPage > .molecule-card {
+      border-color: color-mix(in srgb,var(--accent) 28%,rgba(255,255,255,.2));
+      background:
+        linear-gradient(135deg,rgba(255,255,255,.15),transparent 43%),
+        radial-gradient(ellipse at 92% 0,color-mix(in srgb,var(--accent) 12%,transparent),transparent 52%),
+        linear-gradient(145deg,color-mix(in srgb,var(--surface-raised) calc(74% - var(--glass-transparency, 0%)),transparent),color-mix(in srgb,var(--surface) calc(63% - var(--glass-transparency, 0%)),transparent));
+      box-shadow: 0 20px 52px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.19),inset 0 -1px rgba(255,255,255,.05);
+    }
+    :root[data-glass="on"] .lewis-stage {
+      border: 1px solid color-mix(in srgb,var(--accent) 21%,rgba(255,255,255,.15));
+      border-radius: 12px;
+      background:
+        linear-gradient(135deg,rgba(255,255,255,.15),transparent 46%),
+        radial-gradient(ellipse at center,color-mix(in srgb,var(--accent) 14%,transparent),transparent 68%),
+        linear-gradient(145deg,color-mix(in srgb,var(--surface-raised) calc(66% - var(--glass-transparency, 0%)),transparent),color-mix(in srgb,var(--surface) calc(54% - var(--glass-transparency, 0%)),transparent));
+      box-shadow: inset 0 1px rgba(255,255,255,.17),inset 0 -1px rgba(255,255,255,.05);
     }
     .learning-path-card, .learning-aside-card {
       border-radius: 20px;
@@ -2158,8 +2265,8 @@
     .learning-choice, .learning-back, .learning-hint-button, .learning-table-button,
     .lesson-card-link, .flashcard-topic-option, .flashcard-face {
       background-color: color-mix(in srgb,var(--surface-raised) 70%,transparent);
-      backdrop-filter: blur(14px) saturate(145%);
-      -webkit-backdrop-filter: blur(14px) saturate(145%);
+      backdrop-filter: url(#liquidGlassDistortion) saturate(145%) contrast(105%);
+      -webkit-backdrop-filter: url(#liquidGlassDistortion) saturate(145%) contrast(105%);
     }
     .learning-choice:hover:not(:disabled), .learning-choice[aria-pressed="true"] {
       border-color: color-mix(in srgb,var(--accent) 55%,var(--line));
@@ -2189,9 +2296,10 @@
     .learning-hint[hidden] { display: none; }
     .learning-hint strong { color: var(--accent); font-size: 10px; }
     .learning-hint p { margin: 5px 0 0; color: var(--ink); font-size: 11px; line-height: 1.6; }
-    @supports not (backdrop-filter: blur(1px)) {
+    @supports not (backdrop-filter: url(#liquidGlassDistortion)) {
       .topbar, .page-tabs, .intro, .toolbar, .learning-summary, .learning-unit, .learning-path-card, .learning-aside-card,
-      .learning-question-card, .study-lesson-card, .lesson-card, .molecule-card {
+      .learning-question-card, .study-lesson-card, .lesson-card, .molecule-card, .thermo-lesson,
+      .bond-rule, .molecule-overview, .bond-polarity, .reaction-note {
         background-color: var(--surface);
       }
     }
@@ -2200,6 +2308,15 @@
       .learning-quiz-tools .learning-quiz-score { flex-basis: 100%; }
       .learning-quiz-actions { align-items: stretch; flex-direction: column; }
       .learning-quiz-actions > .learning-submit { width: 100%; }
+    }
+    @media (max-width: 360px) {
+      .topbar { gap: 5px; }
+      .nav-toggle, .menu-button { width: 32px; height: 32px; }
+      .brand-mark { width: 30px; height: 30px; }
+      .global-search { flex-basis: 32px; width: 32px; min-width: 32px; }
+      .global-search-toggle { width: 32px; height: 32px; }
+      .topbar-right { gap: 5px; }
+      .language-select { width: 68px; max-width: 68px; padding-right: 16px; }
     }
     :root[data-glass="off"] body { background: var(--page); background-attachment: initial; }
     :root[data-glass="off"] * { backdrop-filter: none; -webkit-backdrop-filter: none; }
@@ -2226,7 +2343,12 @@
     :root[data-glass="off"] .flashcard-setup,
     :root[data-glass="off"] .flashcard-study,
     :root[data-glass="off"] .flashcard-results,
-    :root[data-glass="off"] .learning-complete {
+    :root[data-glass="off"] .learning-complete,
+    :root[data-glass="off"] .thermo-lesson,
+    :root[data-glass="off"] .bond-rule,
+    :root[data-glass="off"] .molecule-overview,
+    :root[data-glass="off"] .bond-polarity,
+    :root[data-glass="off"] .reaction-note {
       border-color: var(--line);
       background: var(--surface-raised);
       box-shadow: none;
@@ -2247,8 +2369,8 @@
         linear-gradient(135deg,rgba(255,255,255,.1),transparent 40%),
         color-mix(in srgb,var(--surface-raised) 88%,transparent);
       box-shadow: 0 32px 100px rgba(0,0,0,.52),inset 0 1px rgba(255,255,255,.16);
-      backdrop-filter: blur(28px) saturate(165%);
-      -webkit-backdrop-filter: blur(28px) saturate(165%);
+      backdrop-filter: url(#liquidGlassDistortion) saturate(165%) contrast(106%);
+      -webkit-backdrop-filter: url(#liquidGlassDistortion) saturate(165%) contrast(106%);
     }
     #detailPanel {
       grid-template-columns: minmax(290px,.78fr) minmax(0,1.32fr);
@@ -2398,6 +2520,7 @@
     :root[data-reduce-motion="on"] *::after {
       animation-duration: .01ms !important;
       animation-iteration-count: 1 !important;
+      transition-duration: .01ms !important;
       scroll-behavior: auto !important;
       transition-duration: .01ms !important;
     }
@@ -2405,6 +2528,14 @@
   </style>
 </head>
 <body>
+  <svg aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;overflow:hidden;pointer-events:none">
+    <defs>
+      <filter id="liquidGlassDistortion" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency=".014 .022" numOctaves="1" seed="12" result="liquidField"></feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="liquidField" scale="10" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+      </filter>
+    </defs>
+  </svg>
   <header class="topbar">
     <button class="nav-toggle" id="navToggle" type="button" aria-label="Collapse navigation" aria-controls="pageNavigation" aria-expanded="true" title="Collapse navigation">☰</button>
     <a class="brand" href="#" aria-label="Chemicafe home">
@@ -2412,6 +2543,19 @@
       <span class="brand-name">Chemicafe<span>the Earth Chemistry Guide</span></span>
       <div class="top-note"><b>118 elements</b> · one curious universe</div>
     </a>
+    <form class="global-search" id="globalSearchForm" role="search" autocomplete="off">
+      <div class="global-search-field">
+        <svg class="global-search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.7" cy="8.7" r="5.6" stroke="currentColor" stroke-width="1.5"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <input class="global-search-input" id="globalSearchInput" type="search" role="combobox" placeholder="Search topics, sections, and tools…" aria-label="Search all tools and topics" aria-autocomplete="list" aria-haspopup="listbox" aria-controls="globalSearchResults" aria-expanded="false">
+        <button class="global-search-toggle" id="globalSearchToggle" type="button" aria-label="Open site search" aria-expanded="false" aria-controls="globalSearchInput">
+          <svg viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true"><circle cx="8.7" cy="8.7" r="5.6" stroke="currentColor" stroke-width="1.6"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="global-search-popover" id="globalSearchPopover" hidden>
+        <p class="global-search-status" id="globalSearchStatus" role="status" aria-live="polite"></p>
+        <div class="global-search-results" id="globalSearchResults" role="listbox" aria-label="Search results"></div>
+      </div>
+    </form>
     <div class="topbar-right">
 
       <label class="language-picker"><span>Language</span><select id="languageSelect" class="language-select" aria-label="Language">
@@ -2420,9 +2564,11 @@
         <option value="zh-CN">简体中文</option>
         <option value="zh-TW">繁體中文</option>
       </select></label>
+      <button class="menu-button popout-tool-button" id="popoutToolButton" type="button" aria-label="Pop out current tool" title="Pop out current tool">↗</button>
       <button class="menu-button" id="topReset" aria-label="Reset filters" title="Reset table">↺</button>
     </div>
   </header>
+  <div class="popout-status" id="popoutStatus" role="status" aria-live="polite" hidden></div>
 
   <nav class="page-tabs" id="pageNavigation" role="tablist" aria-label="Chemicafe topics">
     <div class="nav-section" role="presentation">
@@ -2443,9 +2589,9 @@
       <button class="page-tab" id="builderTab" type="button" role="tab" aria-label="Build an AXE molecule" data-icon="⌬" aria-selected="false" aria-controls="builderPage" tabindex="-1"><span class="page-tab-label">Build an AXE molecule</span><span class="update-badge">Updated!</span></button>
       <button class="page-tab" id="thermoTab" type="button" role="tab" aria-label="Thermochemistry" data-icon="↗" aria-selected="false" aria-controls="thermoPage" tabindex="-1"><span class="page-tab-label">Thermochemistry</span></button>
       <button class="page-tab" id="labTab" type="button" role="tab" aria-label="Science lab" data-icon="⚗" aria-selected="false" aria-controls="labPage" tabindex="-1"><span class="page-tab-label">Science lab</span></button>
-      <button class="page-tab" id="bondsTab" type="button" role="tab" aria-label="Types of bonds" data-icon="∞" aria-selected="false" aria-controls="bondsPage" tabindex="-1"><span class="page-tab-label">Types of bonds</span></button>
+      <button class="page-tab" id="bondsTab" type="button" role="tab" aria-label="Types of bonds" data-icon="∞" aria-selected="false" aria-controls="bondsPage" tabindex="-1"><span class="page-tab-label">Types of bonds<span class="update-badge">New Topics!</span></span></button>
       <button class="page-tab" id="propertiesTab" type="button" role="tab" aria-label="Properties" data-icon="◈" aria-selected="false" aria-controls="propertiesPage" tabindex="-1"><span class="page-tab-label">Properties</span></button>
-      <button class="page-tab" id="reactionsTab" type="button" role="tab" aria-label="Chemical reactions" data-icon="⇌" aria-selected="false" aria-controls="reactionsPage" tabindex="-1"><span class="page-tab-label">Chemical reactions</span></button>
+      <button class="page-tab" id="reactionsTab" type="button" role="tab" aria-label="Chemical reactions" data-icon="⇌" aria-selected="false" aria-controls="reactionsPage" tabindex="-1"><span class="page-tab-label">Chemical reactions<span class="update-badge">New Topics!</span></span></button>
       <button class="page-tab" id="stoichiometryTab" type="button" role="tab" aria-label="Stoichiometry" data-icon="⚖" aria-selected="false" aria-controls="stoichiometryPage" tabindex="-1"><span class="page-tab-label">Stoichiometry</span></button>
       <button class="page-tab" id="statesMatterTab" type="button" role="tab" aria-label="States of Matter" data-icon="◌" aria-selected="false" aria-controls="statesMatterPage" tabindex="-1"><span class="page-tab-label">States of Matter</span></button>
       <button class="page-tab" id="ionsTab" type="button" role="tab" aria-label="Ions" data-icon="⊕" aria-selected="false" aria-controls="ionsPage" tabindex="-1"><span class="page-tab-label">Ions</span></button>
@@ -2459,17 +2605,21 @@
       <button class="page-tab" id="flashcardsTab" type="button" role="tab" aria-label="Flashcards" data-icon="▤" aria-selected="false" aria-controls="flashcardsPage" tabindex="-1"><span class="page-tab-label">Flashcards</span></button>
       <button class="page-tab" id="learningTab" type="button" role="tab" aria-label="Learning path" data-icon="➤" aria-selected="false" aria-controls="learningPage" tabindex="-1"><span class="page-tab-label">Learning path</span></button>
       <button class="page-tab" id="lessonsTab" type="button" role="tab" aria-label="Practice Quizzes" data-icon="✓" aria-selected="false" aria-controls="lessonsPage" tabindex="-1"><span class="page-tab-label">Practice Quizzes</span></button>
-      <button class="page-tab" id="chemaiTab" type="button" role="tab" data-icon="✳" aria-selected="false" aria-controls="chemaiPage" tabindex="-1"><span class="page-tab-label">Chema <span class="update-badge">Updated!</span> <span class="update-badge">Beta 5</span></span></button>
+      <button class="page-tab" id="chemaiTab" type="button" role="tab" data-icon="✳" aria-selected="false" aria-controls="chemaiPage" tabindex="-1"><span class="page-tab-label">Chema<span class="update-badge">Beta 5</span></span></button>
     </div>
     <div class="nav-section" role="presentation">
       <span class="nav-section-label" aria-hidden="true">More</span>
       <button class="page-tab" id="updatesTab" type="button" role="tab" aria-label="Update log" data-icon="◷" aria-selected="false" aria-controls="updatesPage" tabindex="-1"><span class="page-tab-label">Update log</span></button>
       <button class="page-tab" id="feedbackTab" type="button" role="tab" aria-label="Feedback" data-icon="✉" aria-selected="false" aria-controls="feedbackPage" tabindex="-1"><span class="page-tab-label">Feedback</span></button>
       <button class="page-tab" id="aboutTab" type="button" role="tab" aria-label="About me" data-icon="◎" aria-selected="false" aria-controls="aboutPage" tabindex="-1"><span class="page-tab-label">About me</span></button>
-      <button class="page-tab" id="settingsTab" type="button" role="tab" aria-label="Settings" data-icon="⚙" aria-selected="false" aria-controls="settingsPage" tabindex="-1"><span class="page-tab-label">Settings<span class="update-badge">New Settings!</span></span></button>
+      <button class="page-tab" id="settingsTab" type="button" role="tab" aria-label="Settings" data-icon="⚙" aria-selected="false" aria-controls="settingsPage" tabindex="-1"><span class="page-tab-label">Settings<span class="update-badge">Updated Settings!</span></span></button>
     </div>
   </nav>
   <button class="menu-scrim" id="menuScrim" type="button" aria-label="Close navigation" tabindex="-1"></button>
+  <div class="popout-bar" id="popoutBar" hidden>
+    <span>CHEMICAFE · <strong id="popoutToolName"></strong></span>
+    <button class="popout-close" id="closePopoutButton" type="button">Close window</button>
+  </div>
 
   <main id="periodicPage" role="tabpanel" aria-labelledby="periodicTab">
     <section class="intro" aria-labelledby="page-title">
@@ -3226,6 +3376,42 @@
       <article class="thermo-lesson"><span class="thermo-lesson-index">03 · Bond strength</span><h3>Breaking bonds takes energy</h3><p>Bond dissociation energies are energy required to break bonds in a specified chemical environment. Forming bonds releases energy; reaction enthalpy reflects the net balance.</p></article>
       <article class="thermo-lesson"><span class="thermo-lesson-index">04 · Intermolecular forces</span><h3>Attractions between particles</h3><p>Dispersion, dipole–dipole interactions, and hydrogen bonding are intermolecular attractions, not the same thing as ionic, covalent, or metallic bonds.</p></article>
     </section>
+
+    <section aria-labelledby="intermolecularForcesHeading">
+      <div class="reaction-section-heading">
+        <h2 id="intermolecularForcesHeading">Molecular polarity and intermolecular forces</h2>
+        <p>Bond polarity describes unequal electron sharing within a bond. Molecular polarity depends on the combined bond dipoles and the molecule’s shape; intermolecular forces are attractions between neighboring particles.</p>
+      </div>
+      <div class="thermo-lesson-grid imf-force-grid">
+        <article class="thermo-lesson"><span class="thermo-lesson-index">01 · Bond polarity</span><h3>Electronegativity shifts shared electrons</h3><p>Identical atoms such as O₂ share electrons equally, giving a nonpolar bond. When bonded atoms attract shared electrons unequally, the more electronegative end is partially negative (δ−) and the other end is partially positive (δ+); the dipole points toward the more electronegative atom.</p></article>
+        <article class="thermo-lesson"><span class="thermo-lesson-index">02 · Molecular polarity</span><h3>Shape determines whether dipoles cancel</h3><p>A molecule’s polarity is the vector sum of its bond dipoles. Symmetric shapes can cancel them, as in linear CO₂ or tetrahedral CCl₄; bent H₂O and trigonal-pyramidal NH₃ have a net dipole.</p></article>
+        <article class="thermo-lesson"><span class="thermo-lesson-index">03 · London dispersion</span><h3>Temporary dipoles occur in all particles</h3><p>Momentary shifts in electron distribution create temporary dipoles that induce attractions in neighboring particles. Dispersion acts between all atoms and molecules and is often stronger for larger, more polarizable electron clouds and greater molecular contact.</p></article>
+        <article class="thermo-lesson"><span class="thermo-lesson-index">04 · Dipole–dipole</span><h3>Permanent dipoles attract</h3><p>Polar molecules attract when the partially positive region of one molecule is near the partially negative region of another. Their relative orientation affects the strength of the attraction.</p></article>
+        <article class="thermo-lesson"><span class="thermo-lesson-index">05 · Hydrogen bonding</span><h3>A strong, directional attraction</h3><p>Hydrogen bonding occurs when hydrogen covalently bonded to N, O, or F is attracted to a lone pair on N, O, or F in a neighboring particle. It is an intermolecular attraction, not the covalent bond within the molecule.</p></article>
+        <article class="thermo-lesson"><span class="thermo-lesson-index">06 · Comparing strength</span><h3>Size and polarity both matter</h3><p>For similarly sized molecules, a useful introductory order is London dispersion &lt; dipole–dipole &lt; hydrogen bonding. Actual strengths overlap: size, shape, orientation, and polarizability also affect the total attraction.</p></article>
+      </div>
+    </section>
+
+    <section aria-labelledby="intermolecularEffectsHeading">
+      <div class="reaction-section-heading">
+        <h2 id="intermolecularEffectsHeading">How attractions shape material properties</h2>
+        <p>Separate the forces within a substance from the attractions between its particles to explain its physical behavior.</p>
+      </div>
+      <div class="bond-type-grid imf-effects-grid">
+        <article class="molecule-card bond-type-card">
+          <h2>Within vs. between particles</h2>
+          <p>Intramolecular bonds act within a particle, such as covalent bonds within H₂O. Intermolecular forces attract neighboring molecules. Boiling a molecular substance generally separates molecules without breaking their covalent bonds; chemical reactions can break and form bonds.</p>
+        </article>
+        <article class="molecule-card bond-type-card">
+          <h2>Boiling, melting, and solubility</h2>
+          <p>Stronger intermolecular attractions generally raise boiling points and often melting points, viscosity, and surface tension, while lowering vapor pressure and volatility. Solubility often follows “like dissolves like”: polar substances tend to dissolve better in polar solvents and nonpolar substances in nonpolar solvents, with exceptions.</p>
+        </article>
+        <article class="molecule-card bond-type-card">
+          <h2>Molecular vs. network solids</h2>
+          <p>Molecular substances contain separate molecules and are usually poor electrical conductors; molecular solids are often softer and melt at lower temperatures than ionic or network solids. In covalent-network solids such as diamond or SiO₂, covalent bonds extend through a lattice instead of linking separate molecules, so they often have very high melting points. Composition and structure still matter.</p>
+        </article>
+      </div>
+    </section>
     <p class="molecule-footnote">Electronegativity values and ΔEN bands are qualitative teaching aids. Bonding in real materials is quantum-mechanical and can have mixed ionic, covalent, and metallic character.</p>
   </main>
 
@@ -3725,7 +3911,7 @@
     </section>
     <section class="chema-layout" aria-label="Chema chemistry assistant">
       <article class="molecule-card chema-chat">
-        <div class="chema-chat-head"><h2>Ask Chema <span class="update-badge">Beta 4</span></h2><button class="chema-reset" id="chemaClear" type="button">Clear chat</button></div>
+        <div class="chema-chat-head"><h2>Ask Chema <span class="update-badge">Beta 5</span></h2><button class="chema-reset" id="chemaClear" type="button">Clear chat</button></div>
         <p class="chema-status" id="chemaStatus" role="status">Built-in guide mode · Your questions stay private, not anywhere else. · Chema may make mistakes. </p>
         <div class="chema-transcript" id="chemaTranscript" role="log" aria-live="polite" aria-relevant="additions text"></div>
         <form class="chema-form" id="chemaForm">
@@ -3768,8 +3954,9 @@
       <div><p class="eyebrow">Fresh from the lab</p><h1>Update <em>log.</em></h1><p class="intro-copy">A quick record of what’s new in your chemistry guide.</p></div>
     </section>
     <section class="update-list" aria-label="Website updates">
-      <article class="molecule-card update-entry"><p>Version 2.1.0</p><h2>Added More Molecules and redesigned Periodic table and AXE builder<span class="update-badge">LATEST</span><span class="update-badge">MAJOR UPDATE</span></h2><p>Added More Molecules to 3 Sections and changed AXE builder to use AXE, not other elements to avoid impossible molecules. Redesigned the Periodic Table to have minimal and full versions. Chema can now form chemical equation and sentences from your equation/sentences</p></article>
-      <article class="molecule-card update-entry"><p>Version 2.0.3</p><h2>Updated Periodic Table<span class="update-badge">MINOR UPDATE</span></h2><p>Added density and information facts for elements. Bug fixes to overlapping inputs</p></article>
+      <article class="molecule-card update-entry"><p>Version 2.2.0</p><h2>Added More Lessons/Topics to Sections, redesigned Liquid Glass, removed Jiggles, and introducing a new feature: Pop-out.<span class="update-badge">LATEST</span><span class="update-badge">MAJOR UPDATE</span><span class="update-badge">Suggested by a User</span></h2><p>Added more information to "Types of Bonds" and "Chemical Reactions" Added a search bar to find the topics you want, and made the liquid glass more "liquidy", and removed the jiggle effects. Now Chemicafe can be a pop-out so you can do your homework while being able to use tools to help you with your work. Fixed bugs for overlapping in the Molarity calculator. </p></article>
+      <article class="molecule-card update-entry"><p>Version 2.1.0</p><h2>Added More Molecules and redesigned Periodic table and AXE builder<span class="update-badge">MAJOR UPDATE</span></h2><p>Added More Molecules to 3 Sections and changed AXE builder to use AXE, not other elements to avoid impossible molecules. Redesigned the Periodic Table to have minimal and full versions. Chema can now form chemical equation and sentences from your equation/sentences</p></article>
+      <article class="molecule-card update-entry"><p>Version 2.0.3</p><h2>Updated Periodic Table<span class="update-badge">MINOR UPDATE</span><span class="update-badge">Suggested by Ryan Liu</span></h2><p>Added density and information facts for elements. Bug fixes to overlapping inputs</p></article>
       <article class="molecule-card update-entry"><p>Version 2.0.2</p><h2>New settings<span class="update-badge">MINOR UPDATE</span></h2><p>Added a transparency and liquid slider to change the intensity. Also add a reduce motion</p></article>
       <article class="molecule-card update-entry"><p>Version 2.0.1</p><h2>Bug Fix to Virtual Lab Sandbox<span class="update-badge">MINOR UPDATE</span></h2><p>Fixed the Virtual Sandbox due to limited "Mix Predictions" and improved the Site Guide. </p></article>
       <article class="molecule-card update-entry"><p>Version 2.0.0</p><h2>UI Overhaul and Added 5 New Tools<span class="update-badge">MAJOR UPDATE</span></h2><p>Redesigned the entire site to glassmorphic design, added 5 new themes, and added 2 New tools for Stoichiometry, added a Acids, bases & pH and Solutions & solubility section, with a interactive virtual sandbox (beta 1). Improved Chema (Beta 4), and added a streak to learning path. If you want to save your progress accross platforms, theres now a feature where you can copy a unique code and paste it into your other devices, which will load EVERY progress and setting you had on the previous device. Updated the reset phrase to "Reset_Progress" avoiding confusions </p></article>
@@ -3887,7 +4074,7 @@
         <div class="settings-field settings-toggle-field">
           <div class="settings-toggle-copy">
             <label id="glassEffectsLabel" for="glassEffectsToggle">Liquid glass effects</label>
-            <p class="settings-description">Use glossy, translucent surfaces and background blur throughout the site.</p>
+            <p class="settings-description">Use refractive liquid-glass surfaces with glossy, translucent highlights throughout the site.</p>
           </div>
           <label class="glass-toggle">
             <input id="glassEffectsToggle" type="checkbox" role="switch" aria-labelledby="glassEffectsLabel">
@@ -3897,7 +4084,7 @@
         <div class="settings-field">
           <label for="glassTransparency">Glass transparency</label>
           <output id="glassTransparencyValue" for="glassTransparency">0%</output>
-          <input id="glassTransparency" type="range" min="0" max="80" step="5" value="0">
+          <input id="glassTransparency" type="range" min="0" max="45" step="5" value="0">
           <p class="settings-description">Makes glass surfaces more transparent while keeping text fully opaque.</p>
         </div>
         <div class="settings-field settings-toggle-field">
@@ -3910,24 +4097,8 @@
             <span class="glass-toggle-track" aria-hidden="true"></span>
           </label>
         </div>
-        <div class="settings-field settings-toggle-field">
-          <div class="settings-toggle-copy">
-            <label id="glassJiggleLabel" for="glassJiggleToggle">Scroll jiggle</label>
-            <p class="settings-description">Give glass panels a springy, liquid wobble as you scroll. Requires liquid glass and respects reduced-motion settings.</p>
-          </div>
-          <label class="glass-toggle">
-            <input id="glassJiggleToggle" type="checkbox" role="switch" aria-labelledby="glassJiggleLabel">
-            <span class="glass-toggle-track" aria-hidden="true"></span>
-          </label>
-        </div>
-        <div class="settings-field">
-          <label for="glassJiggleIntensity">Jiggle intensity</label>
-          <output id="glassJiggleIntensityValue" for="glassJiggleIntensity">50%</output>
-          <input id="glassJiggleIntensity" type="range" min="0" max="100" step="5" value="50">
-          <p class="settings-description">Adjusts how much glass panels wobble on hover.</p>
-        </div>
-        <div class="settings-field"></div>
         <button class="settings-reset" id="resetSettings" type="button">Reset display settings</button>
+        <p class="settings-save-status" id="displaySettingsStatus" role="status" aria-live="polite"></p>
       </article>
     </section>
     <section class="settings-layout save-code-layout" aria-label="Save and restore progress">
@@ -3969,11 +4140,11 @@
       <div>
         <p class="eyebrow">Observe and describe matter</p>
         <h1>Properties of <em>matter.</em></h1>
-        <p class="intro-copy">Learn how physical and chemical properties describe a substance, and how to distinguish a physical change from a chemical one.</p>
+        <p class="intro-copy">Learn how physical and chemical properties describe a substance and help identify, compare, and choose materials.</p>
       </div>
       <div class="intro-aside" aria-label="Topics on this page">
         <div class="stat"><strong>2</strong><span>kinds of properties</span></div>
-        <div class="stat"><strong>2</strong><span>kinds of change</span></div>
+        <div class="stat"><strong>5</strong><span>everyday examples</span></div>
       </div>
     </section>
 
@@ -3986,36 +4157,10 @@
       <article class="molecule-card bond-overview-card">
         <h2>Chemical properties</h2>
         <p>Describe a substance’s ability to form different substances through chemical change. Examples include flammability, tendency to react with acids or oxygen, and resistance to corrosion.</p>
-        <div class="reaction-example">Example · iron can react with oxygen and water to form rust</div>
+        <div class="reaction-example">Example · flammability and resistance to corrosion</div>
       </article>
     </section>
 
-    <section aria-labelledby="changeTypesHeading">
-      <div class="reaction-section-heading">
-        <h2 id="changeTypesHeading">Physical change or chemical change?</h2>
-        <p>A change in appearance or state alone does not mean a new substance formed. Look for changes in chemical composition.</p>
-      </div>
-      <div class="bond-type-grid" aria-label="Comparing physical and chemical changes">
-        <article class="molecule-card bond-type-card">
-          <h2>Physical change</h2>
-          <span class="bond-type-tag">Composition stays the same</span>
-          <p>Form, size, or state changes, but the particles remain the same substance. Many physical changes can be reversed by another physical process.</p>
-          <div class="reaction-example">Examples · ice melting · cutting copper · salt dissolving in water</div>
-        </article>
-        <article class="molecule-card bond-type-card">
-          <h2>Chemical change</h2>
-          <span class="bond-type-tag">New substances form</span>
-          <p>Atoms are rearranged as bonds break and form. The products have different chemical compositions and properties from the reactants.</p>
-          <div class="reaction-example">Examples · iron rusting · food digesting · fuel burning</div>
-        </article>
-        <article class="molecule-card bond-type-card">
-          <h2>Clues to investigate</h2>
-          <span class="bond-type-tag">Evidence is contextual</span>
-          <p>A persistent color change, gas formation, a precipitate, or energy transfer may be evidence of a reaction. None proves a chemical reaction by itself: boiling makes bubbles, and mixing can change temperature without forming a new substance.</p>
-          <div class="reaction-example">Ask · did the substances’ chemical identities change?</div>
-        </article>
-      </div>
-    </section>
     <section aria-labelledby="propertyExamplesHeading">
       <div class="reaction-section-heading">
         <h2 id="propertyExamplesHeading">Properties in everyday materials</h2>
@@ -4027,12 +4172,11 @@
         <article class="property-example"><strong>Solubility</strong><p>Table salt dissolves readily in water, while sand does not dissolve appreciably.</p></article>
         <article class="property-example"><strong>Melting point</strong><p>Pure ice melts near 0 °C at standard pressure; melting is a physical change.</p></article>
         <article class="property-example"><strong>Magnetism</strong><p>Iron is attracted to a magnet; this observation does not change iron into a new substance.</p></article>
-        <article class="property-example"><strong>Reactivity</strong><p>Iron can react with oxygen and moisture to form rust, so rusting behavior is a chemical property.</p></article>
       </div>
     </section>
     <section class="chem-interactive" aria-labelledby="propertyInteractiveTitle">
-      <h3 id="propertyInteractiveTitle">Interactive · identify the property or change</h3>
-      <p class="chem-interactive-copy">Choose the best description. Consider whether the observation is a property of a material or a change in it.</p>
+      <h3 id="propertyInteractiveTitle">Interactive · identify the property</h3>
+      <p class="chem-interactive-copy">Classify each observation as a physical or chemical property of the material.</p>
       <p class="chem-interactive-prompt" id="propertyInteractivePrompt"></p>
       <div class="chem-interactive-options" id="propertyInteractiveOptions"></div>
       <p class="chem-interactive-feedback" id="propertyInteractiveFeedback" role="status" aria-live="polite"></p>
@@ -4059,10 +4203,90 @@
         <div class="reaction-example">Reactants → products</div>
       </article>
       <article class="molecule-card bond-overview-card">
-        <h2>Conservation of atoms</h2>
-        <p>In ordinary chemical reactions, atoms are not created or destroyed. A balanced equation has the same number of each kind of atom on both sides.</p>
+        <h2>Conservation of mass and atoms</h2>
+        <p>In ordinary chemical reactions, atoms are rearranged, not created or destroyed. In a closed system, total mass stays the same; a balanced equation shows the same number of each kind of atom on both sides.</p>
         <div class="reaction-example">Balance equations with coefficients, never by changing formulas.</div>
       </article>
+    </section>
+    <section aria-labelledby="equationSymbolsHeading">
+      <div class="reaction-section-heading">
+        <h2 id="equationSymbolsHeading">Symbols in chemical equations</h2>
+        <p>Equations use symbols to show what reacts, what forms, the physical state, and sometimes the reaction conditions.</p>
+      </div>
+      <div class="bond-type-grid" aria-label="How to read chemical equation symbols">
+        <article class="molecule-card bond-type-card">
+          <h2>Arrow and plus signs</h2>
+          <span class="bond-type-tag">Reactants → products</span>
+          <p>The arrow means “yields.” Reactants go on the left and products on the right; a plus sign separates multiple substances on the same side. A double arrow (⇌) indicates a reversible reaction.</p>
+          <div class="reaction-example">A + B → C + D</div>
+        </article>
+        <article class="molecule-card bond-type-card">
+          <h2>State symbols</h2>
+          <span class="bond-type-tag">(s) · (l) · (g) · (aq)</span>
+          <p>(s) means solid, (l) liquid, (g) gas, and (aq) an aqueous solution—something dissolved in water.</p>
+          <div class="reaction-example">NaCl(s) · H₂O(l) · O₂(g) · NaCl(aq)</div>
+        </article>
+        <article class="molecule-card bond-type-card">
+          <h2>Coefficients and subscripts</h2>
+          <span class="bond-type-tag">Change coefficients, keep formulas</span>
+          <p>A coefficient tells how many particles (or moles) take part and multiplies every atom in the formula. Subscripts are part of the substance’s formula, so changing one would change the substance.</p>
+          <div class="reaction-example">2H₂O = 4 H atoms + 2 O atoms</div>
+        </article>
+        <article class="molecule-card bond-type-card">
+          <h2>Conditions and catalysts</h2>
+          <span class="bond-type-tag">Written near the arrow</span>
+          <p>A triangle (Δ) above the arrow means heat is supplied. A label such as Pt identifies a catalyst, which speeds a reaction without being used up.</p>
+          <div class="reaction-example">2H₂O₂(aq) ──MnO₂──→ 2H₂O(l) + O₂(g)</div>
+        </article>
+      </div>
+    </section>
+    <section aria-labelledby="wordEquationsHeading">
+      <div class="reaction-section-heading">
+        <h2 id="wordEquationsHeading">From words to a balanced equation</h2>
+        <p>Write the reactants and products in words, replace each name with its correct formula, then balance with coefficients.</p>
+      </div>
+      <div class="balancing-rules">
+        <article class="balancing-rule"><strong>Word equation</strong><p>Name the starting substances and the substances formed.</p><div class="reaction-example">hydrogen + oxygen → water</div></article>
+        <article class="balancing-rule"><strong>Formula equation</strong><p>Use the correct chemical formula for each substance. This first version may not yet be balanced.</p><div class="reaction-example">H₂ + O₂ → H₂O</div></article>
+        <article class="balancing-rule"><strong>Balanced equation</strong><p>Adjust coefficients until every element has the same atom count on both sides.</p><div class="reaction-example">2H₂ + O₂ → 2H₂O</div></article>
+      </div>
+    </section>
+    <section aria-labelledby="changeTypesHeading">
+      <div class="reaction-section-heading">
+        <h2 id="changeTypesHeading">Chemical reaction or physical change?</h2>
+        <p>A change in appearance or state alone does not mean a new substance formed. Look for changes in chemical composition.</p>
+      </div>
+      <div class="bond-type-grid" aria-label="Comparing physical and chemical changes">
+        <article class="molecule-card bond-type-card">
+          <h2>Physical change</h2>
+          <span class="bond-type-tag">Composition stays the same</span>
+          <p>Form, size, or state changes, but the particles remain the same substance. Many physical changes can be reversed by another physical process.</p>
+          <div class="reaction-example">Examples · ice melting · cutting copper · salt dissolving in water</div>
+        </article>
+        <article class="molecule-card bond-type-card">
+          <h2>Chemical change</h2>
+          <span class="bond-type-tag">New substances form</span>
+          <p>Atoms are rearranged as bonds break and form. The products have different chemical compositions and properties from the reactants.</p>
+          <div class="reaction-example">Examples · iron rusting · food digesting · fuel burning</div>
+        </article>
+        <article class="molecule-card bond-type-card">
+          <h2>Clues to investigate</h2>
+          <span class="bond-type-tag">Evidence is contextual</span>
+          <p>A persistent color change, gas formation, a precipitate, or energy transfer may be evidence of a reaction. None proves a chemical reaction by itself: boiling makes bubbles, and mixing can change temperature without forming a new substance.</p>
+          <div class="reaction-example">Ask · did the substances’ chemical identities change?</div>
+        </article>
+      </div>
+    </section>
+    <section aria-labelledby="physicalChangeExamplesHeading">
+      <div class="reaction-section-heading">
+        <h2 id="physicalChangeExamplesHeading">Changes that are not chemical reactions</h2>
+        <p>These equations track changes of state or dissolving. They do not show atoms rearranging to make a new substance.</p>
+      </div>
+      <div class="property-examples">
+        <article class="property-example"><strong>Phase changes</strong><p>H₂O(s) → H₂O(l) → H₂O(g). Ice, liquid water, and water vapor are the same substance.</p></article>
+        <article class="property-example"><strong>Salt dissolving</strong><p>NaCl(s) → Na⁺(aq) + Cl⁻(aq). The ions separate and spread through the water; no new compound forms.</p></article>
+        <article class="property-example"><strong>Sugar dissolving</strong><p>C₁₂H₂₂O₁₁(s) → C₁₂H₂₂O₁₁(aq). Sugar molecules disperse in water without changing into a different substance.</p></article>
+      </div>
     </section>
     <section aria-labelledby="balancingRulesHeading">
       <div class="reaction-section-heading">
@@ -4074,6 +4298,17 @@
         <article class="balancing-rule"><strong>2 · Count each element</strong><p>Make an atom inventory for reactants and products. Multiply subscripts by any coefficient already in front.</p></article>
         <article class="balancing-rule"><strong>3 · Add coefficients</strong><p>Adjust whole-number coefficients in front of formulas. Balance elements that appear in fewer compounds first; often leave H and O until later.</p></article>
         <article class="balancing-rule"><strong>4 · Reduce and check</strong><p>Reduce coefficients to the smallest whole-number ratio, then recount every element on both sides.</p></article>
+      </div>
+    </section>
+    <section aria-labelledby="balancingWalkthroughHeading">
+      <div class="reaction-section-heading">
+        <h2 id="balancingWalkthroughHeading">Worked example · methane combustion</h2>
+        <p>Balance one element at a time, then recount every atom.</p>
+      </div>
+      <div class="balancing-rules">
+        <article class="balancing-rule"><strong>Start with the skeleton equation</strong><p>CH₄ + O₂ → CO₂ + H₂O</p></article>
+        <article class="balancing-rule"><strong>Balance carbon, then hydrogen</strong><p>Carbon is already 1 on each side. Put 2 before H₂O to balance the 4 hydrogen atoms.</p></article>
+        <article class="balancing-rule"><strong>Balance oxygen and check</strong><p>The products now contain 4 oxygen atoms, so put 2 before O₂. Counts match: C 1 = 1, H 4 = 4, O 4 = 4.</p><div class="reaction-example">CH₄ + 2O₂ → CO₂ + 2H₂O</div></article>
       </div>
     </section>
     <section class="chem-interactive equation-balancer" aria-labelledby="equationBalancerTitle">
@@ -4090,6 +4325,8 @@
       <p class="equation-balancer-result" id="equationBalancerResult" role="status" aria-live="polite"></p>
       <div class="equation-balancer-examples" aria-label="Equation examples">
         <button type="button" data-equation-example="H2 + O2 -&gt; H2O">Water formation</button>
+        <button type="button" data-equation-example="N2 + H2 -&gt; NH3">Ammonia synthesis</button>
+        <button type="button" data-equation-example="Al + N2 -&gt; AlN">Aluminum nitride</button>
         <button type="button" data-equation-example="C3H8 + O2 -&gt; CO2 + H2O">Propane combustion</button>
         <button type="button" data-equation-example="Al2(SO4)3 + Ca(OH)2 -&gt; Al(OH)3 + CaSO4">Parentheses</button>
         <button type="button" data-equation-example="Fe + O2 -&gt; Fe2O3">Iron oxide</button>
@@ -4148,6 +4385,7 @@
         <article class="property-example"><strong>Precipitation</strong><p>BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq)</p></article>
         <article class="property-example"><strong>Acid + carbonate</strong><p>2HCl(aq) + CaCO₃(s) → CaCl₂(aq) + H₂O(l) + CO₂(g)</p></article>
         <article class="property-example"><strong>Metal oxidation</strong><p>4Al(s) + 3O₂(g) → 2Al₂O₃(s)</p></article>
+        <article class="property-example"><strong>Rusting · a chemical property</strong><p>Iron reacts with oxygen and moisture to form rust, so its tendency to rust is a chemical property.</p></article>
         <article class="property-example"><strong>Decomposition</strong><p>CaCO₃(s) → CaO(s) + CO₂(g)</p></article>
         <article class="property-example"><strong>Single replacement</strong><p>Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)</p></article>
         <article class="property-example"><strong>Neutralization</strong><p>H₂SO₄(aq) + 2KOH(aq) → K₂SO₄(aq) + 2H₂O(l)</p></article>
@@ -4160,6 +4398,14 @@
       <div class="chem-interactive-options" id="reactionInteractiveOptions"></div>
       <p class="chem-interactive-feedback" id="reactionInteractiveFeedback" role="status" aria-live="polite"></p>
       <button class="chem-interactive-action" id="reactionInteractiveNext" type="button" disabled>Next equation</button>
+    </section>
+    <section class="chem-interactive" aria-labelledby="reactionChangeInteractiveTitle">
+      <h3 id="reactionChangeInteractiveTitle">Interactive · physical change or chemical reaction?</h3>
+      <p class="chem-interactive-copy">Decide whether the substances keep the same chemical identity or form new substances.</p>
+      <p class="chem-interactive-prompt" id="reactionChangeInteractivePrompt"></p>
+      <div class="chem-interactive-options" id="reactionChangeInteractiveOptions"></div>
+      <p class="chem-interactive-feedback" id="reactionChangeInteractiveFeedback" role="status" aria-live="polite"></p>
+      <button class="chem-interactive-action" id="reactionChangeInteractiveNext" type="button" disabled>Next example</button>
     </section>
 
     <aside class="reaction-note">
@@ -4799,6 +5045,7 @@
 
   <script>
     let activeLanguage="en";
+    const requestedPopoutTool=new URLSearchParams(window.location.search).get("popout");
     const categoryColors = {
       "Alkali metal": "var(--category-alkali)",
       "Alkaline earth metal": "var(--category-alkaline-earth)",
@@ -6877,14 +7124,19 @@
     }
 
     const propertyInteractiveExamples=[
-      {prompt:"A copper wire lets electric current pass through it.",answer:"Physical property",options:["Physical property","Chemical property","Physical change","Chemical change"],explanation:"Electrical conductivity can be measured without changing copper into another substance."},
-      {prompt:"A steel nail reacts with oxygen and moisture and develops rust.",answer:"Chemical property",options:["Physical property","Chemical property","Physical change","Chemical change"],explanation:"The tendency to react and form rust describes iron’s chemical property."},
-      {prompt:"An ice cube melts into liquid water.",answer:"Physical change",options:["Physical property","Chemical property","Physical change","Chemical change"],explanation:"The state changes, but the particles remain H₂O."},
-      {prompt:"A strip of magnesium burns and forms a white solid.",answer:"Chemical change",options:["Physical property","Chemical property","Physical change","Chemical change"],explanation:"A new substance, magnesium oxide, forms during the reaction."},
-      {prompt:"A sample has a mass of 12 g and a volume of 4 mL.",answer:"Physical property",options:["Physical property","Chemical property","Physical change","Chemical change"],explanation:"Its density is 3 g/mL, a physical property that does not change the sample’s identity."},
-      {prompt:"A liquid fuel can ignite in oxygen.",answer:"Chemical property",options:["Physical property","Chemical property","Physical change","Chemical change"],explanation:"Flammability describes a substance’s ability to form new substances by reacting."},
-      {prompt:"A piece of chalk is crushed into powder.",answer:"Physical change",options:["Physical property","Chemical property","Physical change","Chemical change"],explanation:"The size and shape change, but the chalk’s chemical identity is unchanged."},
-      {prompt:"Two clear solutions form a solid precipitate when mixed.",answer:"Chemical change",options:["Physical property","Chemical property","Physical change","Chemical change"],explanation:"A precipitate is a new solid product, which is evidence of a chemical reaction."}
+      {prompt:"A copper wire lets electric current pass through it.",answer:"Physical property",options:["Physical property","Chemical property"],explanation:"Electrical conductivity can be measured without changing copper into another substance."},
+      {prompt:"A steel nail reacts with oxygen and moisture and develops rust.",answer:"Chemical property",options:["Physical property","Chemical property"],explanation:"The tendency to react and form rust describes iron’s chemical property."},
+      {prompt:"A sample has a mass of 12 g and a volume of 4 mL.",answer:"Physical property",options:["Physical property","Chemical property"],explanation:"Its density is 3 g/mL, a physical property that does not change the sample’s identity."},
+      {prompt:"A liquid fuel can ignite in oxygen.",answer:"Chemical property",options:["Physical property","Chemical property"],explanation:"Flammability describes a substance’s ability to form new substances by reacting."},
+      {prompt:"A material has a melting point of 80 °C.",answer:"Physical property",options:["Physical property","Chemical property"],explanation:"Melting point can be measured without changing the material into a different substance."}
+    ];
+    const reactionChangeInteractiveExamples=[
+      {prompt:"An ice cube melts into liquid water.",answer:"Physical change",options:["Physical change","Chemical reaction"],explanation:"Only the state changes; the particles remain H₂O."},
+      {prompt:"A strip of magnesium burns and forms a white solid.",answer:"Chemical reaction",options:["Physical change","Chemical reaction"],explanation:"A new substance, magnesium oxide, forms as atoms rearrange."},
+      {prompt:"Two clear solutions form a solid precipitate when mixed.",answer:"Chemical reaction",options:["Physical change","Chemical reaction"],explanation:"The precipitate is a new solid product, evidence that a reaction occurred."},
+      {prompt:"Salt dissolves in water and its ions spread through the solution.",answer:"Physical change",options:["Physical change","Chemical reaction"],explanation:"The ions separate and become dispersed; no new compound forms."},
+      {prompt:"Liquid water boils and becomes water vapor.",answer:"Physical change",options:["Physical change","Chemical reaction"],explanation:"Boiling changes the state, but water molecules remain H₂O."},
+      {prompt:"A fuel burns in oxygen and forms carbon dioxide and water.",answer:"Chemical reaction",options:["Physical change","Chemical reaction"],explanation:"Carbon dioxide and water are new substances formed from the reactants."}
     ];
     const reactionInteractiveExamples=[
       {prompt:"2H₂ + O₂ → 2H₂O",answer:"Synthesis",options:["Synthesis","Decomposition","Single replacement","Combustion"],explanation:"Two reactants combine to make one compound."},
@@ -6934,8 +7186,9 @@
     }
 
     function initializeChemistryInteractives() {
-      initializeClassificationActivity("propertyInteractive",propertyInteractiveExamples,"Next example");
+      initializeClassificationActivity("propertyInteractive",propertyInteractiveExamples,"Next property");
       initializeClassificationActivity("reactionInteractive",reactionInteractiveExamples,"Next equation");
+      initializeClassificationActivity("reactionChangeInteractive",reactionChangeInteractiveExamples,"Next example");
       const translateEquationError=message=>{
         const sentenceEnd=activeLanguage.startsWith("zh-")?"。":".";
         const parameterized=[
@@ -10848,7 +11101,7 @@
       arctic: {background:"#0a141e"},
       ember: {background:"#1b100b"},
     };
-    const defaultDisplaySettings = {theme:"classic",background:"#101311",textScale:1,elementScale:1,modelScale:1,glass:true,jiggle:false,jiggleIntensity:50,glassTransparency:0,reduceMotion:false};
+    const defaultDisplaySettings = {theme:"classic",background:"#101311",textScale:1,elementScale:1,modelScale:1,glass:true,glassTransparency:0,reduceMotion:false};
     let displaySettings = {...defaultDisplaySettings};
 
     function loadDisplaySettings() {
@@ -10868,8 +11121,6 @@
           elementScale: isInRange(parsed.elementScale,.75,1.3) ? parsed.elementScale : 1,
           modelScale: isInRange(parsed.modelScale,.75,1.25) ? parsed.modelScale : 1,
           glass: typeof parsed.glass === "boolean" ? parsed.glass : true,
-          jiggle: typeof parsed.jiggle === "boolean" ? parsed.jiggle : false,
-          jiggleIntensity: isInRange(parsed.jiggleIntensity,0,100) ? parsed.jiggleIntensity : 50,
           glassTransparency: isInRange(parsed.glassTransparency,0,45) ? parsed.glassTransparency : 0,
           reduceMotion: typeof parsed.reduceMotion === "boolean" ? parsed.reduceMotion : false
         };
@@ -10880,10 +11131,15 @@
     }
 
     function saveDisplaySettings() {
+      const status = document.getElementById("displaySettingsStatus");
       try {
         localStorage.setItem(displaySettingsKey,JSON.stringify(displaySettings));
+        status.dataset.state = "saved";
+        status.textContent = translateValue("Display settings saved in this browser.");
       } catch (error) {
         console.error("Could not save display settings in this browser.",error);
+        status.dataset.state = "error";
+        status.textContent = translateValue("Could not save display settings. Check that browser storage is enabled.");
       }
     }
 
@@ -10960,8 +11216,6 @@
         ||!Number.isFinite(settings.elementScale)||settings.elementScale<.75||settings.elementScale>1.3
         ||!Number.isFinite(settings.modelScale)||settings.modelScale<.75||settings.modelScale>1.25
         ||("glass" in settings&&typeof settings.glass!=="boolean")
-        ||("jiggle" in settings&&typeof settings.jiggle!=="boolean")
-        ||("jiggleIntensity" in settings&&(!Number.isFinite(settings.jiggleIntensity)||settings.jiggleIntensity<0||settings.jiggleIntensity>100))
         ||("glassTransparency" in settings&&(!Number.isFinite(settings.glassTransparency)||settings.glassTransparency<0||settings.glassTransparency>45))
         ||("reduceMotion" in settings&&typeof settings.reduceMotion!=="boolean")) {
         throw new Error("Display settings are invalid.");
@@ -10983,8 +11237,6 @@
         displaySettings:{
           ...settings,
           glass:settings.glass!==false,
-          jiggle:settings.jiggle===true,
-          jiggleIntensity:settings.jiggleIntensity??defaultDisplaySettings.jiggleIntensity,
           glassTransparency:settings.glassTransparency??defaultDisplaySettings.glassTransparency,
           reduceMotion:settings.reduceMotion===true
         },
@@ -11141,26 +11393,22 @@
       const root = document.documentElement;
       root.dataset.theme = displaySettings.theme;
       root.dataset.glass = displaySettings.glass ? "on" : "off";
-      root.dataset.jiggle = displaySettings.jiggle ? "on" : "off";
+      root.dataset.reduceMotion = displaySettings.reduceMotion ? "on" : "off";
       root.style.setProperty("--page",displaySettings.background);
       root.style.setProperty("--text-scale",String(displaySettings.textScale));
       root.style.setProperty("--element-scale",String(displaySettings.elementScale));
       root.style.setProperty("--model-scale",String(displaySettings.modelScale));
-      root.style.setProperty("--glass-jiggle-intensity",String(displaySettings.jiggleIntensity/100));
       root.style.setProperty("--glass-transparency",`${displaySettings.glassTransparency}%`);
       document.querySelector('meta[name="theme-color"]').content = displaySettings.background;
       document.getElementById("themeSelect").value = displaySettings.theme;
       document.getElementById("backgroundColor").value = displaySettings.background;
       document.getElementById("glassEffectsToggle").checked = displaySettings.glass;
-      document.getElementById("glassJiggleToggle").checked = displaySettings.jiggle;
       for (const [key,label] of [["textScale","textScaleValue"],["elementScale","elementScaleValue"],["modelScale","modelScaleValue"]]) {
         document.getElementById(key).value = String(displaySettings[key]);
         document.getElementById(label).textContent = `${Math.round(displaySettings[key]*100)}%`;
       }
-      for (const [key,label] of [["jiggleIntensity","glassJiggleIntensityValue"],["glassTransparency","glassTransparencyValue"]]) {
-        document.getElementById(key==="jiggleIntensity"?"glassJiggleIntensity":"glassTransparency").value = String(displaySettings[key]);
-        document.getElementById(label).textContent = `${displaySettings[key]}%`;
-      }
+      document.getElementById("glassTransparency").value = String(displaySettings.glassTransparency);
+      document.getElementById("glassTransparencyValue").textContent = `${displaySettings.glassTransparency}%`;
     }
 
     function initializeDisplaySettings() {
@@ -11190,17 +11438,10 @@
         applyDisplaySettings();
         saveDisplaySettings();
       });
-      document.getElementById("glassJiggleToggle").addEventListener("change",event=>{
-        displaySettings.jiggle = event.currentTarget.checked;
+      document.getElementById("glassTransparency").addEventListener("input",event=>{
+        displaySettings.glassTransparency = Number(event.currentTarget.value);
         applyDisplaySettings();
         saveDisplaySettings();
-      });
-      [["glassJiggleIntensity","jiggleIntensity"],["glassTransparency","glassTransparency"]].forEach(([id,key])=>{
-        document.getElementById(id).addEventListener("input",event=>{
-          displaySettings[key] = Number(event.currentTarget.value);
-          applyDisplaySettings();
-          saveDisplaySettings();
-        });
       });
       document.getElementById("resetSettings").addEventListener("click",()=>{
         displaySettings = {...defaultDisplaySettings};
@@ -12028,6 +12269,272 @@
         }
       }
       closeMobileNavigation(pageNavigation.contains(document.activeElement));
+    }
+    let popoutStatusTimer = null;
+    const showPopoutStatus=message=>{
+      const status=document.getElementById("popoutStatus");
+      status.textContent=translateValue(message);
+      status.hidden=false;
+      if(popoutStatusTimer!==null)window.clearTimeout(popoutStatusTimer);
+      popoutStatusTimer=window.setTimeout(()=>{status.hidden=true;popoutStatusTimer=null;},8000);
+    };
+    const clearPopoutStatus=()=>{
+      document.getElementById("popoutStatus").hidden=true;
+      if(popoutStatusTimer!==null) {
+        window.clearTimeout(popoutStatusTimer);
+        popoutStatusTimer=null;
+      }
+    };
+    document.getElementById("popoutToolButton").addEventListener("click",async()=>{
+      const selectedTab=document.querySelector(".page-tab[aria-selected=\"true\"]");
+      if(!selectedTab)throw new Error("Cannot pop out the current page because no navigation tab is selected.");
+      const tool=selectedTab.id.replace(/Tab$/,"");
+      const title=selectedTab.getAttribute("aria-label")||selectedTab.textContent.trim();
+      const url=new URL(window.location.href);
+      url.searchParams.set("popout",tool);
+      url.hash="";
+      const pictureInPicture=window.documentPictureInPicture;
+      if(typeof pictureInPicture?.requestWindow==="function") {
+        const existingWindow=pictureInPicture.window;
+        const existingFrame=existingWindow?.document.getElementById("chemicafePopoutFrame");
+        if(existingWindow&&existingFrame) {
+          if(existingFrame.dataset.tool!==tool) {
+            existingFrame.dataset.tool=tool;
+            existingFrame.title=title;
+            existingFrame.src=url.href;
+          }
+          existingWindow.focus();
+          clearPopoutStatus();
+          return;
+        }
+        try {
+          const pipWindow=await pictureInPicture.requestWindow({width:1100,height:850});
+          pipWindow.document.documentElement.style.height="100%";
+          pipWindow.document.body.style.cssText="height:100%;margin:0;overflow:hidden;background:#101311;";
+          const frame=pipWindow.document.createElement("iframe");
+          frame.id="chemicafePopoutFrame";
+          frame.dataset.tool=tool;
+          frame.title=title;
+          frame.src=url.href;
+          frame.style.cssText="display:block;width:100%;height:100%;border:0;background:#101311;";
+          pipWindow.document.body.replaceChildren(frame);
+          clearPopoutStatus();
+          return;
+        } catch(error) {
+          console.error("Could not open the always-on-top picture-in-picture tool window; trying a regular pop-out.",error);
+        }
+      }
+      const popup=window.open(url.href,`chemicafe-${tool}`,"popup,width=1100,height=850,resizable=yes,scrollbars=yes");
+      if(!popup) {
+        showPopoutStatus("Could not open a tool window. Allow pop-ups for Chemicafe and try again.");
+        return;
+      }
+      showPopoutStatus("Opened in a regular window; it may not stay on top.");
+    });
+    function initializePopoutMode() {
+      if(!requestedPopoutTool)return;
+      const requestedTool=requestedPopoutTool;
+      const tab=document.getElementById(`${requestedTool}Tab`);
+      const page=tab&&document.getElementById(tab.getAttribute("aria-controls"));
+      if(!tab||!page) {
+        console.error(`Ignoring unknown Chemicafe pop-out tool: ${requestedTool}`);
+        return;
+      }
+      setPageTab(requestedTool);
+      const title=tab.getAttribute("aria-label")||tab.textContent.trim();
+      document.body.dataset.popout="true";
+      document.getElementById("popoutToolName").textContent=title;
+      document.getElementById("popoutBar").hidden=false;
+      document.getElementById("closePopoutButton").addEventListener("click",()=>window.close());
+      document.title=`${title} · Chemicafe`;
+    }
+    let globalSearchEntries=[];
+    let globalSearchMatches=[];
+    function normalizeGlobalSearchText(value) {
+      const chemistryDigits={"₀":"0","₁":"1","₂":"2","₃":"3","₄":"4","₅":"5","₆":"6","₇":"7","₈":"8","₉":"9","⁰":"0","¹":"1","²":"2","³":"3","⁴":"4","⁵":"5","⁶":"6","⁷":"7","⁸":"8","⁹":"9"};
+      return String(value||"").replace(/[₀-₉⁰-⁹]/g,digit=>chemistryDigits[digit]).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
+    }
+    function getGlobalSearchSourceText(element) {
+      const walker=document.createTreeWalker(element,NodeFilter.SHOW_TEXT);
+      const pieces=[];
+      let node;
+      while((node=walker.nextNode())) {
+        const known=originalTextNodes.get(node);
+        pieces.push(known?.original||node.nodeValue||"");
+      }
+      return pieces.join(" ").replace(/\s+/g," ").trim();
+    }
+    function refreshGlobalSearchIndex() {
+      globalSearchEntries=[];
+      document.querySelectorAll(".page-tab[aria-controls]").forEach(tab=>{
+        const page=document.getElementById(tab.getAttribute("aria-controls"));
+        if(!page)return;
+        const pageKey=tab.id.replace(/Tab$/,"");
+        const pageTitle=tab.getAttribute("aria-label")||tab.textContent.trim();
+        const sourcePageTitle=originalAttributes.get(tab)?.get("aria-label")?.original||pageTitle;
+        const pageEntry={
+          pageKey,pageTitle,title:pageTitle,
+          sourceTitle:sourcePageTitle,
+          heading:page.querySelector("h1"),page,
+          searchText:[pageTitle,sourcePageTitle,page.textContent,getGlobalSearchSourceText(page)].join(" ")
+        };
+        globalSearchEntries.push(pageEntry);
+        page.querySelectorAll("h2,h3,h4").forEach(heading=>{
+          const title=heading.textContent.trim();
+          if(!title)return;
+          const target=heading.closest("article")||heading.closest("section")||heading;
+          const sourceTitle=getGlobalSearchSourceText(heading)||title;
+          globalSearchEntries.push({
+            pageKey,pageTitle,title,sourceTitle,heading,target,page,
+            searchText:[pageTitle,sourcePageTitle,title,sourceTitle,target.textContent,getGlobalSearchSourceText(target)].join(" ")
+          });
+        });
+      });
+      globalSearchEntries.forEach(entry=>{
+        entry.normalizedTitle=normalizeGlobalSearchText(`${entry.title} ${entry.sourceTitle}`);
+        entry.normalizedPageTitle=normalizeGlobalSearchText(entry.pageTitle);
+        entry.normalizedSearchText=normalizeGlobalSearchText(entry.searchText);
+        entry.searchWords=entry.normalizedSearchText.split(/\s+/);
+      });
+    }
+    function initializeGlobalSearch() {
+      const form=document.getElementById("globalSearchForm");
+      const input=document.getElementById("globalSearchInput");
+      const toggle=document.getElementById("globalSearchToggle");
+      const popover=document.getElementById("globalSearchPopover");
+      const status=document.getElementById("globalSearchStatus");
+      const results=document.getElementById("globalSearchResults");
+      let activeIndex=-1;
+
+      const setMobileSearchOpen=open=>{
+        form.classList.toggle("is-open",open);
+        toggle.setAttribute("aria-expanded",String(open));
+        const label=translateValue(open?"Close site search":"Open site search");
+        toggle.setAttribute("aria-label",label);
+        toggle.title=label;
+      };
+      const closeResults=()=>{
+        popover.hidden=true;
+        input.setAttribute("aria-expanded","false");
+        input.removeAttribute("aria-activedescendant");
+        activeIndex=-1;
+        globalSearchMatches=[];
+      };
+      const renderResults=()=>{
+        const query=normalizeGlobalSearchText(input.value);
+        results.replaceChildren();
+        activeIndex=-1;
+        globalSearchMatches=[];
+        if(!query) {
+          status.textContent="";
+          closeResults();
+          return;
+        }
+        const terms=query.split(/\s+/).filter(Boolean);
+        const ranked=globalSearchEntries.map(entry=>{
+          if(!terms.every(term=>entry.searchWords.some(word=>word===term||word.startsWith(term))))return null;
+          const score=terms.reduce((total,term)=>total+(entry.normalizedTitle===query?14:entry.normalizedTitle.startsWith(term)?10:entry.normalizedTitle.includes(term)?7:entry.normalizedPageTitle.includes(term)?4:1),0);
+          return {entry,score};
+        }).filter(Boolean).sort((left,right)=>right.score-left.score||left.entry.title.localeCompare(right.entry.title));
+        globalSearchMatches=ranked.slice(0,8).map(item=>item.entry);
+        popover.hidden=false;
+        input.setAttribute("aria-expanded","true");
+        status.textContent=globalSearchMatches.length
+          ?`${globalSearchMatches.length} ${translateValue("matching results")}`
+          :translateValue("No matching tools or topics found.");
+        globalSearchMatches.forEach((entry,index)=>{
+          const option=document.createElement("button");
+          option.type="button";
+          option.className="global-search-option";
+          option.id=`globalSearchOption${index}`;
+          option.dataset.searchIndex=String(index);
+          option.setAttribute("role","option");
+          option.setAttribute("aria-selected","false");
+          const title=document.createElement("span");
+          title.className="global-search-option-title";
+          title.textContent=entry.title;
+          const context=document.createElement("span");
+          context.className="global-search-option-context";
+          context.textContent=entry.pageTitle;
+          option.append(title,context);
+          results.append(option);
+        });
+      };
+      const chooseResult=index=>{
+        const entry=globalSearchMatches[index];
+        if(!entry)return;
+        setPageTab(entry.pageKey);
+        input.value="";
+        closeResults();
+        setMobileSearchOpen(false);
+        requestAnimationFrame(()=>{
+          const focusTarget=entry.heading?.isConnected?entry.heading:entry.page.querySelector("h1");
+          if(!focusTarget)return;
+          focusTarget.setAttribute("tabindex","-1");
+          focusTarget.focus({preventScroll:true});
+          focusTarget.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+        });
+      };
+
+      input.addEventListener("input",renderResults);
+      input.addEventListener("focus",()=>{if(input.value)renderResults();});
+      form.addEventListener("focusout",event=>{
+        if(form.contains(event.relatedTarget))return;
+        closeResults();
+        if(form.classList.contains("is-open"))setMobileSearchOpen(false);
+      });
+      input.addEventListener("keydown",event=>{
+        if(event.key==="ArrowDown"||event.key==="ArrowUp") {
+          if(popover.hidden||!globalSearchMatches.length)return;
+          event.preventDefault();
+          const offset=event.key==="ArrowDown"?1:-1;
+          activeIndex=activeIndex<0?(offset===1?0:globalSearchMatches.length-1):(activeIndex+offset+globalSearchMatches.length)%globalSearchMatches.length;
+          results.querySelectorAll(".global-search-option").forEach((option,index)=>{
+            const selected=index===activeIndex;
+            option.setAttribute("aria-selected",String(selected));
+            if(selected) {
+              input.setAttribute("aria-activedescendant",option.id);
+              option.scrollIntoView({block:"nearest"});
+            }
+          });
+          return;
+        }
+        if(event.key==="Enter"&&!popover.hidden) {
+          event.preventDefault();
+          chooseResult(activeIndex>=0?activeIndex:0);
+          return;
+        }
+        if(event.key==="Escape") {
+          if(!popover.hidden)closeResults();
+          if(form.classList.contains("is-open")) {
+            setMobileSearchOpen(false);
+            toggle.focus();
+          }
+        }
+      });
+      form.addEventListener("submit",event=>{
+        event.preventDefault();
+        if(!popover.hidden&&globalSearchMatches.length)chooseResult(activeIndex>=0?activeIndex:0);
+      });
+      results.addEventListener("click",event=>{
+        const option=event.target.closest(".global-search-option");
+        if(option)chooseResult(Number(option.dataset.searchIndex));
+      });
+      toggle.addEventListener("click",()=>{
+        const open=!form.classList.contains("is-open");
+        setMobileSearchOpen(open);
+        if(open)input.focus();
+        else closeResults();
+      });
+      document.addEventListener("pointerdown",event=>{
+        if(form.contains(event.target))return;
+        closeResults();
+        if(form.classList.contains("is-open"))setMobileSearchOpen(false);
+      });
+      window.addEventListener("resize",()=>{
+        if(!window.matchMedia("(max-width: 760px)").matches&&form.classList.contains("is-open"))setMobileSearchOpen(false);
+      });
+      refreshGlobalSearchIndex();
     }
     document.getElementById("periodicTab").addEventListener("click",()=>setPageTab("periodic"));
     document.getElementById("bohrTab").addEventListener("click",()=>setPageTab("bohr"));
@@ -13153,7 +13660,7 @@
         startGuidedTour=false;
         dialog.close();
       });
-      if(!hasSeenWelcome||!hasSeenGuide) {
+      if(!requestedPopoutTool&&(!hasSeenWelcome||!hasSeenGuide)) {
         dialog.showModal();
         document.getElementById("welcomeStart").focus();
       }
@@ -13707,7 +14214,9 @@
       "Aurora":"Aurora","Nebula":"Nebulosa","Sakura":"Sakura","Arctic":"Ártico","Ember":"Ascua",
       "Page background":"Fondo de página",
       "Liquid glass effects":"Efectos de vidrio líquido",
-      "Use glossy, translucent surfaces and background blur throughout the site.":"Activa superficies brillantes y translúcidas con desenfoque de fondo en todo el sitio.",
+      "Use refractive liquid-glass surfaces with glossy, translucent highlights throughout the site.":"Activa superficies refractivas de vidrio líquido con reflejos brillantes y translúcidos en todo el sitio.",
+      "Display settings saved in this browser.":"Los ajustes de pantalla se guardaron en este navegador.",
+      "Could not save display settings. Check that browser storage is enabled.":"No se pudieron guardar los ajustes de pantalla. Comprueba que el almacenamiento del navegador esté habilitado.",
       "Reset display settings":"Restablecer ajustes de pantalla",
       "Material properties":"Propiedades de los materiales",
       "Rules for balancing equations":"Reglas para balancear ecuaciones",
@@ -13882,6 +14391,10 @@
       "You":"Tú",
       "guide":"guía",
       "Open periodic table":"Abrir la tabla periódica",
+      "Pop out current tool":"Abrir la herramienta actual en otra ventana",
+      "Could not open a tool window. Allow pop-ups for Chemicafe and try again.":"No se pudo abrir la ventana de herramientas. Permite las ventanas emergentes para Chemicafe e inténtalo de nuevo.",
+      "Opened in a regular window; it may not stay on top.":"Se abrió en una ventana normal; puede que no permanezca siempre encima.",
+      "Close window":"Cerrar ventana",
       "Open Bohr model":"Abrir el modelo de Bohr",
       "Open Lewis diagrams":"Abrir los diagramas de Lewis",
       "Open Molecular shapes":"Abrir la geometría molecular",
@@ -14497,7 +15010,9 @@
       "Aurora":"极光","Nebula":"星云","Sakura":"樱花","Arctic":"极地","Ember":"余烬",
       "Page background":"页面背景",
       "Liquid glass effects":"液态玻璃效果",
-      "Use glossy, translucent surfaces and background blur throughout the site.":"在整个网站中启用光泽半透明表面和背景模糊。",
+      "Use refractive liquid-glass surfaces with glossy, translucent highlights throughout the site.":"在整个网站启用具有光泽半透明高光与折射效果的液态玻璃表面。",
+      "Display settings saved in this browser.":"显示设置已保存在此浏览器中。",
+      "Could not save display settings. Check that browser storage is enabled.":"无法保存显示设置。请检查浏览器存储是否已启用。",
       "Reset display settings":"重置显示设置",
       "Observe matter · explain change":"观察物质 · 解释变化",
       "Properties &":"性质与",
@@ -14542,6 +15057,10 @@
       "You":"你",
       "guide":"指南",
       "Open periodic table":"打开元素周期表",
+      "Pop out current tool":"在独立窗口中打开当前工具",
+      "Could not open a tool window. Allow pop-ups for Chemicafe and try again.":"无法打开工具窗口。请允许 Chemicafe 使用弹出窗口后重试。",
+      "Opened in a regular window; it may not stay on top.":"已在普通窗口中打开；该窗口可能无法始终置顶。",
+      "Close window":"关闭窗口",
       "Open Bohr model":"打开波尔模型",
       "Open Lewis diagrams":"打开路易斯结构",
       "Open Molecular shapes":"打开分子形状",
@@ -18657,9 +19176,239 @@
       "Reset to AX₂E₂":"重置为 AX₂E₂",
       "A is a generic central atom, X represents bonded atoms, and E represents lone pairs. This visualizes VSEPR arrangements rather than a specific chemical formula.":"A 是通用中心原子，X 表示成键原子，E 表示孤对电子。此模型展示 VSEPR 排列，而非特定化学式。"
     };
-    Object.assign(spanishText,tileDensitySpanishText,builderSpanishText);
-    Object.assign(simplifiedChineseText,tileDensityChineseText,builderChineseText);
-    Object.assign(traditionalChineseText,Object.fromEntries(Object.entries({...tileDensityChineseText,...builderChineseText}).map(([source,target])=>[source,toTraditionalChinese(target)])));
+    const globalSearchSpanishText = {
+      "Search topics, sections, and tools…":"Busca temas, secciones y herramientas…",
+      "Search all tools and topics":"Buscar herramientas y temas",
+      "Open site search":"Abrir la búsqueda del sitio",
+      "Close site search":"Cerrar la búsqueda del sitio",
+      "Search results":"Resultados de búsqueda",
+      "matching results":"resultados coincidentes",
+      "No matching tools or topics found.":"No se encontraron herramientas ni temas coincidentes."
+    };
+    const globalSearchChineseText = {
+      "Search topics, sections, and tools…":"搜索主题、章节和工具…",
+      "Search all tools and topics":"搜索所有工具和主题",
+      "Open site search":"打开站内搜索",
+      "Close site search":"关闭站内搜索",
+      "Search results":"搜索结果",
+      "matching results":"条匹配结果",
+      "No matching tools or topics found.":"未找到匹配的工具或主题。"
+    };
+    const bondingLessonSpanishText = {
+      "Molecular polarity and intermolecular forces":"Polaridad molecular y fuerzas intermoleculares",
+      "Bond polarity describes unequal electron sharing within a bond. Molecular polarity depends on the combined bond dipoles and the molecule’s shape; intermolecular forces are attractions between neighboring particles.":"La polaridad del enlace describe el reparto desigual de electrones dentro de un enlace. La polaridad molecular depende de la combinación de los dipolos de enlace y de la forma de la molécula; las fuerzas intermoleculares son atracciones entre partículas cercanas.",
+      "01 · Bond polarity":"01 · Polaridad del enlace",
+      "Electronegativity shifts shared electrons":"La electronegatividad desplaza los electrones compartidos",
+      "Identical atoms such as O₂ share electrons equally, giving a nonpolar bond. When bonded atoms attract shared electrons unequally, the more electronegative end is partially negative (δ−) and the other end is partially positive (δ+); the dipole points toward the more electronegative atom.":"Los átomos idénticos, como los del O₂, comparten los electrones por igual y forman un enlace no polar. Cuando los átomos enlazados atraen de forma desigual los electrones compartidos, el extremo más electronegativo queda parcialmente negativo (δ−) y el otro, parcialmente positivo (δ+); el dipolo apunta hacia el átomo más electronegativo.",
+      "02 · Molecular polarity":"02 · Polaridad molecular",
+      "Shape determines whether dipoles cancel":"La forma determina si los dipolos se cancelan",
+      "A molecule’s polarity is the vector sum of its bond dipoles. Symmetric shapes can cancel them, as in linear CO₂ or tetrahedral CCl₄; bent H₂O and trigonal-pyramidal NH₃ have a net dipole.":"La polaridad de una molécula es la suma vectorial de sus dipolos de enlace. Las formas simétricas pueden cancelarlos, como en el CO₂ lineal o el CCl₄ tetraédrico; el H₂O angular y el NH₃ piramidal trigonal tienen un dipolo neto.",
+      "03 · London dispersion":"03 · Dispersión de London",
+      "Temporary dipoles occur in all particles":"Los dipolos temporales aparecen en todas las partículas",
+      "Momentary shifts in electron distribution create temporary dipoles that induce attractions in neighboring particles. Dispersion acts between all atoms and molecules and is often stronger for larger, more polarizable electron clouds and greater molecular contact.":"Los cambios momentáneos en la distribución electrónica crean dipolos temporales que inducen atracciones en partículas cercanas. La dispersión actúa entre todos los átomos y moléculas, y suele ser más intensa cuanto mayores y más polarizables son las nubes electrónicas y cuanto mayor es el contacto molecular.",
+      "04 · Dipole–dipole":"04 · Dipolo–dipolo",
+      "Permanent dipoles attract":"Los dipolos permanentes se atraen",
+      "Polar molecules attract when the partially positive region of one molecule is near the partially negative region of another. Their relative orientation affects the strength of the attraction.":"Las moléculas polares se atraen cuando la región parcialmente positiva de una está cerca de la región parcialmente negativa de otra. Su orientación relativa influye en la intensidad de la atracción.",
+      "05 · Hydrogen bonding":"05 · Puente de hidrógeno",
+      "A strong, directional attraction":"Una atracción intensa y direccional",
+      "Hydrogen bonding occurs when hydrogen covalently bonded to N, O, or F is attracted to a lone pair on N, O, or F in a neighboring particle. It is an intermolecular attraction, not the covalent bond within the molecule.":"El puente de hidrógeno se produce cuando un hidrógeno unido covalentemente a N, O o F es atraído por un par solitario de N, O o F en una partícula cercana. Es una atracción intermolecular, no el enlace covalente dentro de la molécula.",
+      "06 · Comparing strength":"06 · Comparación de intensidad",
+      "Size and polarity both matter":"El tamaño y la polaridad importan",
+      "For similarly sized molecules, a useful introductory order is London dispersion < dipole–dipole < hydrogen bonding. Actual strengths overlap: size, shape, orientation, and polarizability also affect the total attraction.":"Para moléculas de tamaño similar, un orden introductorio útil es dispersión de London < dipolo–dipolo < puente de hidrógeno. Las intensidades reales pueden superponerse: el tamaño, la forma, la orientación y la polarizabilidad también afectan la atracción total.",
+      "How attractions shape material properties":"Cómo las atracciones determinan las propiedades de los materiales",
+      "Separate the forces within a substance from the attractions between its particles to explain its physical behavior.":"Distingue las fuerzas dentro de una sustancia de las atracciones entre sus partículas para explicar su comportamiento físico.",
+      "Within vs. between particles":"Dentro y entre partículas",
+      "Intramolecular bonds act within a particle, such as covalent bonds within H₂O. Intermolecular forces attract neighboring molecules. Boiling a molecular substance generally separates molecules without breaking their covalent bonds; chemical reactions can break and form bonds.":"Los enlaces intramoleculares actúan dentro de una partícula, como los enlaces covalentes del H₂O. Las fuerzas intermoleculares atraen moléculas cercanas. Al hervir una sustancia molecular, generalmente se separan las moléculas sin romper sus enlaces covalentes; las reacciones químicas pueden romper y formar enlaces.",
+      "Boiling, melting, and solubility":"Ebullición, fusión y solubilidad",
+      "Stronger intermolecular attractions generally raise boiling points and often melting points, viscosity, and surface tension, while lowering vapor pressure and volatility. Solubility often follows “like dissolves like”: polar substances tend to dissolve better in polar solvents and nonpolar substances in nonpolar solvents, with exceptions.":"Las atracciones intermoleculares más intensas suelen elevar los puntos de ebullición y, a menudo, los de fusión, la viscosidad y la tensión superficial; también reducen la presión de vapor y la volatilidad. La solubilidad suele seguir la regla «lo semejante disuelve a lo semejante»: las sustancias polares tienden a disolverse mejor en disolventes polares y las no polares en disolventes no polares, con excepciones.",
+      "Molecular vs. network solids":"Sólidos moleculares y de red",
+      "Molecular substances contain separate molecules and are usually poor electrical conductors; molecular solids are often softer and melt at lower temperatures than ionic or network solids. In covalent-network solids such as diamond or SiO₂, covalent bonds extend through a lattice instead of linking separate molecules, so they often have very high melting points. Composition and structure still matter.":"Las sustancias moleculares contienen moléculas separadas y suelen ser malas conductoras eléctricas; los sólidos moleculares suelen ser más blandos y fundirse a menor temperatura que los sólidos iónicos o de red. En sólidos de red covalente, como el diamante o el SiO₂, los enlaces covalentes se extienden por una red en lugar de unir moléculas separadas, por lo que suelen tener puntos de fusión muy altos. La composición y la estructura también influyen."
+    };
+    const bondingLessonChineseText = {
+      "Molecular polarity and intermolecular forces":"分子极性与分子间作用力",
+      "Bond polarity describes unequal electron sharing within a bond. Molecular polarity depends on the combined bond dipoles and the molecule’s shape; intermolecular forces are attractions between neighboring particles.":"键极性描述键内电子的不均匀共享。分子极性取决于键偶极的合成以及分子的形状；分子间作用力是相邻粒子之间的吸引力。",
+      "01 · Bond polarity":"01 · 键极性",
+      "Electronegativity shifts shared electrons":"电负性使共用电子发生偏移",
+      "Identical atoms such as O₂ share electrons equally, giving a nonpolar bond. When bonded atoms attract shared electrons unequally, the more electronegative end is partially negative (δ−) and the other end is partially positive (δ+); the dipole points toward the more electronegative atom.":"相同原子（如 O₂ 中的氧原子）均匀共享电子，形成非极性键。成键原子对共用电子的吸引不相等时，电负性较强的一端带部分负电（δ−），另一端带部分正电（δ+）；偶极指向电负性较强的原子。",
+      "02 · Molecular polarity":"02 · 分子极性",
+      "Shape determines whether dipoles cancel":"分子形状决定偶极是否抵消",
+      "A molecule’s polarity is the vector sum of its bond dipoles. Symmetric shapes can cancel them, as in linear CO₂ or tetrahedral CCl₄; bent H₂O and trigonal-pyramidal NH₃ have a net dipole.":"分子极性是各键偶极的矢量和。对称形状可以使偶极抵消，例如直线形 CO₂ 或四面体形 CCl₄；弯曲形 H₂O 和三角锥形 NH₃ 则具有净偶极。",
+      "03 · London dispersion":"03 · 伦敦色散力",
+      "Temporary dipoles occur in all particles":"所有粒子都会产生瞬时偶极",
+      "Momentary shifts in electron distribution create temporary dipoles that induce attractions in neighboring particles. Dispersion acts between all atoms and molecules and is often stronger for larger, more polarizable electron clouds and greater molecular contact.":"电子分布的瞬时变化会产生瞬时偶极，并诱导相邻粒子产生吸引力。色散力存在于所有原子和分子之间；电子云越大、越易极化，分子接触面积越大，色散力通常越强。",
+      "04 · Dipole–dipole":"04 · 偶极–偶极作用",
+      "Permanent dipoles attract":"永久偶极相互吸引",
+      "Polar molecules attract when the partially positive region of one molecule is near the partially negative region of another. Their relative orientation affects the strength of the attraction.":"一个极性分子的部分正电区域靠近另一个分子的部分负电区域时，分子间会产生吸引。分子的相对取向会影响吸引力的强弱。",
+      "05 · Hydrogen bonding":"05 · 氢键",
+      "A strong, directional attraction":"强而有方向性的吸引力",
+      "Hydrogen bonding occurs when hydrogen covalently bonded to N, O, or F is attracted to a lone pair on N, O, or F in a neighboring particle. It is an intermolecular attraction, not the covalent bond within the molecule.":"当与 N、O 或 F 共价键合的氢原子受到相邻粒子中 N、O 或 F 上孤对电子的吸引时，会形成氢键。氢键是分子间吸引力，并非分子内部的共价键。",
+      "06 · Comparing strength":"06 · 比较作用力强弱",
+      "Size and polarity both matter":"大小与极性都很重要",
+      "For similarly sized molecules, a useful introductory order is London dispersion < dipole–dipole < hydrogen bonding. Actual strengths overlap: size, shape, orientation, and polarizability also affect the total attraction.":"对于大小相近的分子，一个便于入门理解的强弱顺序是：伦敦色散力 < 偶极–偶极作用 < 氢键。实际强度可能重叠；大小、形状、取向和极化能力也会影响总吸引力。",
+      "How attractions shape material properties":"作用力如何影响物质性质",
+      "Separate the forces within a substance from the attractions between its particles to explain its physical behavior.":"区分物质内部的键与粒子之间的吸引力，有助于解释其物理行为。",
+      "Within vs. between particles":"粒子内部与粒子之间",
+      "Intramolecular bonds act within a particle, such as covalent bonds within H₂O. Intermolecular forces attract neighboring molecules. Boiling a molecular substance generally separates molecules without breaking their covalent bonds; chemical reactions can break and form bonds.":"分子内键作用于粒子内部，例如 H₂O 中的共价键。分子间作用力吸引相邻分子。分子物质沸腾时通常只是分子彼此分离，而不会打断共价键；化学反应则可能打断并形成化学键。",
+      "Boiling, melting, and solubility":"沸腾、熔化与溶解度",
+      "Stronger intermolecular attractions generally raise boiling points and often melting points, viscosity, and surface tension, while lowering vapor pressure and volatility. Solubility often follows “like dissolves like”: polar substances tend to dissolve better in polar solvents and nonpolar substances in nonpolar solvents, with exceptions.":"较强的分子间吸引力通常会提高沸点，也常提高熔点、黏度和表面张力，同时降低蒸气压和挥发性。溶解度常遵循“相似相溶”：极性物质通常更易溶于极性溶剂，非极性物质通常更易溶于非极性溶剂，但存在例外。",
+      "Molecular vs. network solids":"分子晶体与共价网络固体",
+      "Molecular substances contain separate molecules and are usually poor electrical conductors; molecular solids are often softer and melt at lower temperatures than ionic or network solids. In covalent-network solids such as diamond or SiO₂, covalent bonds extend through a lattice instead of linking separate molecules, so they often have very high melting points. Composition and structure still matter.":"分子物质由独立分子组成，通常导电性较差；分子固体通常比离子固体或网络固体更柔软，熔点也较低。在金刚石或 SiO₂ 等共价网络固体中，共价键贯穿整个晶格，而非连接彼此独立的分子，因此这类固体通常具有很高的熔点。物质组成和结构也会影响性质。"
+    };
+    const reactionLessonSpanishText = {
+      "everyday examples":"ejemplos cotidianos",
+      "Example · flammability and resistance to corrosion":"Ejemplos · inflamabilidad y resistencia a la corrosión",
+      "Interactive · identify the property":"Interactivo · identifica la propiedad",
+      "Classify each observation as a physical or chemical property of the material.":"Clasifica cada observación como una propiedad física o química del material.",
+      "Next property":"Siguiente propiedad",
+      "Conservation of mass and atoms":"Conservación de la masa y de los átomos",
+      "In ordinary chemical reactions, atoms are rearranged, not created or destroyed. In a closed system, total mass stays the same; a balanced equation shows the same number of each kind of atom on both sides.":"En las reacciones químicas comunes, los átomos se reorganizan, no se crean ni se destruyen. En un sistema cerrado, la masa total se conserva; una ecuación equilibrada muestra la misma cantidad de cada tipo de átomo a ambos lados.",
+      "Symbols in chemical equations":"Símbolos en las ecuaciones químicas",
+      "Equations use symbols to show what reacts, what forms, the physical state, and sometimes the reaction conditions.":"Las ecuaciones usan símbolos para indicar qué reacciona, qué se forma, el estado físico y, a veces, las condiciones de la reacción.",
+      "How to read chemical equation symbols":"Cómo leer los símbolos de las ecuaciones químicas",
+      "Arrow and plus signs":"Flechas y signos más",
+      "Reactants → products":"Reactivos → productos",
+      "The arrow means “yields.” Reactants go on the left and products on the right; a plus sign separates multiple substances on the same side. A double arrow (⇌) indicates a reversible reaction.":"La flecha significa «produce». Los reactivos van a la izquierda y los productos a la derecha; el signo más separa varias sustancias en el mismo lado. Una doble flecha (⇌) indica una reacción reversible.",
+      "State symbols":"Símbolos de estado",
+      "(s) · (l) · (g) · (aq)":"(s) · (l) · (g) · (aq)",
+      "(s) means solid, (l) liquid, (g) gas, and (aq) an aqueous solution—something dissolved in water.":"(s) significa sólido, (l) líquido, (g) gas y (aq) solución acuosa, es decir, una sustancia disuelta en agua.",
+      "Coefficients and subscripts":"Coeficientes y subíndices",
+      "Change coefficients, keep formulas":"Cambia los coeficientes, conserva las fórmulas",
+      "A coefficient tells how many particles (or moles) take part and multiplies every atom in the formula. Subscripts are part of the substance’s formula, so changing one would change the substance.":"Un coeficiente indica cuántas partículas (o moles) participan y multiplica cada átomo de la fórmula. Los subíndices forman parte de la fórmula de la sustancia; cambiarlos cambiaría la sustancia.",
+      "Conditions and catalysts":"Condiciones y catalizadores",
+      "Written near the arrow":"Se escriben junto a la flecha",
+      "A triangle (Δ) above the arrow means heat is supplied. A label such as Pt identifies a catalyst, which speeds a reaction without being used up.":"Un triángulo (Δ) sobre la flecha indica que se suministra calor. Una etiqueta como Pt identifica un catalizador, que acelera la reacción sin consumirse.",
+      "From words to a balanced equation":"De las palabras a una ecuación equilibrada",
+      "Write the reactants and products in words, replace each name with its correct formula, then balance with coefficients.":"Escribe los reactivos y productos con palabras, sustituye cada nombre por su fórmula correcta y luego equilibra con coeficientes.",
+      "Word equation":"Ecuación con palabras",
+      "Name the starting substances and the substances formed.":"Nombra las sustancias iniciales y las que se forman.",
+      "hydrogen + oxygen → water":"hidrógeno + oxígeno → agua",
+      "Formula equation":"Ecuación con fórmulas",
+      "Use the correct chemical formula for each substance. This first version may not yet be balanced.":"Usa la fórmula química correcta para cada sustancia. Esta primera versión puede no estar equilibrada.",
+      "Balanced equation":"Ecuación equilibrada",
+      "Adjust coefficients until every element has the same atom count on both sides.":"Ajusta los coeficientes hasta que cada elemento tenga la misma cantidad de átomos a ambos lados.",
+      "Chemical reaction or physical change?":"¿Reacción química o cambio físico?",
+      "A change in appearance or state alone does not mean a new substance formed. Look for changes in chemical composition.":"Un cambio de apariencia o de estado no significa por sí solo que se haya formado una sustancia nueva. Busca cambios en la composición química.",
+      "Composition stays the same":"La composición no cambia",
+      "Form, size, or state changes, but the particles remain the same substance. Many physical changes can be reversed by another physical process.":"Cambia la forma, el tamaño o el estado, pero las partículas siguen siendo la misma sustancia. Muchos cambios físicos pueden revertirse mediante otro proceso físico.",
+      "Examples · ice melting · cutting copper · salt dissolving in water":"Ejemplos · derretir hielo · cortar cobre · disolver sal en agua",
+      "New substances form":"Se forman sustancias nuevas",
+      "Atoms are rearranged as bonds break and form. The products have different chemical compositions and properties from the reactants.":"Los átomos se reorganizan al romperse y formarse enlaces. Los productos tienen composiciones y propiedades químicas distintas de las de los reactivos.",
+      "Examples · iron rusting · food digesting · fuel burning":"Ejemplos · oxidación del hierro · digestión de alimentos · combustión de combustible",
+      "Clues to investigate":"Indicios que investigar",
+      "Evidence is contextual":"La evidencia depende del contexto",
+      "A persistent color change, gas formation, a precipitate, or energy transfer may be evidence of a reaction. None proves a chemical reaction by itself: boiling makes bubbles, and mixing can change temperature without forming a new substance.":"Un cambio de color persistente, la formación de gas o de un precipitado, o una transferencia de energía pueden indicar una reacción. Ninguno la demuestra por sí solo: al hervir aparecen burbujas y al mezclar puede cambiar la temperatura sin formarse una sustancia nueva.",
+      "Ask · did the substances’ chemical identities change?":"Pregunta · ¿cambió la identidad química de las sustancias?",
+      "Changes that are not chemical reactions":"Cambios que no son reacciones químicas",
+      "These equations track changes of state or dissolving. They do not show atoms rearranging to make a new substance.":"Estas ecuaciones muestran cambios de estado o disolución. No representan una reorganización de átomos para formar una sustancia nueva.",
+      "Phase changes":"Cambios de estado",
+      "H₂O(s) → H₂O(l) → H₂O(g). Ice, liquid water, and water vapor are the same substance.":"H₂O(s) → H₂O(l) → H₂O(g). El hielo, el agua líquida y el vapor de agua son la misma sustancia.",
+      "Salt dissolving":"Disolución de sal",
+      "NaCl(s) → Na⁺(aq) + Cl⁻(aq). The ions separate and spread through the water; no new compound forms.":"NaCl(s) → Na⁺(aq) + Cl⁻(aq). Los iones se separan y se dispersan en el agua; no se forma un compuesto nuevo.",
+      "Sugar dissolving":"Disolución de azúcar",
+      "C₁₂H₂₂O₁₁(s) → C₁₂H₂₂O₁₁(aq). Sugar molecules disperse in water without changing into a different substance.":"C₁₂H₂₂O₁₁(s) → C₁₂H₂₂O₁₁(aq). Las moléculas de azúcar se dispersan en el agua sin convertirse en otra sustancia.",
+      "Worked example · methane combustion":"Ejemplo resuelto · combustión del metano",
+      "Balance one element at a time, then recount every atom.":"Equilibra un elemento a la vez y luego vuelve a contar todos los átomos.",
+      "Start with the skeleton equation":"Empieza con la ecuación sin equilibrar",
+      "Balance carbon, then hydrogen":"Equilibra el carbono y luego el hidrógeno",
+      "Carbon is already 1 on each side. Put 2 before H₂O to balance the 4 hydrogen atoms.":"Ya hay 1 átomo de carbono a cada lado. Coloca un 2 delante de H₂O para equilibrar los 4 átomos de hidrógeno.",
+      "Balance oxygen and check":"Equilibra el oxígeno y comprueba",
+      "The products now contain 4 oxygen atoms, so put 2 before O₂. Counts match: C 1 = 1, H 4 = 4, O 4 = 4.":"Ahora los productos contienen 4 átomos de oxígeno, así que coloca un 2 delante de O₂. Las cantidades coinciden: C 1 = 1, H 4 = 4, O 4 = 4.",
+      "Ammonia synthesis":"Síntesis de amoníaco",
+      "Aluminum nitride":"Nitruro de aluminio",
+      "Rusting · a chemical property":"Oxidación · una propiedad química",
+      "Iron reacts with oxygen and moisture to form rust, so its tendency to rust is a chemical property.":"El hierro reacciona con el oxígeno y la humedad para formar herrumbre; por eso, su tendencia a oxidarse es una propiedad química.",
+      "Interactive · physical change or chemical reaction?":"Interactivo · ¿cambio físico o reacción química?",
+      "Decide whether the substances keep the same chemical identity or form new substances.":"Decide si las sustancias conservan su identidad química o forman sustancias nuevas.",
+      "Only the state changes; the particles remain H₂O.":"Solo cambia el estado; las partículas siguen siendo H₂O.",
+      "A new substance, magnesium oxide, forms as atoms rearrange.":"Al reorganizarse los átomos se forma una sustancia nueva: óxido de magnesio.",
+      "The precipitate is a new solid product, evidence that a reaction occurred.":"El precipitado es un producto sólido nuevo y evidencia de que ocurrió una reacción.",
+      "Salt dissolves in water and its ions spread through the solution.":"La sal se disuelve en agua y sus iones se dispersan en la solución.",
+      "The ions separate and become dispersed; no new compound forms.":"Los iones se separan y se dispersan; no se forma un compuesto nuevo.",
+      "Liquid water boils and becomes water vapor.":"El agua líquida hierve y se convierte en vapor de agua.",
+      "Boiling changes the state, but water molecules remain H₂O.":"La ebullición cambia el estado, pero las moléculas de agua siguen siendo H₂O.",
+      "A fuel burns in oxygen and forms carbon dioxide and water.":"Un combustible arde en oxígeno y forma dióxido de carbono y agua.",
+      "Carbon dioxide and water are new substances formed from the reactants.":"El dióxido de carbono y el agua son sustancias nuevas formadas a partir de los reactivos.",
+      "Chemical reaction":"Reacción química"
+    };
+    const reactionLessonChineseText = {
+      "everyday examples":"日常示例",
+      "Example · flammability and resistance to corrosion":"示例 · 可燃性与耐腐蚀性",
+      "Interactive · identify the property":"互动 · 识别性质",
+      "Classify each observation as a physical or chemical property of the material.":"将每个观察结果归类为材料的物理性质或化学性质。",
+      "Next property":"下一个性质",
+      "Conservation of mass and atoms":"质量守恒与原子守恒",
+      "In ordinary chemical reactions, atoms are rearranged, not created or destroyed. In a closed system, total mass stays the same; a balanced equation shows the same number of each kind of atom on both sides.":"在一般化学反应中，原子会重新排列，但不会被创造或消灭。在封闭系统中，总质量保持不变；配平后的方程式两侧每种原子数量相同。",
+      "Symbols in chemical equations":"化学方程式中的符号",
+      "Equations use symbols to show what reacts, what forms, the physical state, and sometimes the reaction conditions.":"方程式用符号表示反应物、生成物、物质状态，有时也表示反应条件。",
+      "How to read chemical equation symbols":"如何读取化学方程式符号",
+      "Arrow and plus signs":"箭头与加号",
+      "Reactants → products":"反应物 → 生成物",
+      "The arrow means “yields.” Reactants go on the left and products on the right; a plus sign separates multiple substances on the same side. A double arrow (⇌) indicates a reversible reaction.":"箭头表示“生成”。反应物写在左侧，生成物写在右侧；加号分隔同一侧的多种物质。双向箭头（⇌）表示可逆反应。",
+      "State symbols":"状态符号",
+      "(s) · (l) · (g) · (aq)":"(s) · (l) · (g) · (aq)",
+      "(s) means solid, (l) liquid, (g) gas, and (aq) an aqueous solution—something dissolved in water.":"(s) 表示固体，(l) 表示液体，(g) 表示气体，(aq) 表示水溶液，即溶于水的物质。",
+      "Coefficients and subscripts":"系数与下标",
+      "Change coefficients, keep formulas":"改变系数，保留化学式",
+      "A coefficient tells how many particles (or moles) take part and multiplies every atom in the formula. Subscripts are part of the substance’s formula, so changing one would change the substance.":"系数表示参与反应的粒子数（或摩尔数），并乘以化学式中的每种原子数。下标是化学式的一部分，改变下标就会改变物质。",
+      "Conditions and catalysts":"反应条件与催化剂",
+      "Written near the arrow":"写在箭头附近",
+      "A triangle (Δ) above the arrow means heat is supplied. A label such as Pt identifies a catalyst, which speeds a reaction without being used up.":"箭头上方的三角形（Δ）表示需要加热。Pt 等标记表示催化剂；催化剂能加快反应且不会被消耗。",
+      "From words to a balanced equation":"从文字描述到配平的方程式",
+      "Write the reactants and products in words, replace each name with its correct formula, then balance with coefficients.":"先用文字写出反应物和生成物，再将名称替换为正确的化学式，最后用系数配平。",
+      "Word equation":"文字方程式",
+      "Name the starting substances and the substances formed.":"写出起始物质和生成的物质名称。",
+      "hydrogen + oxygen → water":"氢气 + 氧气 → 水",
+      "Formula equation":"化学式方程式",
+      "Use the correct chemical formula for each substance. This first version may not yet be balanced.":"为每种物质使用正确的化学式。初始方程式可能尚未配平。",
+      "Balanced equation":"配平后的方程式",
+      "Adjust coefficients until every element has the same atom count on both sides.":"调整系数，直到方程式两侧每种元素的原子数都相同。",
+      "Chemical reaction or physical change?":"化学反应还是物理变化？",
+      "A change in appearance or state alone does not mean a new substance formed. Look for changes in chemical composition.":"外观或状态变化本身并不表示形成了新物质。要观察化学组成是否改变。",
+      "Composition stays the same":"组成保持不变",
+      "Form, size, or state changes, but the particles remain the same substance. Many physical changes can be reversed by another physical process.":"形状、大小或状态发生变化，但粒子仍属于同一种物质。许多物理变化可以通过另一个物理过程逆转。",
+      "Examples · ice melting · cutting copper · salt dissolving in water":"示例 · 冰融化 · 切割铜 · 盐溶于水",
+      "New substances form":"形成新物质",
+      "Atoms are rearranged as bonds break and form. The products have different chemical compositions and properties from the reactants.":"化学键断裂并形成时，原子会重新排列。生成物的化学组成和性质与反应物不同。",
+      "Examples · iron rusting · food digesting · fuel burning":"示例 · 铁生锈 · 食物消化 · 燃料燃烧",
+      "Clues to investigate":"需要进一步判断的线索",
+      "Evidence is contextual":"证据需结合情境判断",
+      "A persistent color change, gas formation, a precipitate, or energy transfer may be evidence of a reaction. None proves a chemical reaction by itself: boiling makes bubbles, and mixing can change temperature without forming a new substance.":"持续的颜色变化、气体生成、沉淀或能量传递可能是反应的证据，但单独任何一项都不能证明发生了化学反应：沸腾会产生气泡，混合也可能改变温度而不生成新物质。",
+      "Ask · did the substances’ chemical identities change?":"思考 · 物质的化学身份是否改变？",
+      "Changes that are not chemical reactions":"不是化学反应的变化",
+      "These equations track changes of state or dissolving. They do not show atoms rearranging to make a new substance.":"这些方程式表示状态变化或溶解，并不表示原子重新排列形成新物质。",
+      "Phase changes":"状态变化",
+      "H₂O(s) → H₂O(l) → H₂O(g). Ice, liquid water, and water vapor are the same substance.":"H₂O(s) → H₂O(l) → H₂O(g)。冰、液态水和水蒸气是同一种物质。",
+      "Salt dissolving":"盐溶解",
+      "NaCl(s) → Na⁺(aq) + Cl⁻(aq). The ions separate and spread through the water; no new compound forms.":"NaCl(s) → Na⁺(aq) + Cl⁻(aq)。离子分离并分散在水中；没有形成新化合物。",
+      "Sugar dissolving":"糖溶解",
+      "C₁₂H₂₂O₁₁(s) → C₁₂H₂₂O₁₁(aq). Sugar molecules disperse in water without changing into a different substance.":"C₁₂H₂₂O₁₁(s) → C₁₂H₂₂O₁₁(aq)。糖分子分散在水中，没有转变成其他物质。",
+      "Worked example · methane combustion":"示例讲解 · 甲烷燃烧",
+      "Balance one element at a time, then recount every atom.":"每次配平一种元素，然后重新计算所有原子。",
+      "Start with the skeleton equation":"从未配平的方程式开始",
+      "Balance carbon, then hydrogen":"先配平碳，再配平氢",
+      "Carbon is already 1 on each side. Put 2 before H₂O to balance the 4 hydrogen atoms.":"两侧的碳原子数已经都是 1。在 H₂O 前加 2，以配平 4 个氢原子。",
+      "Balance oxygen and check":"配平氧并检查",
+      "The products now contain 4 oxygen atoms, so put 2 before O₂. Counts match: C 1 = 1, H 4 = 4, O 4 = 4.":"生成物现在有 4 个氧原子，因此在 O₂ 前加 2。数量相符：C 1 = 1、H 4 = 4、O 4 = 4。",
+      "Ammonia synthesis":"合成氨",
+      "Aluminum nitride":"氮化铝",
+      "Rusting · a chemical property":"生锈 · 化学性质",
+      "Iron reacts with oxygen and moisture to form rust, so its tendency to rust is a chemical property.":"铁与氧气和水分反应生成铁锈，因此铁容易生锈属于一种化学性质。",
+      "Interactive · physical change or chemical reaction?":"互动 · 物理变化还是化学反应？",
+      "Decide whether the substances keep the same chemical identity or form new substances.":"判断物质是保持原有化学身份，还是形成了新物质。",
+      "Only the state changes; the particles remain H₂O.":"只有状态改变；粒子仍是 H₂O。",
+      "A new substance, magnesium oxide, forms as atoms rearrange.":"原子重新排列，形成了新物质氧化镁。",
+      "The precipitate is a new solid product, evidence that a reaction occurred.":"沉淀是新的固体生成物，表明发生了反应。",
+      "Salt dissolves in water and its ions spread through the solution.":"盐溶于水，离子分散在溶液中。",
+      "The ions separate and become dispersed; no new compound forms.":"离子分离并分散；没有形成新化合物。",
+      "Liquid water boils and becomes water vapor.":"液态水沸腾并变成水蒸气。",
+      "Boiling changes the state, but water molecules remain H₂O.":"沸腾改变了状态，但水分子仍是 H₂O。",
+      "A fuel burns in oxygen and forms carbon dioxide and water.":"燃料在氧气中燃烧，生成二氧化碳和水。",
+      "Carbon dioxide and water are new substances formed from the reactants.":"二氧化碳和水是由反应物形成的新物质。",
+      "Chemical reaction":"化学反应"
+    };
+    Object.assign(spanishText,tileDensitySpanishText,builderSpanishText,bondingLessonSpanishText,reactionLessonSpanishText,globalSearchSpanishText);
+    Object.assign(simplifiedChineseText,tileDensityChineseText,builderChineseText,bondingLessonChineseText,reactionLessonChineseText,globalSearchChineseText);
+    Object.assign(traditionalChineseText,Object.fromEntries(Object.entries({...tileDensityChineseText,...builderChineseText,...bondingLessonChineseText,...reactionLessonChineseText,...globalSearchChineseText}).map(([source,target])=>[source,toTraditionalChinese(target)])));
     const originalTextNodes=new WeakMap();
     const originalAttributes=new WeakMap();
     const languageSelect=document.getElementById("languageSelect");
@@ -18798,6 +19547,7 @@
           activeLanguage==="zh-TW"?Object.fromEntries(Object.entries(localized).map(([source,target])=>[source,toTraditionalChinese(target)])):localized);
       }
       localizeSubtree(document.body);
+      refreshGlobalSearchIndex();
       renderMatterState(activeMatterState);
       renderIonExplorer();
       refreshSolutionTools();
@@ -19035,7 +19785,7 @@
       });
 
       const showIfNewRelease=()=>{
-        if(seenRelease!==releaseId&&!dialog.open&&!document.getElementById("guideDialog").open&&!document.getElementById("welcomeDialog").open)dialog.showModal();
+        if(!requestedPopoutTool&&seenRelease!==releaseId&&!dialog.open&&!document.getElementById("guideDialog").open&&!document.getElementById("welcomeDialog").open)dialog.showModal();
       };
       window.addEventListener("Chemicafe-onboarding-complete",showIfNewRelease);
       const welcomeDialog=document.getElementById("welcomeDialog");
@@ -19043,6 +19793,7 @@
       else showIfNewRelease();
     }
 
+    initializeGlobalSearch();
     initializeFlashcards();
     initializeUpdateNotice();
     languageSelect.addEventListener("change",()=>setLanguage(languageSelect.value));
@@ -19054,6 +19805,7 @@
       console.error("Could not read the saved language:",error);
     }
     setLanguage(savedLanguage,false);
+    initializePopoutMode();
     initializeContactNudge();
 
     const localizationObserver=new MutationObserver(records=>{
