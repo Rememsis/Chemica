@@ -1,0 +1,24 @@
+{
+  "name": "chemapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rememsis/chemapp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Rememsis/chemapp/issues"
+  },
+  "homepage": "https://github.com/Rememsis/chemapp#readme",
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
