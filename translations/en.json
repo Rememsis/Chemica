@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "strings": {},
+  "ui": {
+    "welcome.kicker": "Welcome to Chemicafe",
+    "welcome.title": "A field guide to chemistry.",
+    "welcome.description": "Explore the building blocks of matter, experiment with interactive models, and learn at your own pace.",
+    "site.metaDescription": "Explore the periodic table, interactive Bohr models and Lewis diagrams, molecular shapes, chemical bonds, and chemistry lessons with Chemicafe."
+  },
+  "chema": {
+    "terms": [],
+    "phrases": {}
+  }
+}
