@@ -695,11 +695,11 @@
     "Your chemistry journey": "화학 여정",
     "Path complete — brilliant work!": "학습 경로 완료 — 훌륭해요!",
     "lessons complete": "수업 완료",
-    "@learning.unitTitle": "단원 : ",
-    "@learning.sublessonQuestionCount": "하위 학습의 질문 수",
-    "@learning.unitProgress": "/",
-    "@learning.missionsCompleted": "총 개 미션 중 개 완료",
-    "@learning.progressDescription": "섹션 테스트 /개 완료 · 개 남음",
+    "@learning.unitTitle": "{number}단원: {title}",
+    "@learning.sublessonQuestionCount": "질문 {current}/{total}",
+    "@learning.unitProgress": "{current}/{total}",
+    "@learning.missionsCompleted": "미션 {current}/{total}개 완료",
+    "@learning.progressDescription": "섹션 테스트 {completed}/{total}개 완료 · {remaining}개 남음",
     "Small steps · big chemistry": "작은 걸음 · 커지는 화학 지식",
     "Your": "나의",
     "learning path.": "학습 경로.",
@@ -744,53 +744,53 @@
     "Challenge complete!": "챌린지를 완료했어요!",
     "Perfect round!": "완벽한 퀴즈예요!",
     "Lesson complete!": "레슨을 완료했어요!",
-    "@learning.challengeComplete.perfect": "문제 중 문제를 맞혔습니다. 심화 문제까지 훌륭하게 풀었습니다.",
-    "@learning.challengeComplete.progress": "문제 중 문제를 맞혔습니다. 이 챌린지의 최고 점수는 점입니다.",
-    "@learning.lessonComplete.earnedNext": "문제 중 문제를 맞혔고 포인트를 획득했습니다. “” 단원이 잠금 해제되었습니다.",
-    "@learning.lessonComplete.replayNext": "문제 중 문제를 맞혔습니다. 다시 풀어도 포인트는 중복으로 지급되지 않습니다. “” 단원이 잠금 해제되었습니다.",
-    "@learning.lessonComplete.earnedFinal": "문제 중 문제를 맞혔고 포인트를 획득했습니다. 전체 학습 경로를 완료했습니다!",
-    "@learning.lessonComplete.replayFinal": "문제 중 문제를 맞혔습니다. 다시 풀어도 포인트는 중복으로 지급되지 않습니다. 전체 학습 경로를 완료했습니다!",
+    "@learning.challengeComplete.perfect": "{total}문제 중 {score}문제를 맞혔습니다. 심화 문제까지 훌륭하게 풀었습니다.",
+    "@learning.challengeComplete.progress": "{total}문제 중 {score}문제를 맞혔습니다. 이 챌린지의 최고 점수는 {best}점입니다.",
+    "@learning.lessonComplete.earnedNext": "{total}문제 중 {score}문제를 맞히고 {xp}점을 획득했습니다. “{lesson}” 수업이 잠금 해제되었습니다.",
+    "@learning.lessonComplete.replayNext": "{total}문제 중 {score}문제를 맞혔습니다. 다시 풀어도 포인트는 중복으로 지급되지 않습니다. “{lesson}” 수업이 잠금 해제되었습니다.",
+    "@learning.lessonComplete.earnedFinal": "{total}문제 중 {score}문제를 맞히고 {xp}점을 획득했습니다. 전체 학습 경로를 완료했습니다!",
+    "@learning.lessonComplete.replayFinal": "{total}문제 중 {score}문제를 맞혔습니다. 다시 풀어도 포인트는 중복으로 지급되지 않습니다. 전체 학습 경로를 완료했습니다!",
     "@list.conjunction": " 및 ",
     "@punctuation.listSeparator": "; ",
     "@punctuation.itemSeparator": ", ",
-    "@count.elements.one": "원소 개",
-    "@count.elements.other": "원소 개",
-    "@count.materials.one": "물질 개",
-    "@count.materials.other": "물질 개",
-    "@streak.badge.one": "🔥 일 연속 학습",
-    "@streak.badge.other": "🔥 일 연속 학습",
-    "@streak.label.one": "학습 연속 기록: 일",
-    "@streak.label.other": "학습 연속 기록: 일",
-    "@valence.adjustment": "   e⁻ ( 전하에 맞게 전자를 )",
-    "@valence.tally": " = 원자가 전자 개",
-    "@valence.caption": "원자가 전자 개 · 그림에 표시된 전자 개",
-    "@resonance.contributor": "공명 기여 구조 /",
-    "@ion.netCharge": "다원자 이온 · 알짜 전하 ",
-    "@atomicMass.unavailable": "의 원자량 정보가 없습니다.",
-    "@amount.mustBePositive": "의 양을 양수로 입력하세요.",
-    "@equationError.invalidSubscript": "의 첨자가 올바르지 않습니다.",
-    "@equationError.mismatchedParentheses": "의 괄호가 올바르게 짝지어져 있지 않습니다.",
-    "@equationError.unreadableFormula": "을(를) 읽을 수 없습니다. 원소 기호, 첨자, 괄호만 사용하세요.",
-    "@equationError.missingClosingParenthesis": "에 닫는 괄호가 없습니다.",
-    "@equationError.invalidFormula": "“” 대신 올바른 화학식을 입력하세요.",
-    "@stoich.limitingReagents": "한계 반응물: .",
-    "@stoich.availableAmount": "사용 가능한 양:  ",
-    "@stoich.step.equation": "반응식 : .",
-    "@stoich.step.convert": "각 양을 몰로 변환합니다: ",
-    "@stoich.step.compare": "n ÷ 계수를 비교합니다: . 의 비율이 가장 작습니다.",
-    "@stoich.step.yield": "의 경우 n =  ×  =  mol이고, m =  ×  g/mol =  g입니다. 남은 과량 반응물: .",
-    "@ph.scaleAria": "pH , 산성 0부터 염기성 14까지의 척도",
-    "@titration.curveDescription": "수산화 나트륨 부피에 따른 pH입니다. 당량점은  mL이며, 현재  mL를 넣어 pH가 입니다.",
-    "@titration.sliderValueText": "NaOH  mL 첨가됨; pH ",
-    "@titration.equivalenceAt": "당량점:  mL",
-    "@chema.openPage": " 열기",
-    "@chema.reactionTerm": " mol ",
-    "@chema.reaction.singleToSingle": "화학 문장: 이(가) (으)로 변합니다.",
-    "@chema.reaction.decomposition": "화학 문장: 이(가) 분해되어 을(를) 생성합니다.",
-    "@chema.reaction.multipleReactants": "화학 문장: 이(가) 반응하여 을(를) 생성합니다.",
-    "@chema.unknownNames": "다음 화학식의 일반명은 알 수 없어 그대로 표시합니다: .",
-    "@chema.equationParseError": "이 화학 반응식을 변환할 수 없습니다:  이 변환기는 중성 화학식만 지원합니다.",
-    "@chema.balanceError": "물질은 찾았지만 이 반응식의 계수를 맞추지 못했습니다: ",
+    "@count.elements.one": "{count}개 원소",
+    "@count.elements.other": "{count}개 원소",
+    "@count.materials.one": "{count}개 물질",
+    "@count.materials.other": "{count}개 물질",
+    "@streak.badge.one": "🔥 {count}일 연속 학습",
+    "@streak.badge.other": "🔥 {count}일 연속 학습",
+    "@streak.label.one": "학습 연속 기록: {count}일",
+    "@streak.label.other": "학습 연속 기록: {count}일",
+    "@valence.adjustment": "{terms} {sign} {count} e⁻ ({charge} 전하에 대해 {action})",
+    "@valence.tally": "{terms} = 원자가 전자 {count}개",
+    "@valence.caption": "원자가 전자 {total}개 · 표시된 전자 {drawn}개",
+    "@resonance.contributor": "공명 기여 구조 {current}/{total}",
+    "@ion.netCharge": "다원자 이온 · 알짜 전하 {charge}",
+    "@atomicMass.unavailable": "{symbol}의 원자량 정보를 사용할 수 없습니다.",
+    "@amount.mustBePositive": "{item}의 양을 양수로 입력하세요.",
+    "@equationError.invalidSubscript": "{formula}의 첨자가 올바르지 않습니다.",
+    "@equationError.mismatchedParentheses": "{formula}의 괄호가 올바르게 짝지어져 있지 않습니다.",
+    "@equationError.unreadableFormula": "{formula}을(를) 읽을 수 없습니다. 원소 기호, 첨자, 괄호만 사용하세요.",
+    "@equationError.missingClosingParenthesis": "{formula}에 닫는 괄호가 없습니다.",
+    "@equationError.invalidFormula": "“{formula}” 대신 올바른 화학식을 입력하세요.",
+    "@stoich.limitingReagents": "한계 반응물: {formulas}.",
+    "@stoich.availableAmount": "사용 가능한 양: {amount} {unit}",
+    "@stoich.step.equation": "반응식 {status}: {equation}.",
+    "@stoich.step.convert": "각 양을 몰로 변환합니다: {conversions}",
+    "@stoich.step.compare": "n ÷ 계수를 비교합니다: {ratios}. {formulas}의 비율이 가장 작습니다.",
+    "@stoich.step.yield": "{formula}의 경우 n = {extent} × {coefficient} = {moles} mol이고, m = {moles} × {molarMass} g/mol = {yield} g입니다. 남은 과량 반응물: {excess}.",
+    "@ph.scaleAria": "산성 0부터 염기성 14까지의 척도에서 pH {ph}",
+    "@titration.curveDescription": "수산화 나트륨 부피에 따른 pH입니다. 당량점은 {equivalence} mL이며, 현재 {added} mL를 첨가했을 때 pH는 {ph}입니다.",
+    "@titration.sliderValueText": "NaOH {volume} mL 첨가됨; pH {ph}",
+    "@titration.equivalenceAt": "당량점: {volume} mL",
+    "@chema.openPage": "{pageName} 열기",
+    "@chema.reactionTerm": "{coefficient} mol의 {name}",
+    "@chema.reaction.singleToSingle": "화학 문장: {left}이(가) {right}(으)로 변합니다.",
+    "@chema.reaction.decomposition": "화학 문장: {left}이(가) 분해되어 {right}을(를) 생성합니다.",
+    "@chema.reaction.multipleReactants": "화학 문장: {left}이(가) 반응하여 {right}을(를) 생성합니다.",
+    "@chema.unknownNames": "다음 화학식의 일반명은 알 수 없어서 그대로 표시합니다: {formulas}.",
+    "@chema.equationParseError": "이 화학 반응식을 변환할 수 없습니다: {error} 이 변환기는 중성 화학식만 지원합니다.",
+    "@chema.balanceError": "물질은 찾았지만 이 반응식의 계수를 맞추지 못했습니다: {error}",
     "@molecule.dipoleExplanation": "결합 쌍극자는 분자의 3차원 구조에 따라 합쳐집니다.",
     "@molecule.geometrySummary": "분자 구조가 모양과 결합 쌍극자의 분포를 결정합니다.",
     "removed": "제거",
@@ -1217,60 +1217,60 @@
     "Topics on this page": "이 페이지의 주제",
     "Comparing physical and chemical changes": "물리적 화학",
     "Examples of common chemical reaction patterns": "화학 물질 반응",
-    "Explore how reactions rearrange atoms, how to read and balance equations, and how common reaction patterns are organized.": "어떻게 반응s 원자, 어떻게 균형 맞추기 반응식s, 어떻게 반응 .",
-    "reaction patterns": "반응",
-    "conserved atom count": "원자",
-    "How chemical reactions work": "어떻게 화학 물질 반응s",
-    "Reactants are the starting substances in a chemical reaction. Atoms rearrange as bonds break and form, producing substances with different chemical compositions.": "반응물 화학 물질 반응. 원자 결합s , 화학 물질 composit이온.",
+    "Explore how reactions rearrange atoms, how to read and balance equations, and how common reaction patterns are organized.": "반응에서 원자가 어떻게 재배열되는지, 반응식 읽기와 계수 맞추기, 일반적인 반응 유형을 살펴보세요.",
+    "reaction patterns": "반응 유형",
+    "conserved atom count": "보존되는 원자 수",
+    "How chemical reactions work": "화학 반응의 작동 원리",
+    "Reactants are the starting substances in a chemical reaction. Atoms rearrange as bonds break and form, producing substances with different chemical compositions.": "반응물은 화학 반응의 시작 물질입니다. 결합이 끊어지고 새로 형성되면서 원자가 재배열되어 서로 다른 화학 조성을 가진 물질이 생성됩니다.",
     "Reactants → products": "반응물 → 생성물",
-    "In ordinary chemical reactions, atoms are not created or destroyed. A balanced equation has the same number of each kind of atom on both sides.": "화학 물질 반응s, 원자 . 균형 맞추기d 반응식 원자 .",
-    "Balance equations with coefficients, never by changing formulas.": "균형 맞추기 반응식s 계수s, 화학식s.",
-    "Balancing changes how many particles take part, not which substances they are.": "몇 개 입자 , 다음 중 어느 것 .",
-    "1 · Write correct formulas": "1 · 쓰기 화학식s",
-    "Start with the unbalanced equation. Never change a formula’s subscripts to make atom counts match.": "un균형 맞추기d 반응식. 화학식’ 아래첨자s 원자 .",
-    "2 · Count each element": "2 · 원소",
-    "Make an atom inventory for reactants and products. Multiply subscripts by any coefficient already in front.": "원자 반응물 생성물. 아래첨자s 계수 .",
+    "In ordinary chemical reactions, atoms are not created or destroyed. A balanced equation has the same number of each kind of atom on both sides.": "일반적인 화학 반응에서 원자는 생성되거나 소멸되지 않습니다. 균형 잡힌 반응식은 양쪽에 같은 종류의 원자가 같은 수만큼 있습니다.",
+    "Balance equations with coefficients, never by changing formulas.": "화학식은 바꾸지 말고 계수를 조정하여 반응식의 균형을 맞추세요.",
+    "Balancing changes how many particles take part, not which substances they are.": "계수 맞추기는 참여하는 입자 수만 바꾸며, 물질의 종류는 바꾸지 않습니다.",
+    "1 · Write correct formulas": "1 · 정확한 화학식 쓰기",
+    "Start with the unbalanced equation. Never change a formula’s subscripts to make atom counts match.": "균형이 맞지 않은 반응식에서 시작하세요. 원자 수를 맞추기 위해 화학식의 아래첨자를 바꾸면 안 됩니다.",
+    "2 · Count each element": "2 · 각 원소 세기",
+    "Make an atom inventory for reactants and products. Multiply subscripts by any coefficient already in front.": "반응물과 생성물의 원자 수를 따져 보세요. 아래첨자에 앞쪽의 계수를 곱합니다.",
     "3 · Add coefficients": "3 · 계수 더하기",
-    "Adjust whole-number coefficients in front of formulas. Balance elements that appear in fewer compounds first; often leave H and O until later.": "- 계수s 화학식s. 균형 맞추기 원소 ; .",
+    "Adjust whole-number coefficients in front of formulas. Balance elements that appear in fewer compounds first; often leave H and O until later.": "화학식 앞에 정수 계수를 조정하세요. 더 적은 화합물에 나타나는 원소부터 맞추고, 대개 H와 O는 나중에 맞춥니다.",
     "4 · Reduce and check": "4 · 약분하고 확인하기",
-    "Reduce coefficients to the smallest whole-number ratio, then recount every element on both sides.": "-, 원소.",
-    "Enter formulas separated by + and use → or -> between sides. Parentheses are supported. The balancer returns the smallest whole-number coefficients.": "화학식s sepa반응 속도d + → -> . . 균형 맞추기r - 계수s.",
+    "Reduce coefficients to the smallest whole-number ratio, then recount every element on both sides.": "계수를 가장 작은 정수비로 약분한 다음 양쪽의 모든 원소를 다시 세세요.",
+    "Enter formulas separated by + and use → or -> between sides. Parentheses are supported. The balancer returns the smallest whole-number coefficients.": "화학식은 +로 구분하고 양쪽 반응식 사이에는 → 또는 ->를 사용하세요. 괄호를 사용할 수 있으며, 계수 맞추기는 가장 작은 정수 계수를 반환합니다.",
     "Unbalanced equation": "계수를 맞추지 않은 반응식",
     "Enter exactly one reaction arrow between the reactants and products.": "반응 반응물 생성물.",
     "Invalid subscript in": "잘못된 아래 첨자:",
     "Mismatched parentheses in": "괄호가 맞지 않습니다:",
     "Could not read": "읽을 수 없습니다:",
-    "Use element symbols, subscripts, and parentheses only.": "원소,,.",
+    "Use element symbols, subscripts, and parentheses only.": "원소 기호, 아래첨자, 괄호만 사용하세요.",
     "Missing closing parenthesis in": "닫는 괄호가 없습니다:",
-    "Enter a valid chemical formula instead of": "화학 물질 화학식",
+    "Enter a valid chemical formula instead of": "다음 대신 올바른 화학식을 입력하세요:",
     "Could not solve this equation.": "이 반응식을 풀 수 없습니다.",
-    "Each side of the equation needs at least one formula.": "반응식 화학식.",
-    "No nonzero coefficient solution exists for these formulas.": "계수 용액 화학식s.",
-    "This equation has multiple independent solutions. Check the formulas or add known products/reactants.": ". 생성물/반응물.",
-    "These formulas do not have a positive coefficient balance.": "화학식s 계수 균형 맞추기.",
-    "Could not balance this equation.": "균형 맞추기 반응식.",
+    "Each side of the equation needs at least one formula.": "반응식의 양쪽에는 각각 최소한 하나의 화학식이 필요합니다.",
+    "No nonzero coefficient solution exists for these formulas.": "이 화학식에는 모두 0이 아닌 계수 해가 없습니다.",
+    "This equation has multiple independent solutions. Check the formulas or add known products/reactants.": "이 반응식에는 서로 독립적인 여러 해가 있습니다. 화학식을 확인하거나 알려진 생성물 또는 반응물을 추가하세요.",
+    "These formulas do not have a positive coefficient balance.": "이 화학식에는 양의 계수로 균형을 맞출 수 없습니다.",
+    "Could not balance this equation.": "이 반응식의 계수를 맞출 수 없습니다.",
     "Examples: H2 + O2 -> H2O · Al2(SO4)3 + Ca(OH)2 -> Al(OH)3 + CaSO4": "예시: H2 + O2 -> H2O · Al2(SO4)3 + Ca(OH)2 -> Al(OH)3 + CaSO4",
     "Equation examples": "반응식 예시",
     "Water formation": "물 format이온",
     "Propane combustion": "프로페인의 연소",
     "Parentheses": "괄호",
     "Iron oxide": "철",
-    "These patterns help organize reactions, but not every reaction fits one introductory category perfectly.": "반응s, 반응 .",
-    "Several reactants form a product": "반응물 생성물",
-    "Two or more reactants combine to make a compound.": "반응물 화합물.",
-    "One reactant forms simpler products": "반응물 생성물",
-    "A compound breaks down, sometimes with heat, light, electricity, or a catalyst.": "화합물, 열,,,.",
-    "An element replaces another": "원소",
-    "An element reacts with a compound to form a new compound and a different element, when the reaction is favorable.": "원소 와 반응 을 형성하기 위해 원소, 반응 .",
-    "Ions exchange partners": "이온",
-    "Two ionic compounds exchange ions in solution; a reaction proceeds when a product such as a precipitate, water, or gas forms.": "이온ic 이온 용액; 반응 생성물 침전물, 물, 기체 .",
-    "Reaction with an oxidizer": "반응",
-    "In complete combustion of a hydrocarbon in sufficient oxygen, the products are carbon dioxide and water. Other conditions can produce different products.": "연소 hydro탄소 산소, 생성물 탄소 물. condit이온 생성물.",
-    "Acid and base react": "산",
-    "A common aqueous neutralization produces water and a dissolved ionic compound called a salt.": "중성izat이온 물 이온ic 염.",
-    "These equations illustrate atom rearrangement; equations are not instructions to perform reactions.": "반응식s illust반응 속도 원자 ; 반응식s instruct이온 반응s.",
-    "Classify the equation by its overall pattern. A reaction may have more than one useful description in advanced chemistry.": "반응식 . 반응 descript이온 .",
-    "Reactants are written to the left of the arrow and products to the right. A balanced equation has the same number of each kind of atom on both sides; balance by changing coefficients, never the chemical formulas. Follow your instructor’s safety procedures—reaction examples are not instructions to perform them.": "반응물 생성물 . 균형 맞추기d 반응식 원자 ; 균형 맞추기 계수s, 화학 물질 화학식s. ’ 안전 —반응 instruct이온 .",
+    "These patterns help organize reactions, but not every reaction fits one introductory category perfectly.": "이 유형들은 반응을 이해하는 데 도움이 되지만, 모든 반응이 하나의 기본 범주에 정확히 들어맞는 것은 아닙니다.",
+    "Several reactants form a product": "여러 반응물이 하나의 생성물을 형성",
+    "Two or more reactants combine to make a compound.": "둘 이상의 반응물이 결합하여 화합물을 만듭니다.",
+    "One reactant forms simpler products": "하나의 반응물이 더 단순한 생성물로 분해",
+    "A compound breaks down, sometimes with heat, light, electricity, or a catalyst.": "화합물이 열, 빛, 전기 또는 촉매의 도움으로 분해될 수 있습니다.",
+    "An element replaces another": "원소 치환",
+    "An element reacts with a compound to form a new compound and a different element, when the reaction is favorable.": "반응이 진행되면 원소가 화합물과 반응하여 새로운 화합물과 다른 원소를 생성합니다.",
+    "Ions exchange partners": "이온 교환",
+    "Two ionic compounds exchange ions in solution; a reaction proceeds when a product such as a precipitate, water, or gas forms.": "두 이온성 화합물이 용액에서 이온을 교환하며, 침전물, 물 또는 기체 같은 생성물이 생길 때 반응이 진행됩니다.",
+    "Reaction with an oxidizer": "산화제와의 반응",
+    "In complete combustion of a hydrocarbon in sufficient oxygen, the products are carbon dioxide and water. Other conditions can produce different products.": "탄화수소가 충분한 산소에서 완전 연소하면 생성물은 이산화 탄소와 물입니다. 다른 조건에서는 다른 생성물이 생길 수 있습니다.",
+    "Acid and base react": "산과 염기의 반응",
+    "A common aqueous neutralization produces water and a dissolved ionic compound called a salt.": "일반적인 수용액 중화 반응에서는 물과 염이라고 부르는 용해된 이온성 화합물이 생성됩니다.",
+    "These equations illustrate atom rearrangement; equations are not instructions to perform reactions.": "이 반응식들은 원자 재배열을 설명하지만, 반응을 직접 수행하라는 지시가 아닙니다.",
+    "Classify the equation by its overall pattern. A reaction may have more than one useful description in advanced chemistry.": "전체 유형에 따라 반응식을 분류하세요. 고급 화학에서는 하나의 반응에 여러 가지 설명이 유효할 수 있습니다.",
+    "Reactants are written to the left of the arrow and products to the right. A balanced equation has the same number of each kind of atom on both sides; balance by changing coefficients, never the chemical formulas. Follow your instructor’s safety procedures—reaction examples are not instructions to perform them.": "반응물은 화살표 왼쪽에 쓰고 생성물은 오른쪽에 씁니다. 균형 잡힌 반응식은 양쪽에 같은 종류의 원자를 같은 수로 포함합니다. 화학식은 바꾸지 말고 계수만 조정하세요. 강사의 안전 절차를 따르며, 반응식 예시는 직접 실험하라는 지시가 아닙니다.",
     "Observe matter · explain change": "물질 관찰 · 변화 설명",
     "Properties &": "성질 및",
     "reactions.": "반응.",
@@ -2786,18 +2786,18 @@
     "A saturated solution contains the maximum amount that dissolves at a stated temperature.": "satu반응 속도d 용액 온도.",
     "0.20 mol solute in 0.50 L solution has M = 0.20 ÷ 0.50 = 0.40 M.": "0.20 용질 0.50 용액 = 0.20 ÷ 0.50 = 0.40 .",
     "Acids and bases": "산과 염기",
-    "Connect acid/base behavior, pH and pOH, and neutralization in aqueous solutions.": "산/ , , 중성izat이온 용액s.",
-    "Explore acid-base tools": "산-",
-    "Brønsted–Lowry acid": "Brønsted– 산",
-    "A species that donates a proton (H⁺) to another species.": "양성자 (⁺).",
-    "Brønsted–Lowry base": "브뢴스테드–로우리 염기",
-    "A species that accepts a proton (H⁺).": "양성자 (⁺).",
+    "Connect acid/base behavior, pH and pOH, and neutralization in aqueous solutions.": "수용액에서 산/염기 거동, pH와 pOH, 중화를 연결합니다.",
+    "Explore acid-base tools": "산-염기 도구 살펴보기",
+    "Brønsted–Lowry acid": "브뢴스테드-로우리 산",
+    "A species that donates a proton (H⁺) to another species.": "다른 종에 양성자(H⁺)를 내놓는 화학종입니다.",
+    "Brønsted–Lowry base": "브뢴스테드-로우리 염기",
+    "A species that accepts a proton (H⁺).": "다른 종으로부터 양성자(H⁺)를 받아들이는 화학종입니다.",
     "pH": "pH",
     "A logarithmic measure defined as −log₁₀[H₃O⁺] in the usual aqueous model.": "일반적인 수용액 모형에서 −log₁₀[H₃O⁺]로 정의되는 로그 척도입니다.",
     "At 25 °C, pH + pOH = 14 for dilute aqueous solutions.": "25 °C의 묽은 수용액에서 pH + pOH = 14입니다.",
-    "A one-unit pH decrease corresponds to ten times the hydrogen-ion concentration.": "- 수소-이온 농도.",
-    "At 25 °C, neutral water has pH 7; neutral pH changes with temperature.": "25 °, 중성 물 7; 중성 온도.",
-    "In an acid-base titration, the equivalence point is where reacting amounts are in the stoichiometric ratio.": "산- 적정, 당량점 .",
+    "A one-unit pH decrease corresponds to ten times the hydrogen-ion concentration.": "pH가 1 감소하면 수소 이온 농도가 10배 증가합니다.",
+    "At 25 °C, neutral water has pH 7; neutral pH changes with temperature.": "25 °C에서 중성수의 pH는 7이며, 중성 pH는 온도에 따라 변합니다.",
+    "In an acid-base titration, the equivalence point is where reacting amounts are in the stoichiometric ratio.": "산-염기 적정에서 당량점은 반응 물질의 양이 화학량론적 비율에 있는 지점입니다.",
     "If [H₃O⁺] = 1.0 × 10⁻³ M, pH = 3.00 and, at 25 °C, pOH = 11.00.": "[H₃O⁺] = 1.0 × 10⁻³ M이면 pH = 3.00이며, 25 °C에서 pOH = 11.00입니다.",
     "Equilibrium": "평형",
     "Understand dynamic equilibrium and use reaction conditions to predict how a system responds to a change.": "평형 반응 condit이온 어떻게 .",
@@ -3125,18 +3125,20 @@
     "Auto-balance equation": "-균형 맞추기 반응식",
     "Calculate limiting reactant": "한계 반응물",
     "Step-by-step walkthrough · 4 steps": "단계별 풀이 · 4단계",
-    "Protons · equilibrium · indicators": "양성자 · 평형 ·",
-    "Acids, bases & pH.": "산, 염기 & .",
-    "Explore acidity and basicity with a linked pH converter, a color-coded everyday scale, and a live strong acid–strong base titration.": "산ity 염기성ity 변환er, - , 산– 적정.",
-    "Acid-base essentials": "산-",
+    "Protons · equilibrium · indicators": "양성자 · 평형 · 지시약",
+    "Acids, bases & pH.": "산, 염기 및 pH",
+    "Explore acidity and basicity with a linked pH converter, a color-coded everyday scale, and a live strong acid–strong base titration.": "연결된 pH 변환기, 색상으로 구분한 일상 pH 범위, 강산-강염기 적정 실험을 통해 산성과 염기성을 살펴보세요.",
+    "Acid-base essentials": "산-염기 기초",
     "water ion product": "물 이온 생성물",
-    "Acids donate protons": "양성자",
-    "In the Brønsted–Lowry model, an acid donates H⁺ to another substance. In water, more hydronium generally means a lower pH.": "Brønsted– , 산 ⁺ . 물, .",
-    "Bases accept protons": "양성자",
-    "A Brønsted–Lowry base accepts H⁺. In water, hydroxide concentration and pOH help describe basic solutions.": "Brønsted– ⁺. 물, 수산화 이온 농도 염기성 용액s.",
-    "Interactive · pH & pOH converter": "· & 변환er",
-    "Edit any one value to calculate the other three. Concentrations are in mol/L; pH + pOH = 14 at 25 °C.": ". 농도s /; + = 14 25 °.",
-    "pH scale from acidic to basic": "산성 염기성",
+    "Acids donate protons": "산은 양성자를 내놓습니다",
+    "In the Brønsted–Lowry model, an acid donates H⁺ to another substance. In water, more hydronium generally means a lower pH.": "브뢴스테드-로우리 모델에서 산은 다른 물질에 H⁺를 내놓습니다. 수용액에서는 하이드로늄 이온이 많을수록 일반적으로 pH가 낮아집니다.",
+    "Bases accept protons": "염기는 양성자를 받아들입니다",
+    "A Brønsted–Lowry base accepts H⁺. In water, hydroxide concentration and pOH help describe basic solutions.": "브뢴스테드-로우리 염기는 H⁺를 받아들입니다. 수용액에서는 수산화 이온 농도와 pOH로 염기성 용액을 설명할 수 있습니다.",
+    "Interactive · pH & pOH converter": "대화형 · pH 및 pOH 변환기",
+    "Edit any one value to calculate the other three. Concentrations are in mol/L; pH + pOH = 14 at 25 °C.": "한 값을 수정하면 나머지 세 값을 계산합니다. 농도 단위는 mol/L이며, 25 °C에서 pH + pOH = 14입니다.",
+    "[H⁺] (mol/L)": "[H⁺] (mol/L)",
+    "[OH⁻] (mol/L)": "[OH⁻] (mol/L)",
+    "pH scale from acidic to basic": "산성에서 염기성까지의 pH 범위",
     "0 · acidic": "0 · 산성",
     "7 · neutral": "7 · 중성",
     "14 · basic": "14 · 염기성",
@@ -3148,20 +3150,20 @@
     "Baking soda": "베이킹 소다",
     "Soapy water": "물",
     "Household bleach": "가정용 표백제",
-    "Everyday pH values are approximate and vary with concentration and product. The pH scale shown is 0–14; this converter assumes 25 °C and ideal dilute solutions.": "농도 생성물. 0–14; 변환er 25 ° 용액s.",
+    "Everyday pH values are approximate and vary with concentration and product. The pH scale shown is 0–14; this converter assumes 25 °C and ideal dilute solutions.": "일상 용액의 pH 값은 대략적이며 농도와 제품에 따라 달라질 수 있습니다. 표시된 pH 범위는 0–14이며, 이 변환기는 25 °C의 이상적인 묽은 용액을 가정합니다.",
     "Titration curve sandbox": "적정 곡선 실험",
-    "Add strong-base NaOH to strong-acid HCl and watch the pH curve, equivalence point, and indicators respond.": "- -산 , 당량점, .",
-    "HCl volume (mL)": "부피 ()",
-    "HCl concentration (mol/L)": "농도 (/)",
-    "NaOH concentration (mol/L)": "농도 (/)",
+    "Add strong-base NaOH to strong-acid HCl and watch the pH curve, equivalence point, and indicators respond.": "강산성 HCl에 강염기성 NaOH를 첨가하면서 pH 곡선, 당량점 및 지시약의 변화를 관찰하세요.",
+    "HCl volume (mL)": "HCl 부피 (mL)",
+    "HCl concentration (mol/L)": "HCl 농도 (mol/L)",
+    "NaOH concentration (mol/L)": "NaOH 농도 (mol/L)",
     "NaOH added from burette": "뷰렛에서 첨가한 NaOH",
-    "Volume of sodium hydroxide added": "부피",
+    "Volume of sodium hydroxide added": "첨가한 수산화 나트륨의 부피",
     "NaOH titrant": "NaOH 적정액",
     "dripping into HCl": "HCl에 떨어뜨리는 중",
-    "Current solution pH": "용액",
+    "Current solution pH": "현재 용액의 pH",
     "Universal indicator": "만능 지시약",
     "Phenolphthalein": "페놀프탈레인",
-    "Model: monoprotic strong acid + strong base at 25 °C, ideal concentrations, no indicator or activity effects. The equivalence point is the stoichiometric neutralization volume; phenolphthalein turns pink just beyond its transition range.": ": 산 + 25 °, 농도s, . 당량점 중성izat이온 부피; transit이온 .",
+    "Model: monoprotic strong acid + strong base at 25 °C, ideal concentrations, no indicator or activity effects. The equivalence point is the stoichiometric neutralization volume; phenolphthalein turns pink just beyond its transition range.": "모형: 25 °C에서 단양성자 강산과 강염기, 이상 농도이며 지시약이나 활동도 효과는 고려하지 않습니다. 당량점은 화학량론적 중화 부피이며, 페놀프탈레인은 전환 범위를 약간 지난 지점에서 분홍색으로 변합니다.",
     "Electron dot structure": "전자",
     "Export Save Code": "저장 코드 내보내기",
     "Create a portable code with your Learning Path points, quiz results, display settings, language, and study streak.": "학습 경로 점수, 퀴즈 결과, 표시 설정, 언어 및 연속 학습 기록을 저장하는 이동식 코드를 만드세요.",
@@ -3657,331 +3659,561 @@
     "Search results": "검색 결과",
     "matching results": "개 일치",
     "No matching tools or topics found.": "아니요.",
-    "Unit {number} · {title}": "단원 {number} · {title}"
+    "Unit {number} · {title}": "단원 {number} · {title}",
+    "Step 3 of 5": "Step 3 of 5",
+    "Step 5 of 5": "Step 5 of 5",
+    "States of matter": "States of matter",
+    "Step 1 of 5": "Step 1 of 5",
+    "Review": "Review",
+    "Step 4 of 5": "Step 4 of 5",
+    "Step 2 of 5": "Step 2 of 5"
   },
   "ui": {
     "welcome.kicker": "Chemicafe에 오신 것을 환영합니다",
     "welcome.title": "화학을 탐구하는 안내서",
     "welcome.description": "물질의 구성 요소를 살펴보고 대화형 모형을 실험하며 자신의 속도에 맞춰 학습하세요.",
+    "support.tab": "후원하기",
+    "support.eyebrow": "작은 도움도 큰 힘이 됩니다",
+    "support.title": "제 활동을 후원해 주세요.",
+    "support.description": "화학을 무료로 쉽게 배울 수 있도록 Chemicafe를 만들었습니다. 유용하게 이용하셨다면 선택적으로 기부해 제 활동을 후원하실 수 있습니다. 모든 후원은 사이트를 계속 개선하는 데 도움이 됩니다. 방문해 주셔서 감사합니다.",
+    "support.heading": "Chemicafe를 후원해 주셔서 감사합니다",
+    "support.note": "기부는 전적으로 선택 사항이며 Chemicafe는 계속 무료로 이용할 수 있습니다.",
+    "support.button": "기부하기",
+    "support.popup.kicker": "제가 드리는 말씀",
+    "support.popup.title": "제 활동을 후원해 주실 수 있나요?",
+    "support.popup.description": "화학을 무료로 쉽게 배울 수 있도록 Chemicafe를 만들었습니다. 유용하게 이용하셨다면 선택적 기부로 사이트를 계속 개선하는 데 도움을 주실 수 있습니다. 부담 갖지 마세요. 함께 배워 주셔서 감사합니다.",
+    "support.popup.later": "나중에 하기",
     "site.metaDescription": "Chemicafe에서 주기율표와 대화형 원자·분자 모형을 탐구하고 화학 학습 자료를 확인하세요."
   },
   "chema": {
     "terms": [
       [
-        "cuántos",
-        "몇 개"
+        " and ",
+        " and "
       ],
       [
-        "cuántas",
-        "몇 개"
+        " decomposes into ",
+        " decomposes into "
       ],
       [
-        "cuánto",
-        "몇 개"
+        " produce ",
+        " produce "
       ],
       [
-        "salpicadura",
-        "튀김"
+        " react ",
+        " react "
       ],
       [
-        "salpicó",
-        "튀김"
+        " to produce ",
+        " to produce "
       ],
       [
-        "ojos",
-        "눈"
+        "acid",
+        "acid"
       ],
       [
-        "piel",
-        "피부"
+        "acidic",
+        "acidic"
       ],
       [
-        "ácido",
-        "화학 물질"
+        "acids",
+        "acids"
       ],
       [
-        "ecuación química",
-        "화학 반응식"
+        "atom",
+        "atom"
       ],
       [
-        "ecuación",
-        "반응식"
+        "atomic number",
+        "atomic number"
       ],
       [
-        "reacción",
-        "반응"
+        "atomic radius",
+        "atomic radius"
       ],
       [
-        "palabras",
-        "단어"
+        "atoms",
+        "atoms"
       ],
       [
-        "oración",
-        "문장"
+        "average atomic mass",
+        "average atomic mass"
       ],
       [
-        "frase",
-        "문장"
+        "balance",
+        "balance"
       ],
       [
-        "escribir",
-        "쓰기"
-      ],
-      [
-        "escribe",
-        "쓰기"
-      ],
-      [
-        "traducir",
-        "변환"
-      ],
-      [
-        "traduce",
-        "변환"
-      ],
-      [
-        "reaccionando con",
-        "와 반응"
-      ],
-      [
-        "reacciona con",
-        "와 반응"
-      ],
-      [
-        "reaccionan con",
-        "와 반응"
-      ],
-      [
-        "para producir",
-        "을 생성하기 위해"
-      ],
-      [
-        "para formar",
-        "을 형성하기 위해"
-      ],
-      [
-        "se descompone en",
-        "분해되어 생성"
-      ],
-      [
-        "estados de la materia",
-        "물질의 상태"
-      ],
-      [
-        "estados de agregación",
-        "물질의 상태"
-      ],
-      [
-        "estado de la materia",
-        "물질의 상태"
-      ],
-      [
-        "cambio de estado",
-        "상 변화"
-      ],
-      [
-        "cambio de fase",
-        "상 변화"
-      ],
-      [
-        "cambios de fase",
-        "상 변화"
-      ],
-      [
-        "sólido",
-        "고체"
-      ],
-      [
-        "sólida",
-        "고체"
-      ],
-      [
-        "líquido",
-        "액체"
-      ],
-      [
-        "líquida",
-        "액체"
-      ],
-      [
-        "gaseoso",
-        "기체"
-      ],
-      [
-        "gaseosa",
-        "기체"
-      ],
-      [
-        "partículas",
-        "입자"
-      ],
-      [
-        "hielo",
-        "얼음"
-      ],
-      [
-        "fusión",
-        "녹음"
-      ],
-      [
-        "derretir",
-        "녹다"
-      ],
-      [
-        "congelación",
-        "얼음"
-      ],
-      [
-        "congelar",
-        "얼다"
-      ],
-      [
-        "evaporación",
-        "증발"
-      ],
-      [
-        "evaporar",
-        "증발하다"
-      ],
-      [
-        "ebullición",
-        "끓음"
-      ],
-      [
-        "hirviendo",
-        "끓음"
-      ],
-      [
-        "hierve",
-        "끓음"
-      ],
-      [
-        "hervir",
-        "끓다"
-      ],
-      [
-        "condensación",
-        "응축"
-      ],
-      [
-        "sublimación",
-        "승화"
-      ],
-      [
-        "deposición",
-        "승화 응결"
-      ],
-      [
-        "comparar",
-        "비교"
-      ],
-      [
-        "diferencia",
-        "차이"
-      ],
-      [
-        "balancear",
-        "균형 맞추기"
-      ],
-      [
-        "balancea",
-        "균형 맞추기"
-      ],
-      [
-        "masa atómica promedio",
-        "평균 원자량"
-      ],
-      [
-        "estequiometría",
-        "화학량론"
-      ],
-      [
-        "proporción molar",
-        "몰비"
-      ],
-      [
-        "reactivo limitante",
-        "한계 반응물"
-      ],
-      [
-        "composición porcentual",
-        "백분율 조성"
-      ],
-      [
-        "porcentaje en masa",
-        "질량 백분율"
-      ],
-      [
-        "rendimiento teórico",
-        "이론적 수득량"
-      ],
-      [
-        "reactivo en exceso",
-        "과량 반응물"
-      ],
-      [
-        "punto de equivalencia",
-        "당량점"
-      ],
-      [
-        "concentración de iones hidrógeno",
-        "수소 이온 농도"
-      ],
-      [
-        "concentración de hidróxido",
-        "수산화 이온 농도"
-      ],
-      [
-        "ácidos",
-        "산"
+        "base",
+        "base"
       ],
       [
         "bases",
-        "염기"
+        "bases"
       ],
       [
-        "ácido",
-        "산"
+        "basic",
+        "basic"
       ],
       [
-        "ácida",
-        "산성"
+        "boil",
+        "boil"
       ],
       [
-        "básico",
-        "염기성"
+        "boiling",
+        "boiling"
       ],
       [
-        "básica",
-        "염기성"
+        "bond",
+        "bond"
       ],
       [
-        "resonancia",
-        "공명"
+        "calorimetry",
+        "calorimetry"
       ],
       [
-        "deslocalizado",
-        "비편재화된"
+        "carbon",
+        "carbon"
       ],
       [
-        "electrones de valencia",
-        "원자가 전자"
+        "chemical",
+        "chemical"
       ],
       [
-        "carga neta",
-        "알짜 전하"
+        "chemical equation",
+        "chemical equation"
       ],
       [
-        "convertir",
-        "변환"
+        "chlorine",
+        "chlorine"
       ],
       [
-        "laboratorio",
-        "실험실"
+        "compare",
+        "compare"
       ],
       [
-        "seguridad",
-        "안전"
+        "condensation",
+        "condensation"
+      ],
+      [
+        "convert",
+        "convert"
+      ],
+      [
+        "copper",
+        "copper"
+      ],
+      [
+        "covalent bond",
+        "covalent bond"
+      ],
+      [
+        "decomposes into",
+        "decomposes into"
+      ],
+      [
+        "delocalized",
+        "delocalized"
+      ],
+      [
+        "deposition",
+        "deposition"
+      ],
+      [
+        "difference",
+        "difference"
+      ],
+      [
+        "electron",
+        "electron"
+      ],
+      [
+        "electron configuration",
+        "electron configuration"
+      ],
+      [
+        "electronegativity",
+        "electronegativity"
+      ],
+      [
+        "electrons",
+        "electrons"
+      ],
+      [
+        "element",
+        "element"
+      ],
+      [
+        "elements",
+        "elements"
+      ],
+      [
+        "energy",
+        "energy"
+      ],
+      [
+        "equation",
+        "equation"
+      ],
+      [
+        "equivalence point",
+        "equivalence point"
+      ],
+      [
+        "evaporate",
+        "evaporate"
+      ],
+      [
+        "evaporation",
+        "evaporation"
+      ],
+      [
+        "excess reactant",
+        "excess reactant"
+      ],
+      [
+        "eyes",
+        "eyes"
+      ],
+      [
+        "formula mass",
+        "formula mass"
+      ],
+      [
+        "freeze",
+        "freeze"
+      ],
+      [
+        "freezing",
+        "freezing"
+      ],
+      [
+        "g",
+        "g"
+      ],
+      [
+        "gas",
+        "gas"
+      ],
+      [
+        "gram",
+        "gram"
+      ],
+      [
+        "grams",
+        "grams"
+      ],
+      [
+        "heat",
+        "heat"
+      ],
+      [
+        "how many",
+        "how many"
+      ],
+      [
+        "how many ",
+        "how many "
+      ],
+      [
+        "hydrogen",
+        "hydrogen"
+      ],
+      [
+        "hydrogen bond",
+        "hydrogen bond"
+      ],
+      [
+        "hydrogen ion concentration",
+        "hydrogen ion concentration"
+      ],
+      [
+        "hydroxide concentration",
+        "hydroxide concentration"
+      ],
+      [
+        "ice",
+        "ice"
+      ],
+      [
+        "ion",
+        "ion"
+      ],
+      [
+        "ionic bond",
+        "ionic bond"
+      ],
+      [
+        "ions",
+        "ions"
+      ],
+      [
+        "iron",
+        "iron"
+      ],
+      [
+        "isotope",
+        "isotope"
+      ],
+      [
+        "isotope abundance",
+        "isotope abundance"
+      ],
+      [
+        "isotopes",
+        "isotopes"
+      ],
+      [
+        "lab",
+        "lab"
+      ],
+      [
+        "limiting",
+        "limiting"
+      ],
+      [
+        "limiting reactant",
+        "limiting reactant"
+      ],
+      [
+        "liquid",
+        "liquid"
+      ],
+      [
+        "lone pair",
+        "lone pair"
+      ],
+      [
+        "mass",
+        "mass"
+      ],
+      [
+        "mass percent",
+        "mass percent"
+      ],
+      [
+        "melt",
+        "melt"
+      ],
+      [
+        "melting",
+        "melting"
+      ],
+      [
+        "metallic bond",
+        "metallic bond"
+      ],
+      [
+        "mol",
+        "mol"
+      ],
+      [
+        "molar mass",
+        "molar mass"
+      ],
+      [
+        "mole ratio",
+        "mole ratio"
+      ],
+      [
+        "molecular geometry",
+        "molecular geometry"
+      ],
+      [
+        "molecular shape",
+        "molecular shape"
+      ],
+      [
+        "molecule",
+        "molecule"
+      ],
+      [
+        "molecules",
+        "molecules"
+      ],
+      [
+        "moles",
+        "moles"
+      ],
+      [
+        "net charge",
+        "net charge"
+      ],
+      [
+        "neutral",
+        "neutral"
+      ],
+      [
+        "neutron",
+        "neutron"
+      ],
+      [
+        "neutrons",
+        "neutrons"
+      ],
+      [
+        "oxygen",
+        "oxygen"
+      ],
+      [
+        "particles",
+        "particles"
+      ],
+      [
+        "percent composition",
+        "percent composition"
+      ],
+      [
+        "periodic table",
+        "periodic table"
+      ],
+      [
+        "phase change",
+        "phase change"
+      ],
+      [
+        "phase changes",
+        "phase changes"
+      ],
+      [
+        "plasma",
+        "plasma"
+      ],
+      [
+        "polar",
+        "polar"
+      ],
+      [
+        "polar molecule",
+        "polar molecule"
+      ],
+      [
+        "polarity",
+        "polarity"
+      ],
+      [
+        "proton",
+        "proton"
+      ],
+      [
+        "protons",
+        "protons"
+      ],
+      [
+        "react with",
+        "react with"
+      ],
+      [
+        "reactant",
+        "reactant"
+      ],
+      [
+        "reacting with",
+        "reacting with"
+      ],
+      [
+        "reaction",
+        "reaction"
+      ],
+      [
+        "reacts with",
+        "reacts with"
+      ],
+      [
+        "resonance",
+        "resonance"
+      ],
+      [
+        "room temperature",
+        "room temperature"
+      ],
+      [
+        "safety",
+        "safety"
+      ],
+      [
+        "sentence",
+        "sentence"
+      ],
+      [
+        "shape",
+        "shape"
+      ],
+      [
+        "skin",
+        "skin"
+      ],
+      [
+        "sodium",
+        "sodium"
+      ],
+      [
+        "solid",
+        "solid"
+      ],
+      [
+        "specific heat",
+        "specific heat"
+      ],
+      [
+        "splash",
+        "splash"
+      ],
+      [
+        "state of matter",
+        "state of matter"
+      ],
+      [
+        "states of matter",
+        "states of matter"
+      ],
+      [
+        "stoichiometry",
+        "stoichiometry"
+      ],
+      [
+        "sublimation",
+        "sublimation"
+      ],
+      [
+        "theoretical yield",
+        "theoretical yield"
+      ],
+      [
+        "to form",
+        "to form"
+      ],
+      [
+        "to produce",
+        "to produce"
+      ],
+      [
+        "translate",
+        "translate"
+      ],
+      [
+        "valence electrons",
+        "valence electrons"
+      ],
+      [
+        "water",
+        "water"
+      ],
+      [
+        "weighted average",
+        "weighted average"
+      ],
+      [
+        "word equation",
+        "word equation"
+      ],
+      [
+        "words",
+        "words"
+      ],
+      [
+        "write",
+        "write"
       ],
       [
         "grados celsius",
@@ -3992,60 +4224,144 @@
         "가중 평균"
       ],
       [
-        "número atómico",
-        "원자 번호"
+        "enlace",
+        "결합"
       ],
       [
-        "masa molar",
-        "몰 질량"
+        "sólida",
+        "고체"
       ],
       [
-        "masa de fórmula",
-        "실험식량"
-      ],
-      [
-        "calor específico",
-        "비열"
-      ],
-      [
-        "calorimetría",
-        "열량 측정"
-      ],
-      [
-        "configuración electrónica",
-        "전자 배치"
-      ],
-      [
-        "tabla periódica",
-        "주기율표"
-      ],
-      [
-        "electronegatividad",
-        "전기음성도"
-      ],
-      [
-        "radio atómico",
-        "원자 반지름"
+        "resonancia",
+        "공명"
       ],
       [
         "enlace covalente",
         "공유 결합"
       ],
       [
-        "enlace iónico",
-        "이온 결합"
+        "reactivo en exceso",
+        "과량 반응물"
+      ],
+      [
+        "cobre",
+        "구리"
+      ],
+      [
+        "balancea",
+        "균형 맞추기"
+      ],
+      [
+        "gramo",
+        "그램"
+      ],
+      [
+        "polar",
+        "극성"
       ],
       [
         "enlace metálico",
         "금속 결합"
       ],
       [
-        "puente de hidrógeno",
-        "수소 결합"
+        "gaseosa",
+        "기체"
       ],
       [
-        "par solitario",
-        "비공유 전자쌍"
+        "hervir",
+        "끓다"
+      ],
+      [
+        "hierve",
+        "끓음"
+      ],
+      [
+        "sodio",
+        "나트륨"
+      ],
+      [
+        "derretir",
+        "녹다"
+      ],
+      [
+        "fusión",
+        "녹음"
+      ],
+      [
+        "ojos",
+        "눈"
+      ],
+      [
+        "palabras",
+        "단어"
+      ],
+      [
+        "punto de equivalencia",
+        "당량점"
+      ],
+      [
+        "isótopo",
+        "동위원소"
+      ],
+      [
+        "abundancia isotópica",
+        "동위원소 존재비"
+      ],
+      [
+        "cuánto",
+        "몇 개"
+      ],
+      [
+        "forma",
+        "모양"
+      ],
+      [
+        "moles",
+        "몰"
+      ],
+      [
+        "masa molar",
+        "몰 질량"
+      ],
+      [
+        "proporción molar",
+        "몰비"
+      ],
+      [
+        "frase",
+        "문장"
+      ],
+      [
+        "agua",
+        "물"
+      ],
+      [
+        "estado de la materia",
+        "물질의 상태"
+      ],
+      [
+        "reacción",
+        "반응"
+      ],
+      [
+        "reactiva",
+        "반응물"
+      ],
+      [
+        "ecuación",
+        "반응식"
+      ],
+      [
+        "composición porcentual",
+        "백분율 조성"
+      ],
+      [
+        "convertir",
+        "변환"
+      ],
+      [
+        "molécula",
+        "분자"
       ],
       [
         "geometría molecular",
@@ -4056,172 +4372,260 @@
         "분자 모양"
       ],
       [
-        "abundancia isotópica",
-        "동위원소 존재비"
+        "se descompone en",
+        "분해되어 생성"
       ],
       [
-        "neutrones",
-        "중성자"
+        "par solitario",
+        "비공유 전자쌍"
       ],
       [
-        "neutrón",
-        "중성자"
+        "comparar",
+        "비교"
       ],
       [
-        "protones",
-        "양성자"
+        "calor específico",
+        "비열"
       ],
       [
-        "protón",
-        "양성자"
+        "deslocalizado",
+        "비편재화된"
       ],
       [
-        "electrones",
-        "전자"
+        "ácido",
+        "산"
       ],
       [
-        "electrón",
-        "전자"
-      ],
-      [
-        "isótopos",
-        "동위원소"
-      ],
-      [
-        "isótopo",
-        "동위원소"
-      ],
-      [
-        "átomos",
-        "원자"
-      ],
-      [
-        "átomo",
-        "원자"
-      ],
-      [
-        "moléculas",
-        "분자"
-      ],
-      [
-        "molécula",
-        "분자"
-      ],
-      [
-        "elementos",
-        "원소"
-      ],
-      [
-        "elemento",
-        "원소"
-      ],
-      [
-        "iones",
-        "이온"
-      ],
-      [
-        "ion",
-        "이온"
-      ],
-      [
-        "calor",
-        "열"
-      ],
-      [
-        "energía",
-        "에너지"
-      ],
-      [
-        "masa",
-        "질량"
-      ],
-      [
-        "moles",
-        "몰"
-      ],
-      [
-        "mol",
-        "mol"
-      ],
-      [
-        "gramos",
-        "그램"
-      ],
-      [
-        "gramo",
-        "그램"
-      ],
-      [
-        "polaridad",
-        "극성"
-      ],
-      [
-        "polar",
-        "극성"
-      ],
-      [
-        "enlace",
-        "결합"
-      ],
-      [
-        "forma",
-        "모양"
-      ],
-      [
-        "electrón",
-        "전자"
-      ],
-      [
-        "neutro",
-        "중성"
-      ],
-      [
-        "neutra",
-        "중성"
-      ],
-      [
-        "reactivo",
-        "반응물"
-      ],
-      [
-        "reactiva",
-        "반응물"
-      ],
-      [
-        "limitante",
-        "한계"
-      ],
-      [
-        "carbono",
-        "탄소"
+        "ácida",
+        "산성"
       ],
       [
         "oxígeno",
         "산소"
       ],
       [
+        "cambios de fase",
+        "상 변화"
+      ],
+      [
+        "concentración de hidróxido",
+        "수산화 이온 농도"
+      ],
+      [
         "hidrógeno",
         "수소"
       ],
       [
-        "hierro",
-        "철"
+        "puente de hidrógeno",
+        "수소 결합"
       ],
       [
-        "cobre",
-        "구리"
+        "concentración de iones hidrógeno",
+        "수소 이온 농도"
       ],
       [
-        "sodio",
-        "나트륨"
+        "sublimación",
+        "승화"
+      ],
+      [
+        "deposición",
+        "승화 응결"
+      ],
+      [
+        "masa de fórmula",
+        "실험식량"
+      ],
+      [
+        "laboratorio",
+        "실험실"
+      ],
+      [
+        "escribe",
+        "쓰기"
+      ],
+      [
+        "seguridad",
+        "안전"
+      ],
+      [
+        "carga neta",
+        "알짜 전하"
+      ],
+      [
+        "líquida",
+        "액체"
+      ],
+      [
+        "protón",
+        "양성자"
+      ],
+      [
+        "congelar",
+        "얼다"
+      ],
+      [
+        "congelación",
+        "얼음"
+      ],
+      [
+        "energía",
+        "에너지"
+      ],
+      [
+        "calor",
+        "열"
+      ],
+      [
+        "calorimetría",
+        "열량 측정"
+      ],
+      [
+        "bases",
+        "염기"
+      ],
+      [
+        "básica",
+        "염기성"
       ],
       [
         "cloro",
         "염소"
       ],
       [
-        "agua",
-        "물"
+        "reaccionan con",
+        "와 반응"
+      ],
+      [
+        "elemento",
+        "원소"
+      ],
+      [
+        "átomo",
+        "원자"
+      ],
+      [
+        "radio atómico",
+        "원자 반지름"
+      ],
+      [
+        "número atómico",
+        "원자 번호"
+      ],
+      [
+        "electrones de valencia",
+        "원자가 전자"
+      ],
+      [
+        "para producir",
+        "을 생성하기 위해"
+      ],
+      [
+        "para formar",
+        "을 형성하기 위해"
+      ],
+      [
+        "condensación",
+        "응축"
+      ],
+      [
+        "rendimiento teórico",
+        "이론적 수득량"
+      ],
+      [
+        "ion",
+        "이온"
+      ],
+      [
+        "enlace iónico",
+        "이온 결합"
+      ],
+      [
+        "partículas",
+        "입자"
+      ],
+      [
+        "electronegatividad",
+        "전기음성도"
+      ],
+      [
+        "electrón",
+        "전자"
+      ],
+      [
+        "configuración electrónica",
+        "전자 배치"
+      ],
+      [
+        "tabla periódica",
+        "주기율표"
+      ],
+      [
+        "neutra",
+        "중성"
+      ],
+      [
+        "neutrón",
+        "중성자"
+      ],
+      [
+        "evaporación",
+        "증발"
+      ],
+      [
+        "evaporar",
+        "증발하다"
+      ],
+      [
+        "masa",
+        "질량"
+      ],
+      [
+        "porcentaje en masa",
+        "질량 백분율"
+      ],
+      [
+        "diferencia",
+        "차이"
+      ],
+      [
+        "hierro",
+        "철"
+      ],
+      [
+        "carbono",
+        "탄소"
+      ],
+      [
+        "salpicó",
+        "튀김"
+      ],
+      [
+        "masa atómica promedio",
+        "평균 원자량"
+      ],
+      [
+        "piel",
+        "피부"
+      ],
+      [
+        "limitante",
+        "한계"
+      ],
+      [
+        "reactivo limitante",
+        "한계 반응물"
+      ],
+      [
+        "ácido",
+        "화학 물질"
+      ],
+      [
+        "ecuación química",
+        "화학 반응식"
+      ],
+      [
+        "estequiometría",
+        "화학량론"
       ]
     ],
     "phrases": {

@@ -1296,6 +1296,7 @@
     .learning-complete p { margin: 9px auto 18px; color: #aab4a8; font-size: 11px; line-height: 1.65; }
     .welcome-dialog, .update-dialog, .guide-dialog { width: min(520px,calc(100% - 28px)); max-width: none; max-height: min(90vh,760px); padding: 0; overflow: auto; border: 1px solid var(--line); border-radius: 20px; color: var(--ink); background: var(--surface-raised); box-shadow: 0 28px 100px rgba(0,0,0,.5); }
     .welcome-dialog::backdrop, .update-dialog::backdrop, .guide-dialog::backdrop { background: rgba(5,8,6,.76); }
+    .support-dialog { border-color: color-mix(in srgb,var(--accent) 32%,var(--line)); }
     .learning-sublesson-dialog { width: min(620px,calc(100% - 28px)); max-width: none; max-height: min(88vh,760px); padding: 0; overflow: auto; border: 1px solid var(--line); border-radius: 18px; color: var(--ink); background: var(--surface-raised); box-shadow: 0 28px 100px rgba(0,0,0,.5); }
     .learning-sublesson-dialog::backdrop { background: rgba(5,8,6,.76); }
     .learning-sublesson-content { padding: clamp(18px,4vw,28px); }
@@ -2731,6 +2732,7 @@
       <button class="page-tab" id="updatesTab" type="button" role="tab" aria-label="Update log" data-icon="◷" aria-selected="false" aria-controls="updatesPage" tabindex="-1"><span class="page-tab-label">Update log</span></button>
       <button class="page-tab" id="feedbackTab" type="button" role="tab" aria-label="Feedback" data-icon="✉" aria-selected="false" aria-controls="feedbackPage" tabindex="-1"><span class="page-tab-label">Feedback</span></button>
       <button class="page-tab" id="aboutTab" type="button" role="tab" aria-label="About me" data-icon="◎" aria-selected="false" aria-controls="aboutPage" tabindex="-1"><span class="page-tab-label">About me</span></button>
+      <button class="page-tab" id="supportTab" type="button" role="tab" data-icon="♡" aria-selected="false" aria-controls="supportPage" tabindex="-1"><span class="page-tab-label" data-i18n="support.tab">Support me</span></button>
       <button class="page-tab" id="settingsTab" type="button" role="tab" aria-label="Settings" data-icon="⚙" aria-selected="false" aria-controls="settingsPage" tabindex="-1"><span class="page-tab-label">Settings<span class="update-badge">Updated Settings!</span></span></button>
     </div>
   </nav>
@@ -4107,7 +4109,8 @@
       <div><p class="eyebrow">Fresh from the lab</p><h1>Update <em>log.</em></h1><p class="intro-copy">A quick record of what’s new in your chemistry guide.</p></div>
     </section>
     <section class="update-list" aria-label="Website updates">
-      <article class="molecule-card update-entry"><p>Version 2.3.1</p><h2>Translation Bug Fixes<span class="update-badge">LATEST</span><span class="update-badge">MINOR UPDATE</span></h2><p>Bug fixes to the Korean Language for translating wrong/improper version of Korean</p></article>
+      <article class="molecule-card update-entry"><p>Version 2.3.2</p><h2>Translation Bug Fixes<span class="update-badge">LATEST</span><span class="update-badge">MINOR UPDATE</span></h2><p>Improved Language translations and Bug fixes to every second lesson for each topic of the lesson plan not saving.</p></article>
+      <article class="molecule-card update-entry"><p>Version 2.3.1</p><h2>Translation and Learning Path Bug Fixes<span class="update-badge">MINOR UPDATE</span></h2><p>Bug fixes to the Korean Language for translating wrong/improper version of Korean</p></article>
       <article class="molecule-card update-entry"><p>Version 2.3.0</p><h2>Supports 3 New Languages and Added a custom background.<span class="update-badge">MAJOR UPDATE</span></h2><p>Added 3 New Supported Languages, French, Korean, and Japanese! (It may still be incomplete) Added a feature where you can upload an image as your background for the site. Redesigned the Learning Path with sub-lessons, and added a custom feature for the periodic table. Bug fix to the interactive ionic formula.</p></article>
       <article class="molecule-card update-entry"><p>Version 2.2.0</p><h2>Added More Lessons/Topics to Sections, redesigned Liquid Glass, removed Jiggles, and introducing a new feature: Pop-out.<span class="update-badge">MAJOR UPDATE</span><span class="update-badge">Suggested by a User</span></h2><p>Added more information to "Types of Bonds" and "Chemical Reactions" Added a search bar to find the topics you want, and made the liquid glass more "liquidy", and removed the jiggle effects. Now Chemicafe can be a pop-out so you can do your homework while being able to use tools to help you with your work. Fixed bugs for overlapping in the Molarity calculator. </p></article>
       <article class="molecule-card update-entry"><p>Version 2.1.0</p><h2>Added More Molecules and redesigned Periodic table and AXE builder<span class="update-badge">MAJOR UPDATE</span></h2><p>Added More Molecules to 3 Sections and changed AXE builder to use AXE, not other elements to avoid impossible molecules. Redesigned the Periodic Table to have minimal and full versions. Chema can now form chemical equation and sentences from your equation/sentences</p></article>
@@ -4168,6 +4171,21 @@
         <p>Whether you’re reviewing ahead of time or cramming for tomorrow’s test, Chemicafe is here to help—because chemistry already has enough barriers without an “Enter your credit card” button.</p>
         <a class="feedback-contact" href="mailto:luparker567@gmail.com">Click here!</a>
       </article>
+    </section>
+  </main>
+
+  <main id="supportPage" role="tabpanel" aria-labelledby="supportTab" hidden>
+    <section class="intro thermo-intro">
+      <div>
+        <p class="eyebrow" data-i18n="support.eyebrow">A little help goes a long way</p>
+        <h1 data-i18n="support.title">Support my work.</h1>
+        <p class="intro-copy" data-i18n="support.description">I built Chemicafe to make chemistry learning free and approachable. If it’s been useful to you, you can support my work with an optional donation. Every contribution helps me keep improving the site. Thank you for being here.</p>
+      </div>
+    </section>
+    <section class="molecule-card feedback-card" aria-labelledby="supportHeading">
+      <h2 id="supportHeading" data-i18n="support.heading">Thank you for supporting Chemicafe</h2>
+      <p data-i18n="support.note">Donations are completely optional, and Chemicafe will remain free to use.</p>
+      <a class="feedback-contact" href="https://hcb.hackclub.com/donations/start/chemicafe" target="_blank" rel="noopener noreferrer" data-i18n="support.button">Make a donation</a>
     </section>
   </main>
 
@@ -5228,6 +5246,18 @@
         <button type="submit" class="danger-confirm" id="confirmDangerReset" disabled>Reset to factory settings</button>
       </div>
     </form>
+  </dialog>
+
+  <dialog class="welcome-dialog support-dialog" id="supportDonationDialog" aria-labelledby="supportDonationTitle" aria-describedby="supportDonationDescription">
+    <div class="welcome-content">
+      <p class="welcome-kicker" data-i18n="support.popup.kicker">A note from me</p>
+      <h2 id="supportDonationTitle" data-i18n="support.popup.title">Could you support my work?</h2>
+      <p class="welcome-description" id="supportDonationDescription" data-i18n="support.popup.description">I made Chemicafe to make chemistry learning free and approachable. If you’ve found it useful, an optional donation helps me keep improving it. No pressure—thanks for learning with me.</p>
+      <div class="welcome-actions">
+        <button class="welcome-skip" id="supportDonationLater" type="button" data-i18n="support.popup.later">Maybe later</button>
+        <a class="feedback-contact" id="supportDonationLink" href="https://hcb.hackclub.com/donations/start/chemicafe" target="_blank" rel="noopener noreferrer" data-i18n="support.button">Make a donation</a>
+      </div>
+    </div>
   </dialog>
 
   <aside class="contact-nudge" id="contactNudge" aria-label="Contact Chemicafe" hidden>
@@ -10718,7 +10748,7 @@
           }
         });
         const sublessons={};
-        Object.keys(learningSublessonById).forEach(id=>{
+        learningSublessonById.forEach((_,id)=>{
           if(parsed.sublessons?.[id]===true)sublessons[id]=true;
         });
         learningState={totalXp:Number.isFinite(parsed.totalXp)&&parsed.totalXp>=0?parsed.totalXp:0,completed,sublessons,run:null};
@@ -12991,7 +13021,7 @@
     function setPageTab(tab) {
       const currentTab=document.querySelector(".page-tab[aria-selected=\"true\"]");
       const pageChanged=currentTab?.id!==`${tab}Tab`;
-      ["periodic","bohr","lewis","molecule","builder","thermo","lab","bonds","properties","reactions","stoichiometry","statesMatter","ions","acidsBases","solutions","virtualLab","studyLessons","flashcards","learning","lessons","chemai","updates","feedback","about","settings"].forEach(name=>{
+      ["periodic","bohr","lewis","molecule","builder","thermo","lab","bonds","properties","reactions","stoichiometry","statesMatter","ions","acidsBases","solutions","virtualLab","studyLessons","flashcards","learning","lessons","chemai","updates","feedback","about","support","settings"].forEach(name=>{
         const selected = name===tab;
         document.getElementById(`${name}Tab`).setAttribute("aria-selected",String(selected));
         document.getElementById(`${name}Tab`).tabIndex = selected ? 0 : -1;
@@ -13293,6 +13323,7 @@
     document.getElementById("updatesTab").addEventListener("click",()=>setPageTab("updates"));
     document.getElementById("feedbackTab").addEventListener("click",()=>setPageTab("feedback"));
     document.getElementById("aboutTab").addEventListener("click",()=>setPageTab("about"));
+    document.getElementById("supportTab").addEventListener("click",()=>setPageTab("support"));
     document.getElementById("settingsTab").addEventListener("click",()=>setPageTab("settings"));
     document.getElementById("reactionsTab").addEventListener("click",()=>setPageTab("reactions"));
     document.getElementById("stoichiometryTab").addEventListener("click",()=>setPageTab("stoichiometry"));
@@ -13332,7 +13363,9 @@
     const chemaTranscript = document.getElementById("chemaTranscript");
 
     function normalizeChemaQuestion(question) {
-      const terms=activeTranslations.chema?.terms||[];
+      const terms=activeTranslations.chema?.terms?.length
+        ?activeTranslations.chema.terms
+        :fallbackTranslations.chema?.terms||[];
       return [...terms].sort((a,b)=>b[0].length-a[0].length).reduce((text,[source,target])=>{
         const pattern=/^[a-z\s]+$/i.test(source)?new RegExp(`\\b${source.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}\\b`,"gi"):new RegExp(source.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");
         return text.replace(pattern,target);
@@ -13342,7 +13375,10 @@
 
     function localizeChemaAnswer(answer) {
       if(activeLanguage==="en")return answer;
-      const phrases=activeTranslations.chema?.phrases||{};
+      const phrases={
+        ...(fallbackTranslations.chema?.phrases||{}),
+        ...(activeTranslations.chema?.phrases||{})
+      };
       const entries=Object.entries(phrases).sort((a,b)=>b[0].length-a[0].length);
       if(!entries.length)return answer;
       const pattern=new RegExp(entries.map(([source])=>source.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|"),"g");
@@ -14262,6 +14298,7 @@
     const languageStorageKey="Chemicafe-language";
     const translationCatalogPromises=new Map();
     let activeTranslations={};
+    let fallbackTranslations={};
     let languageChangeToken=0;
     async function loadTranslationCatalog(language) {
       let pending=translationCatalogPromises.get(language);
@@ -14290,7 +14327,9 @@
       }
     }
     function translateMessage(key,fallback,values={}) {
-      const template=activeLanguage==="en"?fallback:activeTranslations.strings?.[`@${key}`]||fallback;
+      const template=activeLanguage==="en"
+        ?fallback
+        :activeTranslations.strings?.[`@${key}`]||fallbackTranslations.strings?.[`@${key}`]||fallback;
       return template.replace(/\{(\w+)\}/g,(_,name)=>String(values[name]??`{${name}}`));
     }
 
@@ -14341,7 +14380,7 @@
       if(atomicMassError)return translateMessage("atomicMass.unavailable","No atomic mass is available for {symbol}.",{symbol:atomicMassError[1]});
       const positiveAmountError=value.match(/^Enter a positive amount for (.+)\.$/);
       if(positiveAmountError)return translateMessage("amount.mustBePositive","Enter a positive amount for {item}.",{item:positiveAmountError[1]});
-      return translations[value]||value;
+      return translations[value]||fallbackTranslations.strings?.[value]||value;
     }
 
     function localizeTextNode(node) {
@@ -14378,7 +14417,7 @@
         if(key) {
           const source=originalI18nText.get(element)||element.textContent;
           originalI18nText.set(element,source);
-          const translated=activeTranslations.ui?.[key]||source;
+          const translated=activeTranslations.ui?.[key]||fallbackTranslations.ui?.[key]||source;
           if(element.textContent!==translated)element.textContent=translated;
         }
         ["aria-label","placeholder","title","alt"].forEach(attribute=>localizeAttribute(element,attribute));
@@ -14397,7 +14436,17 @@
       const changeToken=++languageChangeToken;
       let translations={};
       try {
-        if(nextLanguage!=="en")translations=await loadTranslationCatalog(nextLanguage);
+        if(nextLanguage==="en") {
+          translations={};
+          fallbackTranslations={};
+        } else {
+          const [englishCatalog,languageCatalog]=await Promise.all([
+            loadTranslationCatalog("en"),
+            loadTranslationCatalog(nextLanguage)
+          ]);
+          fallbackTranslations=englishCatalog;
+          translations=languageCatalog;
+        }
       } catch(error) {
         console.error(`Could not load the ${nextLanguage} translation catalog:`,error);
         if(changeToken===languageChangeToken) {
@@ -14432,7 +14481,7 @@
       renderStudyLessonOrder();
       renderLessonCatalogActions();
       document.title=translateValue("Chemicafe — A Full-On Chemistry Site");
-      document.querySelector('meta[name="description"]').content=activeTranslations.ui?.["site.metaDescription"]||"Explore the periodic table, interactive Bohr models and Lewis diagrams, molecular shapes, chemical bonds, and chemistry lessons with Chemicafe.";
+      document.querySelector('meta[name="description"]').content=activeTranslations.ui?.["site.metaDescription"]||fallbackTranslations.ui?.["site.metaDescription"]||"Explore the periodic table, interactive Bohr models and Lewis diagrams, molecular shapes, chemical bonds, and chemistry lessons with Chemicafe.";
       localizeChemaTranscript();
       document.getElementById("chemaStatus").textContent=chemaUiText("Built-in tutor · your questions stay in this browser.");
       renderLearningPath();
@@ -14575,6 +14624,87 @@
       schedule(5000);
     }
 
+    function initializeDonationPopup() {
+      if(requestedPopoutTool)return;
+      const dialog=document.getElementById("supportDonationDialog");
+      const later=document.getElementById("supportDonationLater");
+      const donationLink=document.getElementById("supportDonationLink");
+      const storageKey="Chemicafe-support-popup-state";
+      const firstPromptMinimum=30*60*1000;
+      const repeatMinimum=30*60*1000;
+      const repeatRange=30*60*1000;
+      const state={activeMilliseconds:0,nextPromptAt:null};
+      try {
+        const saved=localStorage.getItem(storageKey);
+        if(saved!==null) {
+          const parsed=JSON.parse(saved);
+          if(!parsed||!Number.isFinite(parsed.activeMilliseconds)||parsed.activeMilliseconds<0||
+            (parsed.nextPromptAt!==null&&(!Number.isFinite(parsed.nextPromptAt)||parsed.nextPromptAt<firstPromptMinimum))) {
+            throw new Error("Saved support-prompt state is invalid.");
+          }
+          state.activeMilliseconds=parsed.activeMilliseconds;
+          state.nextPromptAt=parsed.nextPromptAt;
+        }
+      } catch(error) {
+        console.error("Could not read the support-prompt state:",error);
+      }
+      if(state.nextPromptAt===null)state.nextPromptAt=firstPromptMinimum+Math.random()*repeatRange;
+
+      let lastTick=document.visibilityState==="visible"?Date.now():null;
+      let lastPersistedMilliseconds=state.activeMilliseconds;
+      const persistState=()=>{
+        try {
+          localStorage.setItem(storageKey,JSON.stringify(state));
+          lastPersistedMilliseconds=state.activeMilliseconds;
+        } catch(error) {
+          console.error("Could not save the support-prompt state:",error);
+        }
+      };
+      const accrueActiveTime=()=>{
+        if(lastTick===null)return;
+        const now=Date.now();
+        state.activeMilliseconds+=Math.max(0,now-lastTick);
+        lastTick=now;
+      };
+      const canShowNow=()=>document.visibilityState==="visible"&&
+        document.getElementById("supportPage").hidden&&
+        document.getElementById("contactNudgeCard").hidden&&
+        !Array.from(document.querySelectorAll("dialog")).some(openDialog=>openDialog.open);
+      const showIfDue=()=>{
+        if(state.activeMilliseconds<state.nextPromptAt||!canShowNow())return;
+        persistState();
+        dialog.showModal();
+        later.focus({preventScroll:true});
+      };
+      const pauseActiveTime=()=>{
+        accrueActiveTime();
+        lastTick=null;
+        persistState();
+      };
+
+      later.addEventListener("click",()=>dialog.close());
+      donationLink.addEventListener("click",()=>dialog.close());
+      dialog.addEventListener("close",()=>{
+        state.nextPromptAt=state.activeMilliseconds+repeatMinimum+Math.random()*repeatRange;
+        persistState();
+      });
+      document.addEventListener("visibilitychange",()=>{
+        if(document.visibilityState==="hidden")pauseActiveTime();
+        else lastTick=Date.now();
+      });
+      window.addEventListener("pagehide",pauseActiveTime);
+      window.setInterval(()=>{
+        if(document.visibilityState!=="visible") {
+          lastTick=null;
+          return;
+        }
+        if(lastTick===null)lastTick=Date.now();
+        accrueActiveTime();
+        if(state.activeMilliseconds-lastPersistedMilliseconds>=30_000)persistState();
+        showIfDue();
+      },1000);
+    }
+
     function initializeDangerZone() {
       const dialog=document.getElementById("dangerResetDialog");
       const form=document.getElementById("dangerResetForm");
@@ -14699,6 +14829,7 @@
     setLanguage(savedLanguage,false);
     initializePopoutMode();
     initializeContactNudge();
+    initializeDonationPopup();
 
     const localizationObserver=new MutationObserver(records=>{
       records.forEach(record=>{

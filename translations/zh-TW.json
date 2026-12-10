@@ -519,7 +519,7 @@
     "Resume": "繼續",
     "Start lesson": "開始課程",
     "Locked": "未解鎖",
-    "Path complete — brilliant work!": "學習路徑完成，做得真棒！",
+    "Path complete — brilliant work!": "學習路徑已完成 — 做得真棒！",
     "That’s right!": "答对了！",
     "Not quite — keep going!": "還差一點，繼續加油！",
     "Finish lesson": "完成課程",
@@ -3617,7 +3617,6 @@
     "section tests complete": "部分测试 完成",
     "section tests to explore": "部分测试以探索",
     "Section tests completed": "部分测试已完成",
-    "Path complete — brilliant work!": "學習路徑已完成 — 做得真棒！",
     "@learning.unitTitle": "單位{number}：{title}",
     "@learning.sublessonQuestionCount": "問題 {current}，共 {total}",
     "@learning.unitProgress": "{current}，共 {total}",
@@ -3630,107 +3629,297 @@
     "missions": "任務",
     "Your learning progress": "您的學習進度",
     "Learning path details": "學習路徑詳細資料",
-    "Complete mini-lessons to unlock each section test.": "完成迷你課程以解鎖每個部分測驗。"
+    "Complete mini-lessons to unlock each section test.": "完成迷你課程以解鎖每個部分測驗。",
+    "S²⁻; −2": "S²⁻; −2",
+    "Ar⁻; −1": "Ar⁻; −1",
+    "CaCl₂": "CaCl₂",
+    "Mg; 0": "Mg; 0",
+    "CaCl": "CaCl",
+    "States of matter": "States of matter",
+    "Mg²⁺; +2": "Mg²⁺; +2",
+    "Symbol": "Symbol",
+    "Calculate": "Calculate",
+    "Not quite": "Not quite",
+    "Lesson": "Lesson",
+    "Mg⁺; +1": "Mg⁺; +1",
+    "Ca₂Cl₃": "Ca₂Cl₃",
+    "AlO₂": "AlO₂",
+    "Cl⁺; +1": "Cl⁺; +1",
+    "Electronegativity": "Electronegativity",
+    "Where it is found": "Where it is found",
+    "Unit {number} · {title}": "Unit {number} · {title}",
+    "Ca₂Cl": "Ca₂Cl",
+    "Results": "Results",
+    "Molar mass": "Molar mass",
+    "Facts": "Facts",
+    "removed": "removed",
+    "Review": "Review",
+    "added": "added",
+    "Copy": "Copy",
+    "Hide answer": "Hide answer",
+    "State": "State",
+    "Cl⁻; −1": "Cl⁻; −1",
+    "Mg²⁻; −2": "Mg²⁻; −2",
+    "Home": "Home",
+    "Answer": "Answer",
+    "Common uses": "Common uses",
+    "Material properties": "Material properties",
+    "No results found": "No results found"
   },
   "ui": {
     "welcome.kicker": "歡迎來到 Chemicafe",
     "welcome.title": "你的化學探索指南。",
     "welcome.description": "探索構成物質的基本元素，通過交互模型進行探索，並按照自己的節奏學習。",
+    "support.tab": "支持我",
+    "support.eyebrow": "一點支持，也能帶來很大幫助",
+    "support.title": "支持我的工作。",
+    "support.description": "我建立 Chemicafe，是為了讓化學學習免費且更容易入門。如果它對你有幫助，你可以自願捐款來支持我的工作。每一份支持都能幫助我持續改進網站。謝謝你來訪。",
+    "support.heading": "感謝你支持 Chemicafe",
+    "support.note": "捐款完全自願，Chemicafe 將持續免費使用。",
+    "support.button": "進行捐款",
+    "support.popup.kicker": "來自我的一段話",
+    "support.popup.title": "願意支持我的工作嗎？",
+    "support.popup.description": "我建立 Chemicafe，是為了讓化學學習免費且更容易入門。如果它對你有幫助，自願捐款可以幫助我持續改進網站。完全沒有壓力，謝謝你和我一起學習。",
+    "support.popup.later": "稍後再說",
     "site.metaDescription": "?? Chemicafe ??????????????????????????"
   },
   "chema": {
     "terms": [
       [
-        "化学方程式",
-        "chemical equation"
-      ],
-      [
-        "文字方程式",
-        "word equation"
-      ],
-      [
-        "反应生成",
-        " to produce "
-      ],
-      [
-        "分解成",
-        " decomposes into "
+        "和",
+        " and "
       ],
       [
         "分解为",
         " decomposes into "
       ],
       [
-        "翻译",
-        "translate"
-      ],
-      [
-        "句子",
-        "sentence"
-      ],
-      [
-        "文字",
-        "words"
-      ],
-      [
-        "方程式",
-        "equation"
-      ],
-      [
-        "写出",
-        "write"
-      ],
-      [
-        "与",
-        " and "
-      ],
-      [
-        "和",
-        " and "
+        "生成",
+        " produce "
       ],
       [
         "反应",
         " react "
       ],
       [
-        "生成",
-        " produce "
+        "反应生成",
+        " to produce "
       ],
       [
-        "物质的状态",
-        "states of matter"
+        "酸",
+        "acid"
       ],
       [
-        "物质状态",
-        "states of matter"
+        "酸性",
+        "acidic"
       ],
       [
-        "物态变化",
-        "phase change"
+        "acids",
+        "acids"
       ],
       [
-        "相变",
-        "phase change"
+        "原子",
+        "atom"
       ],
       [
-        "百分组成",
-        "percent composition"
+        "原子序數",
+        "atomic number"
       ],
       [
-        "质量百分比",
-        "mass percent"
+        "原子半径",
+        "atomic radius"
       ],
       [
-        "理论产量",
-        "theoretical yield"
+        "atoms",
+        "atoms"
+      ],
+      [
+        "平均原子质量",
+        "average atomic mass"
+      ],
+      [
+        "配平",
+        "balance"
+      ],
+      [
+        "碱",
+        "base"
+      ],
+      [
+        "bases",
+        "bases"
+      ],
+      [
+        "碱性",
+        "basic"
+      ],
+      [
+        "boil",
+        "boil"
+      ],
+      [
+        "沸腾",
+        "boiling"
+      ],
+      [
+        "鍵",
+        "bond"
+      ],
+      [
+        "量热法",
+        "calorimetry"
+      ],
+      [
+        "碳",
+        "carbon"
+      ],
+      [
+        "化学品",
+        "chemical"
+      ],
+      [
+        "化学方程式",
+        "chemical equation"
+      ],
+      [
+        "氯",
+        "chlorine"
+      ],
+      [
+        "比较",
+        "compare"
+      ],
+      [
+        "凝结",
+        "condensation"
+      ],
+      [
+        "convert",
+        "convert"
+      ],
+      [
+        "銅",
+        "copper"
+      ],
+      [
+        "共价键",
+        "covalent bond"
+      ],
+      [
+        "decomposes into",
+        "decomposes into"
+      ],
+      [
+        "离域",
+        "delocalized"
+      ],
+      [
+        "凝华",
+        "deposition"
+      ],
+      [
+        "区别",
+        "difference"
+      ],
+      [
+        "电子",
+        "electron"
+      ],
+      [
+        "电子构型",
+        "electron configuration"
+      ],
+      [
+        "电负性",
+        "electronegativity"
+      ],
+      [
+        "electrons",
+        "electrons"
+      ],
+      [
+        "元素",
+        "element"
+      ],
+      [
+        "elements",
+        "elements"
+      ],
+      [
+        "能量",
+        "energy"
+      ],
+      [
+        "方程式",
+        "equation"
+      ],
+      [
+        "当量点",
+        "equivalence point"
+      ],
+      [
+        "evaporate",
+        "evaporate"
+      ],
+      [
+        "蒸发",
+        "evaporation"
       ],
       [
         "过量反应物",
         "excess reactant"
       ],
       [
-        "当量点",
-        "equivalence point"
+        "眼睛",
+        "eyes"
+      ],
+      [
+        "式量",
+        "formula mass"
+      ],
+      [
+        "freeze",
+        "freeze"
+      ],
+      [
+        "冻结",
+        "freezing"
+      ],
+      [
+        "克",
+        "g"
+      ],
+      [
+        "气体",
+        "gas"
+      ],
+      [
+        "gram",
+        "gram"
+      ],
+      [
+        "grams",
+        "grams"
+      ],
+      [
+        "热量",
+        "heat"
+      ],
+      [
+        "how many",
+        "how many"
+      ],
+      [
+        "幾多",
+        "how many "
+      ],
+      [
+        "氫",
+        "hydrogen"
+      ],
+      [
+        "氢键",
+        "hydrogen bond"
       ],
       [
         "氢离子浓度",
@@ -3741,656 +3930,700 @@
         "hydroxide concentration"
       ],
       [
-        "酸性",
-        "acidic"
-      ],
-      [
-        "碱性",
-        "basic"
-      ],
-      [
-        "酸",
-        "acid"
-      ],
-      [
-        "碱",
-        "base"
-      ],
-      [
-        "共振",
-        "resonance"
-      ],
-      [
-        "离域",
-        "delocalized"
-      ],
-      [
-        "价电子",
-        "valence electrons"
-      ],
-      [
-        "净电荷",
-        "net charge"
-      ],
-      [
-        "固态",
-        "solid"
-      ],
-      [
-        "固体",
-        "solid"
-      ],
-      [
-        "液态",
-        "liquid"
-      ],
-      [
-        "液体",
-        "liquid"
-      ],
-      [
-        "气态",
-        "gas"
-      ],
-      [
-        "气体",
-        "gas"
-      ],
-      [
-        "等离子体",
-        "plasma"
-      ],
-      [
-        "熔化",
-        "melting"
-      ],
-      [
-        "融化",
-        "melting"
-      ],
-      [
-        "凝固",
-        "freezing"
-      ],
-      [
-        "冻结",
-        "freezing"
-      ],
-      [
-        "蒸发",
-        "evaporation"
-      ],
-      [
-        "沸腾",
-        "boiling"
-      ],
-      [
-        "凝结",
-        "condensation"
-      ],
-      [
-        "升华",
-        "sublimation"
-      ],
-      [
-        "凝华",
-        "deposition"
-      ],
-      [
-        "室温",
-        "room temperature"
-      ],
-      [
         "冰",
         "ice"
-      ],
-      [
-        "比较",
-        "compare"
-      ],
-      [
-        "区别",
-        "difference"
-      ],
-      [
-        "配平",
-        "balance"
-      ],
-      [
-        "平均原子質量",
-        "average atomic mass"
-      ],
-      [
-        "化學計量",
-        "stoichiometry"
-      ],
-      [
-        "化学计量",
-        "stoichiometry"
-      ],
-      [
-        "限量反應物",
-        "limiting reactant"
-      ],
-      [
-        "限量反应物",
-        "limiting reactant"
-      ],
-      [
-        "摩爾比",
-        "mole ratio"
-      ],
-      [
-        "摩尔比",
-        "mole ratio"
-      ],
-      [
-        "原子序數",
-        "atomic number"
-      ],
-      [
-        "摩爾質量",
-        "molar mass"
-      ],
-      [
-        "比熱容",
-        "specific heat"
-      ],
-      [
-        "量熱法",
-        "calorimetry"
-      ],
-      [
-        "電子排布",
-        "electron configuration"
-      ],
-      [
-        "電子構型",
-        "electron configuration"
-      ],
-      [
-        "元素週期表",
-        "periodic table"
-      ],
-      [
-        "電負性",
-        "electronegativity"
-      ],
-      [
-        "原子半徑",
-        "atomic radius"
-      ],
-      [
-        "共價鍵",
-        "covalent bond"
-      ],
-      [
-        "離子鍵",
-        "ionic bond"
-      ],
-      [
-        "金屬鍵",
-        "metallic bond"
-      ],
-      [
-        "氫鍵",
-        "hydrogen bond"
-      ],
-      [
-        "孤對電子",
-        "lone pair"
-      ],
-      [
-        "分子幾何",
-        "molecular geometry"
-      ],
-      [
-        "分子形狀",
-        "molecular shape"
-      ],
-      [
-        "同位素豐度",
-        "isotope abundance"
-      ],
-      [
-        "質子",
-        "proton"
-      ],
-      [
-        "電子",
-        "electron"
-      ],
-      [
-        "同位素",
-        "isotope"
-      ],
-      [
-        "原子",
-        "atom"
-      ],
-      [
-        "分子",
-        "molecule"
-      ],
-      [
-        "元素",
-        "element"
-      ],
-      [
-        "離子",
-        "ion"
-      ],
-      [
-        "熱量",
-        "heat"
-      ],
-      [
-        "能量",
-        "energy"
-      ],
-      [
-        "質量",
-        "mass"
-      ],
-      [
-        "摩爾",
-        "mol"
-      ],
-      [
-        "克",
-        "g"
-      ],
-      [
-        "多少",
-        "how many "
-      ],
-      [
-        "幾多",
-        "how many "
-      ],
-      [
-        "碳",
-        "carbon"
-      ],
-      [
-        "氧",
-        "oxygen"
-      ],
-      [
-        "氫",
-        "hydrogen"
-      ],
-      [
-        "鐵",
-        "iron"
-      ],
-      [
-        "銅",
-        "copper"
-      ],
-      [
-        "鈉",
-        "sodium"
-      ],
-      [
-        "氯",
-        "chlorine"
-      ],
-      [
-        "水",
-        "water"
-      ],
-      [
-        "摄氏度",
-        "°C"
-      ],
-      [
-        "攝氏度",
-        "°C"
-      ],
-      [
-        "濺到",
-        "splash"
-      ],
-      [
-        "溅到",
-        "splash"
-      ],
-      [
-        "濺",
-        "splash"
-      ],
-      [
-        "溅",
-        "splash"
-      ],
-      [
-        "眼睛",
-        "eyes"
-      ],
-      [
-        "化學品",
-        "chemical"
-      ],
-      [
-        "化学品",
-        "chemical"
-      ],
-      [
-        "實驗室",
-        "lab"
-      ],
-      [
-        "实验室",
-        "lab"
-      ],
-      [
-        "安全",
-        "safety"
-      ],
-      [
-        "平均原子質量",
-        "average atomic mass"
-      ],
-      [
-        "平均原子质量",
-        "average atomic mass"
-      ],
-      [
-        "加權平均",
-        "weighted average"
-      ],
-      [
-        "加权平均",
-        "weighted average"
-      ],
-      [
-        "原子序數",
-        "atomic number"
-      ],
-      [
-        "摩爾質量",
-        "molar mass"
-      ],
-      [
-        "摩尔质量",
-        "molar mass"
-      ],
-      [
-        "式量",
-        "formula mass"
-      ],
-      [
-        "比熱容",
-        "specific heat"
-      ],
-      [
-        "比热容",
-        "specific heat"
-      ],
-      [
-        "量熱法",
-        "calorimetry"
-      ],
-      [
-        "量热法",
-        "calorimetry"
-      ],
-      [
-        "電子排布",
-        "electron configuration"
-      ],
-      [
-        "电子排布",
-        "electron configuration"
-      ],
-      [
-        "電子構型",
-        "electron configuration"
-      ],
-      [
-        "电子构型",
-        "electron configuration"
-      ],
-      [
-        "元素週期表",
-        "periodic table"
-      ],
-      [
-        "元素周期表",
-        "periodic table"
-      ],
-      [
-        "電負性",
-        "electronegativity"
-      ],
-      [
-        "电负性",
-        "electronegativity"
-      ],
-      [
-        "原子半徑",
-        "atomic radius"
-      ],
-      [
-        "原子半径",
-        "atomic radius"
-      ],
-      [
-        "共價鍵",
-        "covalent bond"
-      ],
-      [
-        "共价键",
-        "covalent bond"
-      ],
-      [
-        "離子鍵",
-        "ionic bond"
-      ],
-      [
-        "离子键",
-        "ionic bond"
-      ],
-      [
-        "金屬鍵",
-        "metallic bond"
-      ],
-      [
-        "金属键",
-        "metallic bond"
-      ],
-      [
-        "氫鍵",
-        "hydrogen bond"
-      ],
-      [
-        "氢键",
-        "hydrogen bond"
-      ],
-      [
-        "孤對電子",
-        "lone pair"
-      ],
-      [
-        "孤对电子",
-        "lone pair"
-      ],
-      [
-        "分子幾何",
-        "molecular geometry"
-      ],
-      [
-        "分子几何",
-        "molecular geometry"
-      ],
-      [
-        "分子形狀",
-        "molecular shape"
-      ],
-      [
-        "分子形状",
-        "molecular shape"
-      ],
-      [
-        "同位素豐度",
-        "isotope abundance"
-      ],
-      [
-        "同位素丰度",
-        "isotope abundance"
-      ],
-      [
-        "中子",
-        "neutron"
-      ],
-      [
-        "質子",
-        "proton"
-      ],
-      [
-        "质子",
-        "proton"
-      ],
-      [
-        "電子",
-        "electron"
-      ],
-      [
-        "电子",
-        "electron"
-      ],
-      [
-        "同位素",
-        "isotope"
-      ],
-      [
-        "原子",
-        "atom"
-      ],
-      [
-        "分子",
-        "molecule"
-      ],
-      [
-        "元素",
-        "element"
-      ],
-      [
-        "離子",
-        "ion"
       ],
       [
         "离子",
         "ion"
       ],
       [
-        "熱量",
-        "heat"
+        "离子键",
+        "ionic bond"
       ],
       [
-        "热量",
-        "heat"
-      ],
-      [
-        "能量",
-        "energy"
-      ],
-      [
-        "質量",
-        "mass"
-      ],
-      [
-        "质量",
-        "mass"
-      ],
-      [
-        "摩爾",
-        "mol"
-      ],
-      [
-        "摩尔",
-        "mol"
-      ],
-      [
-        "克",
-        "g"
-      ],
-      [
-        "极性",
-        "polarity"
-      ],
-      [
-        "極性",
-        "polarity"
-      ],
-      [
-        "極性分子",
-        "polar molecule"
-      ],
-      [
-        "键",
-        "bond"
-      ],
-      [
-        "鍵",
-        "bond"
-      ],
-      [
-        "形状",
-        "shape"
-      ],
-      [
-        "形狀",
-        "shape"
-      ],
-      [
-        "碳",
-        "carbon"
-      ],
-      [
-        "氧",
-        "oxygen"
-      ],
-      [
-        "氢",
-        "hydrogen"
-      ],
-      [
-        "氫",
-        "hydrogen"
-      ],
-      [
-        "铁",
-        "iron"
+        "ions",
+        "ions"
       ],
       [
         "鐵",
         "iron"
       ],
       [
-        "铜",
-        "copper"
+        "同位素",
+        "isotope"
       ],
       [
-        "銅",
-        "copper"
+        "同位素丰度",
+        "isotope abundance"
       ],
       [
-        "钠",
-        "sodium"
+        "isotopes",
+        "isotopes"
+      ],
+      [
+        "实验室",
+        "lab"
+      ],
+      [
+        "limiting",
+        "limiting"
+      ],
+      [
+        "限量反应物",
+        "limiting reactant"
+      ],
+      [
+        "液体",
+        "liquid"
+      ],
+      [
+        "孤对电子",
+        "lone pair"
+      ],
+      [
+        "质量",
+        "mass"
+      ],
+      [
+        "质量百分比",
+        "mass percent"
+      ],
+      [
+        "melt",
+        "melt"
+      ],
+      [
+        "融化",
+        "melting"
+      ],
+      [
+        "金属键",
+        "metallic bond"
+      ],
+      [
+        "摩尔",
+        "mol"
+      ],
+      [
+        "摩尔质量",
+        "molar mass"
+      ],
+      [
+        "摩尔比",
+        "mole ratio"
+      ],
+      [
+        "分子几何",
+        "molecular geometry"
+      ],
+      [
+        "分子形状",
+        "molecular shape"
+      ],
+      [
+        "分子",
+        "molecule"
+      ],
+      [
+        "molecules",
+        "molecules"
+      ],
+      [
+        "moles",
+        "moles"
+      ],
+      [
+        "净电荷",
+        "net charge"
+      ],
+      [
+        "neutral",
+        "neutral"
+      ],
+      [
+        "中子",
+        "neutron"
+      ],
+      [
+        "neutrons",
+        "neutrons"
+      ],
+      [
+        "氧",
+        "oxygen"
+      ],
+      [
+        "particles",
+        "particles"
+      ],
+      [
+        "百分组成",
+        "percent composition"
+      ],
+      [
+        "元素周期表",
+        "periodic table"
+      ],
+      [
+        "相变",
+        "phase change"
+      ],
+      [
+        "phase changes",
+        "phase changes"
+      ],
+      [
+        "等离子体",
+        "plasma"
+      ],
+      [
+        "polar",
+        "polar"
+      ],
+      [
+        "極性分子",
+        "polar molecule"
+      ],
+      [
+        "極性",
+        "polarity"
+      ],
+      [
+        "质子",
+        "proton"
+      ],
+      [
+        "protons",
+        "protons"
+      ],
+      [
+        "react with",
+        "react with"
+      ],
+      [
+        "reactant",
+        "reactant"
+      ],
+      [
+        "reacting with",
+        "reacting with"
+      ],
+      [
+        "reaction",
+        "reaction"
+      ],
+      [
+        "reacts with",
+        "reacts with"
+      ],
+      [
+        "共振",
+        "resonance"
+      ],
+      [
+        "室温",
+        "room temperature"
+      ],
+      [
+        "安全",
+        "safety"
+      ],
+      [
+        "句子",
+        "sentence"
+      ],
+      [
+        "形狀",
+        "shape"
+      ],
+      [
+        "skin",
+        "skin"
       ],
       [
         "鈉",
         "sodium"
       ],
       [
-        "氯",
-        "chlorine"
+        "固体",
+        "solid"
+      ],
+      [
+        "比热容",
+        "specific heat"
+      ],
+      [
+        "溅",
+        "splash"
+      ],
+      [
+        "state of matter",
+        "state of matter"
+      ],
+      [
+        "物质状态",
+        "states of matter"
+      ],
+      [
+        "化学计量",
+        "stoichiometry"
+      ],
+      [
+        "升华",
+        "sublimation"
+      ],
+      [
+        "理论产量",
+        "theoretical yield"
+      ],
+      [
+        "to form",
+        "to form"
+      ],
+      [
+        "to produce",
+        "to produce"
+      ],
+      [
+        "翻译",
+        "translate"
+      ],
+      [
+        "价电子",
+        "valence electrons"
       ],
       [
         "水",
         "water"
+      ],
+      [
+        "加权平均",
+        "weighted average"
+      ],
+      [
+        "文字方程式",
+        "word equation"
+      ],
+      [
+        "文字",
+        "words"
+      ],
+      [
+        "写出",
+        "write"
+      ],
+      [
+        "攝氏度",
+        "°C"
+      ],
+      [
+        "가중 평균",
+        "가중 평균"
+      ],
+      [
+        "결합",
+        "결합"
+      ],
+      [
+        "고체",
+        "고체"
+      ],
+      [
+        "공명",
+        "공명"
+      ],
+      [
+        "공유 결합",
+        "공유 결합"
+      ],
+      [
+        "과량 반응물",
+        "과량 반응물"
+      ],
+      [
+        "구리",
+        "구리"
+      ],
+      [
+        "균형 맞추기",
+        "균형 맞추기"
+      ],
+      [
+        "그램",
+        "그램"
+      ],
+      [
+        "극성",
+        "극성"
+      ],
+      [
+        "금속 결합",
+        "금속 결합"
+      ],
+      [
+        "기체",
+        "기체"
+      ],
+      [
+        "끓다",
+        "끓다"
+      ],
+      [
+        "끓음",
+        "끓음"
+      ],
+      [
+        "나트륨",
+        "나트륨"
+      ],
+      [
+        "녹다",
+        "녹다"
+      ],
+      [
+        "녹음",
+        "녹음"
+      ],
+      [
+        "눈",
+        "눈"
+      ],
+      [
+        "단어",
+        "단어"
+      ],
+      [
+        "당량점",
+        "당량점"
+      ],
+      [
+        "동위원소",
+        "동위원소"
+      ],
+      [
+        "동위원소 존재비",
+        "동위원소 존재비"
+      ],
+      [
+        "몇 개",
+        "몇 개"
+      ],
+      [
+        "모양",
+        "모양"
+      ],
+      [
+        "몰",
+        "몰"
+      ],
+      [
+        "몰 질량",
+        "몰 질량"
+      ],
+      [
+        "몰비",
+        "몰비"
+      ],
+      [
+        "문장",
+        "문장"
+      ],
+      [
+        "물",
+        "물"
+      ],
+      [
+        "물질의 상태",
+        "물질의 상태"
+      ],
+      [
+        "반응",
+        "반응"
+      ],
+      [
+        "반응물",
+        "반응물"
+      ],
+      [
+        "반응식",
+        "반응식"
+      ],
+      [
+        "백분율 조성",
+        "백분율 조성"
+      ],
+      [
+        "변환",
+        "변환"
+      ],
+      [
+        "분자",
+        "분자"
+      ],
+      [
+        "분자 기하",
+        "분자 기하"
+      ],
+      [
+        "분자 모양",
+        "분자 모양"
+      ],
+      [
+        "분해되어 생성",
+        "분해되어 생성"
+      ],
+      [
+        "비공유 전자쌍",
+        "비공유 전자쌍"
+      ],
+      [
+        "비교",
+        "비교"
+      ],
+      [
+        "비열",
+        "비열"
+      ],
+      [
+        "비편재화된",
+        "비편재화된"
+      ],
+      [
+        "산",
+        "산"
+      ],
+      [
+        "산성",
+        "산성"
+      ],
+      [
+        "산소",
+        "산소"
+      ],
+      [
+        "상 변화",
+        "상 변화"
+      ],
+      [
+        "수산화 이온 농도",
+        "수산화 이온 농도"
+      ],
+      [
+        "수소",
+        "수소"
+      ],
+      [
+        "수소 결합",
+        "수소 결합"
+      ],
+      [
+        "수소 이온 농도",
+        "수소 이온 농도"
+      ],
+      [
+        "승화",
+        "승화"
+      ],
+      [
+        "승화 응결",
+        "승화 응결"
+      ],
+      [
+        "실험식량",
+        "실험식량"
+      ],
+      [
+        "실험실",
+        "실험실"
+      ],
+      [
+        "쓰기",
+        "쓰기"
+      ],
+      [
+        "안전",
+        "안전"
+      ],
+      [
+        "알짜 전하",
+        "알짜 전하"
+      ],
+      [
+        "액체",
+        "액체"
+      ],
+      [
+        "양성자",
+        "양성자"
+      ],
+      [
+        "얼다",
+        "얼다"
+      ],
+      [
+        "얼음",
+        "얼음"
+      ],
+      [
+        "에너지",
+        "에너지"
+      ],
+      [
+        "열",
+        "열"
+      ],
+      [
+        "열량 측정",
+        "열량 측정"
+      ],
+      [
+        "염기",
+        "염기"
+      ],
+      [
+        "염기성",
+        "염기성"
+      ],
+      [
+        "염소",
+        "염소"
+      ],
+      [
+        "와 반응",
+        "와 반응"
+      ],
+      [
+        "원소",
+        "원소"
+      ],
+      [
+        "원자",
+        "원자"
+      ],
+      [
+        "원자 반지름",
+        "원자 반지름"
+      ],
+      [
+        "원자 번호",
+        "원자 번호"
+      ],
+      [
+        "원자가 전자",
+        "원자가 전자"
+      ],
+      [
+        "을 생성하기 위해",
+        "을 생성하기 위해"
+      ],
+      [
+        "을 형성하기 위해",
+        "을 형성하기 위해"
+      ],
+      [
+        "응축",
+        "응축"
+      ],
+      [
+        "이론적 수득량",
+        "이론적 수득량"
+      ],
+      [
+        "이온",
+        "이온"
+      ],
+      [
+        "이온 결합",
+        "이온 결합"
+      ],
+      [
+        "입자",
+        "입자"
+      ],
+      [
+        "전기음성도",
+        "전기음성도"
+      ],
+      [
+        "전자",
+        "전자"
+      ],
+      [
+        "전자 배치",
+        "전자 배치"
+      ],
+      [
+        "주기율표",
+        "주기율표"
+      ],
+      [
+        "중성",
+        "중성"
+      ],
+      [
+        "중성자",
+        "중성자"
+      ],
+      [
+        "증발",
+        "증발"
+      ],
+      [
+        "증발하다",
+        "증발하다"
+      ],
+      [
+        "질량",
+        "질량"
+      ],
+      [
+        "질량 백분율",
+        "질량 백분율"
+      ],
+      [
+        "차이",
+        "차이"
+      ],
+      [
+        "철",
+        "철"
+      ],
+      [
+        "탄소",
+        "탄소"
+      ],
+      [
+        "튀김",
+        "튀김"
+      ],
+      [
+        "평균 원자량",
+        "평균 원자량"
+      ],
+      [
+        "피부",
+        "피부"
+      ],
+      [
+        "한계",
+        "한계"
+      ],
+      [
+        "한계 반응물",
+        "한계 반응물"
+      ],
+      [
+        "화학 물질",
+        "화학 물질"
+      ],
+      [
+        "화학 반응식",
+        "화학 반응식"
+      ],
+      [
+        "화학량론",
+        "화학량론"
       ]
     ],
     "phrases": {
@@ -4552,7 +4785,8 @@
       "Hydrogen-ion concentration must be a positive number. At 25 °C, pH = −log₁₀[H⁺] and pH + pOH = 14.": "氢离子浓度必须为正数。25 °C 时，pH = −log₁₀[H⁺]，且 pH + pOH = 14。",
       "Hydroxide-ion concentration must be a positive number. At 25 °C, pOH = −log₁₀[OH⁻] and pH + pOH = 14.": "氢氧根离子浓度必须为正数。25 °C 时，pOH = −log₁₀[OH⁻]，且 pH + pOH = 14。",
       "Enter a finite pH value. At 25 °C, pH + pOH = 14.": "请输入有限的 pH 值。25 °C 时，pH + pOH = 14。",
-      "Enter a finite pOH value. At 25 °C, pH + pOH = 14.": "请输入有限的 pOH 值。25 °C 时，pH + pOH = 14。"
+      "Enter a finite pOH value. At 25 °C, pH + pOH = 14.": "请输入有限的 pOH 值。25 °C 时，pH + pOH = 14。",
+      ", so every ": ", so every "
     }
   }
 }

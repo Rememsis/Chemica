@@ -3656,287 +3656,489 @@
     "Close site search": "Fermer site rechercher",
     "Search results": "Rechercher résultats",
     "matching results": "matching résultats",
-    "No matching tools or topics found.": "Aucun matching tools ou thèmes found."
+    "No matching tools or topics found.": "Aucun matching tools ou thèmes found.",
+    "Step 3 of 5": "Step 3 of 5",
+    "Step 5 of 5": "Step 5 of 5",
+    "States of matter": "States of matter",
+    "Unit {number} · {title}": "Unit {number} · {title}",
+    "Step 1 of 5": "Step 1 of 5",
+    "Review": "Review",
+    "Step 4 of 5": "Step 4 of 5",
+    "Step 2 of 5": "Step 2 of 5",
+    "Socials": "R?seaux sociaux",
+    "Follow Me on Instagram for Updates!": "Suivez-moi sur Instagram pour conna?tre les nouveaut?s !",
+    "Subscribe on Youtube for Updates!": "Abonnez-vous sur YouTube pour conna?tre les nouveaut?s !",
+    "Updated!": "Mis ? jour !",
+    "New Molecules!": "Nouvelles mol?cules !",
+    "New Topics!": "Nouveaux sujets !",
+    "Chema": "Chema",
+    "Updated Settings!": "Param?tres mis ? jour !",
+    "Explore electrons by energy level": "Explorer les ?lectrons par niveau d??nergie",
+    "elements": "?l?ments",
+    "Shell model · schematic, not to scale": "Mod?le en couches ? sch?ma non ? l??chelle",
+    "*Neutrons are estimated from the rounded standard atomic mass, not a selected isotope. Bohr diagrams are useful introductory models; electrons in atoms are described more accurately by quantum orbitals, not fixed circular paths.": "*Le nombre de neutrons est estim? ? partir de la masse atomique standard arrondie, et non d?un isotope s?lectionn?. Les diagrammes de Bohr sont des mod?les d?introduction utiles ; les ?lectrons des atomes sont d?crits plus pr?cis?ment par des orbitales quantiques, et non par des trajectoires circulaires fixes.",
+    "Choose a molecule to explore its valence electrons, shared bonding pairs, and lone pairs. Each bond line represents one shared pair.": "Choisissez une mol?cule pour explorer ses ?lectrons de valence, ses doublets liants partag?s et ses doublets non liants. Chaque trait de liaison repr?sente une paire partag?e.",
+    "Dots": "Points",
+    "Lines": "Traits",
+    "Neutral molecule · 2D layout": "Mol?cule neutre ? disposition 2D",
+    "— Single bond · two shared electrons": "? Liaison simple ? deux ?lectrons partag?s",
+    "═ Double bond · four shared electrons": "? Liaison double ? quatre ?lectrons partag?s",
+    "≡ Triple bond · six shared electrons": "? Liaison triple ? six ?lectrons partag?s",
+    "These are simplified neutral Lewis structures. Some atoms, such as boron in BF₃, can have fewer than eight electrons; actual bonding may require resonance or more advanced models.": "Il s?agit de structures de Lewis neutres simplifi?es. Certains atomes, comme le bore dans BF?, peuvent avoir moins de huit ?lectrons ; la liaison r?elle peut n?cessiter la r?sonance ou des mod?les plus avanc?s.",
+    "Use Lewis structures and VSEPR to connect electron geometry to real 3D shape—then follow bond dipoles to molecular polarity and intermolecular forces.": "Utilisez les structures de Lewis et la th?orie VSEPR pour relier la g?om?trie ?lectronique ? la forme 3D r?elle, puis suivez les dip?les de liaison pour comprendre la polarit? mol?culaire et les forces intermol?culaires.",
+    "count the domains": "comptez les domaines",
+    "shape matters": "la forme compte",
+    "molecules attract": "les mol?cules s?attirent",
+    "Idealized VSEPR model · not to scale": "Mod?le VSEPR id?alis? ? non ? l??chelle",
+    "Loading 3D model…": "Chargement du mod?le 3D?",
+    "Partial charges": "Charges partielles",
+    "Molecular dipole": "Dip?le mol?culaire",
+    "Lone pairs": "Doublets non liants",
+    "Drag to rotate · scroll to zoom · arrow points toward δ−": "Faites glisser pour faire pivoter ? faites d?filer pour zoomer ? la fl?che pointe vers ??",
+    "Net dipole": "Dip?le net",
+    "Bond dipoles": "Dip?les de liaison",
+    "Valence electrons · bonds · lone pairs": "?lectrons de valence ? liaisons ? doublets non liants",
+    "Shared bonding pair": "Doublet liant partag?",
+    "Each line = one shared pair of electrons": "Chaque trait = une paire d??lectrons partag?e",
+    "VSEPR electron domains": "Domaines ?lectroniques VSEPR",
+    "Repulsion sets the arrangement": "La r?pulsion d?termine la disposition",
+    "Bonding domain": "Domaine liant",
+    "Lone-pair domain": "Domaine non liant",
+    "Multiple bonds count as one domain": "Les liaisons multiples comptent comme un seul domaine",
+    "01 · AXE notation": "01 ? Notation AXE",
+    "Count regions around the center": "Comptez les r?gions autour de l?atome central",
+    "is the central atom;": "est l?atome central ;",
+    "counts atoms bonded to it;": "compte les atomes qui lui sont li?s ;",
+    "counts lone pairs on it. A single, double, or triple bond each counts as one electron domain. For example, H₂O is AX₂E₂.": "compte ses doublets non liants. Chaque liaison simple, double ou triple compte comme un domaine ?lectronique. Par exemple, H?O est AX?E?.",
+    "02 · VSEPR": "02 ? VSEPR",
+    "Electron groups spread apart": "Les groupes d??lectrons s??cartent",
+    "Valence-shell electron-pair repulsion predicts a low-energy arrangement by keeping electron domains apart. Lone pairs occupy more space than bonding pairs, so they compress nearby bond angles. The molecular shape names atom positions, not lone pairs.": "La r?pulsion des paires d??lectrons de la couche de valence pr?dit une disposition de faible ?nergie en maintenant les domaines ?lectroniques ? distance. Les doublets non liants occupent plus d?espace que les doublets liants et compriment donc les angles de liaison voisins. Le nom de la forme mol?culaire d?crit la position des atomes, pas celle des doublets non liants.",
+    "03 · Polarity": "03 ? Polarit?",
+    "Bond dipoles add as vectors": "Les dip?les de liaison s?additionnent comme des vecteurs",
+    "Electronegativity differences make polar bonds. Their directions and the 3D shape determine whether the vectors cancel. A molecule can have polar bonds but no net dipole when symmetry cancels them, as in CO₂ and BF₃.": "Les diff?rences d??lectron?gativit? rendent les liaisons polaires. Leurs directions et la forme 3D d?terminent si les vecteurs s?annulent. Une mol?cule peut avoir des liaisons polaires sans dip?le net si la sym?trie les annule, comme dans CO? et BF?.",
+    "04 · Intermolecular forces": "04 ? Forces intermol?culaires",
+    "Attractions between molecules": "Attractions entre mol?cules",
+    "Dispersion:": "Dispersion :",
+    "present in every substance.": "pr?sente dans toutes les substances.",
+    "Dipole–dipole:": "Dip?le?dip?le :",
+    "between permanent molecular dipoles.": "entre dip?les mol?culaires permanents.",
+    "Hydrogen bonding:": "Liaison hydrog?ne :",
+    "especially strong when H is bonded to N, O, or F and interacts with a lone pair.": "particuli?rement forte lorsque H est li? ? N, O ou F et interagit avec un doublet non liant.",
+    "These are classroom models. Partial charges, dipole magnitudes, bond angles, and 2D projections are qualitative or rounded; actual electron density and molecular behavior are quantum-mechanical. VSEPR is a useful shape predictor, not a complete theory of bonding.": "Ces mod?les sont p?dagogiques. Les charges partielles, les intensit?s des dip?les, les angles de liaison et les projections 2D sont qualitatifs ou arrondis ; la densit? ?lectronique et le comportement mol?culaire r?els rel?vent de la m?canique quantique. La th?orie VSEPR pr?dit utilement la forme, mais ne constitue pas une th?orie compl?te de la liaison.",
+    "Build an": "Construisez une",
+    "AXE molecule.": "mol?cule AXE",
+    "electron domains": "domaines ?lectroniques",
+    "Live": "En direct",
+    "shape updates": "la forme se met ? jour",
+    "2 atoms": "2 atomes",
+    "6 atoms": "6 atomes",
+    "0 pairs": "0 doublet",
+    "4 pairs max": "4 doublets max.",
+    "Idealized VSEPR model": "Mod?le VSEPR id?alis?",
+    "Bonds and central lone pairs": "Liaisons et doublets non liants de l?atome central",
+    "Each bond, including multiple bonds, is one domain": "Chaque liaison, y compris multiple, compte comme un domaine",
+    "thermochemistry.": "thermochimie.",
+    "Track heat in reactions, calculate enthalpy from formation data, and see how temperature influences spontaneity with Gibbs free energy.": "Suivez la chaleur dans les r?actions, calculez l?enthalpie ? partir des donn?es de formation et observez comment la temp?rature influe sur la spontan?it? gr?ce ? l??nergie libre de Gibbs.",
+    "calorimetry": "calorim?trie",
+    "reaction heat": "chaleur de r?action",
+    "spontaneity": "spontan?it?",
+    "Estimate heat absorbed by a solution, then use energy conservation to find the reaction heat.": "Estimez la chaleur absorb?e par une solution, puis utilisez la conservation de l??nergie pour d?terminer la chaleur de r?action.",
+    "solution": "solution",
+    "reaction": "r?action",
+    "Final temperature − initial temperature": "Temp?rature finale ? temp?rature initiale",
+    "Enter standard formation enthalpies. The balanced-reaction coefficients weight every species.": "Saisissez les enthalpies standard de formation. Les coefficients de la r?action ?quilibr?e pond?rent chaque esp?ce.",
+    "ΔH°": "?H?",
+    "Species": "Esp?ce",
+    "Coefficient": "Coefficient",
+    "At constant temperature and pressure, ΔG indicates the thermodynamic direction favored by a process.": "? temp?rature et pression constantes, ?G indique le sens thermodynamique favoris? par un processus.",
+    "Gibbs free-energy change": "Variation de l??nergie libre de Gibbs",
+    "01 · System & surroundings": "01 ? Syst?me et environnement",
+    "Follow the energy boundary": "Suivez la fronti?re ?nerg?tique",
+    "The system is the reaction or process being studied. Heat that leaves the system enters its surroundings, so q": "Le syst?me est la r?action ou le processus ?tudi?. La chaleur qui quitte le syst?me entre dans son environnement, donc q",
+    "system": "syst?me",
+    "surroundings": "environnement",
+    "02 · Enthalpy": "02 ? Enthalpie",
+    "ΔH < 0 means the system releases heat (exothermic); ΔH > 0 means it absorbs heat (endothermic). The sign describes energy flow, not reaction speed.": "?H < 0 signifie que le syst?me lib?re de la chaleur (exothermique) ; ?H > 0 signifie qu?il en absorbe (endothermique). Le signe d?crit le transfert d??nergie, pas la vitesse de r?action.",
+    "03 · Hess’s law": "03 ? Loi de Hess",
+    "Add the steps, add their heat": "Additionnez les ?tapes et leur chaleur",
+    "Enthalpy is a state function. If a target reaction is assembled from other reactions, reverse or scale those equations as needed and add their ΔH values.": "L?enthalpie est une fonction d??tat. Si une r?action cible est construite ? partir d?autres r?actions, inversez ou multipliez ces ?quations au besoin, puis additionnez leurs valeurs de ?H.",
+    "04 · Entropy & spontaneity": "04 ? Entropie et spontan?it?",
+    "Energy and dispersal both matter": "L??nergie et la dispersion comptent toutes deux",
+    "At fixed temperature and pressure, ΔG < 0 favors the forward direction, ΔG > 0 favors the reverse, and ΔG = 0 indicates equilibrium. Spontaneous does not mean fast.": "? temp?rature et pression fixes, ?G < 0 favorise le sens direct, ?G > 0 le sens inverse et ?G = 0 indique l??quilibre. Spontan? ne signifie pas rapide.",
+    "Calculator results use the values and ideal assumptions shown. Calorimetry neglects heat absorbed by the cup; standard formation enthalpies require consistent states and a correctly balanced equation. ΔG predicts thermodynamic favorability, not kinetics.": "Les r?sultats du calculateur utilisent les valeurs et hypoth?ses id?ales affich?es. La calorim?trie n?glige la chaleur absorb?e par le r?cipient ; les enthalpies standard de formation exigent des ?tats coh?rents et une ?quation correctement ?quilibr?e. ?G pr?dit la faveur thermodynamique, pas la cin?tique.",
+    "In the": "au",
+    "science lab.": "laboratoire de sciences.",
+    "Review the safety-contract summaries and browse the equipment inventory before lab. Always follow your signed contract, procedure, and instructor’s directions.": "Consultez les r?sum?s du contrat de s?curit? et l?inventaire du mat?riel avant le laboratoire. Respectez toujours le contrat sign?, la proc?dure et les consignes de l?enseignant.",
+    "Follow your signed Student Safety Contract and your instructor’s directions.": "Respectez le contrat de s?curit? scolaire que vous avez sign? et les consignes de votre enseignant.",
+    "Read the full procedure before lab, follow all written and verbal instructions, and ask if anything is unclear. Never work without the instructor or supervision required by your contract. These summaries do not replace the complete contract, lab procedure, or chemical-specific safety information.": "Lisez la proc?dure compl?te avant le laboratoire, suivez toutes les consignes ?crites et orales et posez des questions si quelque chose n?est pas clair. Ne travaillez jamais sans l?enseignant ni la supervision exig?e par votre contrat. Ces r?sum?s ne remplacent ni le contrat complet, ni la proc?dure de laboratoire, ni les informations de s?curit? propres aux produits chimiques.",
+    "Concise summaries of the supplied Flinn Scientific contract—not a replacement for the complete signed contract or your instructor’s directions.": "R?sum?s concis du contrat fourni par Flinn Scientific ; ils ne remplacent ni le contrat complet sign? ni les consignes de votre enseignant.",
+    "Act responsibly; follow written and verbal directions; ask when unsure. Do not begin until instructed, work alone, engage in horseplay, eat, drink, apply cosmetics, or use lab glassware for food. Keep the work area orderly, aisles clear, and know where safety equipment is located.": "Agissez de mani?re responsable ; suivez les consignes ?crites et orales ; posez des questions en cas de doute. Ne commencez pas avant d?y ?tre autoris? ; ne travaillez pas seul, ne faites pas de chahut, ne mangez pas, ne buvez pas, n?appliquez pas de cosm?tiques et n?utilisez pas de verrerie de laboratoire pour la nourriture. Gardez votre poste en ordre, les all?es d?gag?es et rep?rez le mat?riel de s?curit?.",
+    "Wear the goggles and protective clothing required by the contract and activity. Secure long hair and loose clothing, wear closed-toe shoes, and use any additional protection only as instructed.": "Portez les lunettes et les v?tements de protection exig?s par le contrat et l?activit?. Attachez les cheveux longs et les v?tements amples, portez des chaussures ferm?es et utilisez une protection suppl?mentaire uniquement selon les consignes.",
+    "Prepare by reading the procedure and assigned references. Perform only authorized experiments and steps, use materials as directed, and never leave an active setup unattended unless specifically instructed.": "Pr?parez-vous en lisant la proc?dure et les r?f?rences indiqu?es. Effectuez uniquement les exp?riences et ?tapes autoris?es, utilisez les produits comme indiqu? et ne laissez jamais une installation en fonctionnement sans surveillance, sauf consigne explicite.",
+    "Read container labels and directions before use. Use only assigned chemicals and amounts; never taste or directly smell chemicals, and do not handle them without authorization. If instructed to dilute an acid, add acid to water—never water to acid. Report spills promptly and follow disposal directions.": "Lisez les ?tiquettes et les consignes des r?cipients avant utilisation. Utilisez uniquement les produits et quantit?s attribu?s ; ne go?tez ni ne sentez jamais directement un produit chimique et ne le manipulez pas sans autorisation. Si la dilution d?un acide est demand?e, ajoutez l?acide ? l?eau, jamais l?eau ? l?acide. Signalez rapidement tout d?versement et suivez les consignes d??limination.",
+    "Tell the instructor immediately about every accident, injury, spill, or broken item—even if it seems minor. For a chemical splash on skin or in eyes, immediately flush at the designated safety shower or eyewash for at least 15 minutes and alert the instructor.": "Signalez imm?diatement ? l?enseignant tout accident, blessure, d?versement ou bris, m?me mineur. En cas de projection sur la peau ou dans les yeux, rincez imm?diatement ? la douche de s?curit? ou au lave-yeux pr?vu pendant au moins 15 minutes et avertissez l?enseignant.",
+    "Check glassware and equipment before use; do not use damaged items. Handle glass carefully, keep it away from bench edges, and use the designated container for broken glass. Operate equipment only as demonstrated.": "V?rifiez la verrerie et le mat?riel avant utilisation ; n?utilisez aucun article endommag?. Manipulez la verrerie avec pr?caution, ?loignez-la du bord de la paillasse et placez les morceaux dans le conteneur pr?vu. N?utilisez le mat?riel que comme d?montr?.",
+    "Heat only when authorized and follow the demonstrated setup. Never heat a closed container or leave heating unattended. Keep your face and others away from vessel openings, use the proper holder for hot items, and treat glassware as hot until it has cooled.": "Ne chauffez qu?avec autorisation et suivez le montage d?montr?. Ne chauffez jamais un r?cipient ferm? et ne laissez pas un chauffage sans surveillance. ?loignez les visages des ouvertures, utilisez la pince appropri?e pour les objets chauds et consid?rez la verrerie comme chaude jusqu?? son refroidissement.",
+    "Clean your station, wash your hands, and return equipment as directed. Dispose of chemicals, glass, and other waste only by the assigned method. If you are unsure about a step, stop and ask before continuing.": "Nettoyez votre poste, lavez-vous les mains et remettez le mat?riel ? sa place selon les consignes. ?liminez les produits chimiques, le verre et les autres d?chets uniquement selon la m?thode pr?vue. En cas de doute sur une ?tape, arr?tez-vous et demandez conseil avant de continuer.",
+    "(products) − Σ n ΔH°": "(produits) ? ? n ?H?",
+    "(reactants)": "(r?actifs)",
+    "Pre-lab contract check & incidents": "V?rification pr?-laboratoire du contrat et incidents",
+    "Use this quick reminder before each activity; it does not replace reading and signing the complete contract.": "Utilisez ce rappel rapide avant chaque activit? ; il ne remplace pas la lecture et la signature du contrat complet.",
+    "0 of 7 checked": "0 sur 7 v?rifi?s",
+    "I read the procedure and know to ask the instructor if I do not understand it.": "J?ai lu la proc?dure et sais que je dois demander ? l?enseignant si je ne la comprends pas.",
+    "I am authorized to do this experiment and the instructor or required supervisor is present.": "Je suis autoris? ? r?aliser cette exp?rience et l?enseignant ou le superviseur requis est pr?sent.",
+    "I have the required goggles, protective clothing, and secured hair or loose clothing.": "J?ai les lunettes et les v?tements de protection requis, et mes cheveux ou v?tements amples sont attach?s.",
+    "I know where the safety equipment is and how the contract says to respond to an incident.": "Je sais o? se trouve le mat?riel de s?curit? et comment r?agir ? un incident selon le contrat.",
+    "I know how to handle the assigned chemicals and where each waste type goes.": "Je sais comment manipuler les produits attribu?s et o? ?liminer chaque type de d?chet.",
+    "I checked the glassware and equipment and understand any heating instructions.": "J?ai v?rifi? la verrerie et le mat?riel et je comprends les consignes de chauffage.",
+    "My station is clear; I will not eat, drink, or engage in horseplay in the lab.": "Mon poste est d?gag? ; je ne mangerai ni ne boirai et ne ferai pas de chahut au laboratoire.",
+    "Immediately notify the instructor about accidents, injuries, spills, or broken glass. Follow the contract and your instructor’s directions; do not handle an incident on your own.": "Signalez imm?diatement ? l?enseignant les accidents, blessures, d?versements ou bris de verre. Suivez le contrat et les consignes de l?enseignant ; ne g?rez pas l?incident seul.",
+    "Immediately alert the instructor and flush at the designated safety shower or rinse station for at least 15 minutes, following the contract and instructor’s directions.": "Avertissez imm?diatement l?enseignant et rincez-vous ? la douche de s?curit? ou au poste de rin?age pr?vu pendant au moins 15 minutes, conform?ment au contrat et aux consignes de l?enseignant.",
+    "Immediately alert the instructor and flush at the designated eyewash for at least 15 minutes, following the contract and instructor’s directions.": "Avertissez imm?diatement l?enseignant et rincez-vous au lave-yeux pr?vu pendant au moins 15 minutes, conform?ment au contrat et aux consignes de l?enseignant.",
+    "Tell the instructor and keep clear. Do not pick it up by hand; use the specific broken-glass procedure and container required by your lab.": "Avertissez l?enseignant et restez ? distance. Ne ramassez pas les d?bris ? la main ; suivez la proc?dure sp?cifique pour le verre bris? et utilisez le conteneur pr?vu par le laboratoire.",
+    "Browse the equipment from your supplied inventory, plus a few common lab essentials.": "Parcourez le mat?riel de votre inventaire ainsi que quelques articles courants indispensables au laboratoire.",
+    "0 materials": "0 mat?riel",
+    "Protect eyes from splashes and flying particles. Wear the type and fit required by your lab; regular glasses may not be sufficient.": "Prot?ge les yeux contre les ?claboussures et les particules projet?es. Portez le type de lunettes et l?ajustement exig?s par votre laboratoire ; des lunettes ordinaires peuvent ne pas suffire.",
+    "Provides a protective outer layer when required. Wear, remove, and store it as your instructor directs.": "Fournit une couche ext?rieure de protection lorsqu?elle est n?cessaire. Portez-la, retirez-la et rangez-la selon les consignes de votre enseignant.",
+    "Use only the glove material selected for the specific chemical and task. Gloves are not universal protection; remove and dispose of them as directed.": "Utilisez uniquement le mat?riau de gant choisi pour le produit chimique et la t?che concern?s. Les gants ne prot?gent pas contre tous les risques ; retirez-les et ?liminez-les selon les consignes.",
+    "Useful for holding, mixing, or heating compatible liquids when the procedure allows. Its graduations give approximate—not precise—volume.": "Utile pour contenir, m?langer ou chauffer des liquides compatibles lorsque la proc?dure le permet. Ses graduations donnent un volume approximatif, et non pr?cis.",
+    "Erlenmeyer flask": "Fiole Erlenmeyer",
+    "The narrow neck helps contain splashes while swirling. Do not stopper or heat it unless the procedure specifies the correct setup.": "Son col ?troit limite les ?claboussures lors de l?agitation. Ne le bouchez pas et ne le chauffez pas, sauf si la proc?dure pr?cise le montage appropri?.",
+    "Holds small samples. When warming a tube as instructed, use the correct holder and point its opening away from everyone.": "Contient de petits ?chantillons. Si vous chauffez un tube comme indiqu?, utilisez la pince adapt?e et dirigez son ouverture loin de toute personne.",
+    "Test tube rack": "Portoir pour tubes ? essai",
+    "Handling": "Manipulation",
+    "Keeps test tubes upright and organized. Use a rack suited to the tube size and keep it on a stable surface.": "Maintient les tubes ? essai droits et bien rang?s. Utilisez un portoir adapt? ? leur taille et placez-le sur une surface stable.",
+    "Graduated cylinder": "?prouvette gradu?e",
+    "Measures liquid volume more accurately than a beaker. Place it on a level surface and read the meniscus at eye level.": "Mesure le volume des liquides avec plus de pr?cision qu?un b?cher. Placez-la sur une surface plane et lisez le m?nisque ? hauteur des yeux.",
+    "Balance": "Balance",
+    "Measures mass. Keep the pan clean and dry; use weighing paper or a container and follow instructions for taring and cleanup.": "Mesure la masse. Gardez le plateau propre et sec ; utilisez du papier ou un r?cipient de pes?e et suivez les consignes de tare et de nettoyage.",
+    "Thermometer": "Thermom?tre",
+    "Measures temperature. Avoid using it as a stirring rod, and keep it from contacting the bottom of heated glassware unless directed.": "Mesure la temp?rature. Ne l?utilisez pas comme agitateur et ?vitez qu?il touche le fond de la verrerie chauff?e, sauf indication contraire.",
+    "Dropping pipette (eyedropper)": "Pipette compte-gouttes",
+    "Transfers liquid a few drops at a time; it is not a precision measuring tool. Never pipette by mouth and avoid cross-contamination.": "Transf?re le liquide goutte ? goutte ; ce n?est pas un instrument de mesure de pr?cision. Ne pipetez jamais ? la bouche et ?vitez toute contamination crois?e.",
+    "Scoopula": "Spatule",
+    "Transfers small quantities of solid material. Use a clean, dry tool and do not return excess material to the stock container.": "Transf?re de petites quantit?s de solides. Utilisez un outil propre et sec et ne remettez pas l?exc?dent dans le r?cipient d?origine.",
+    "General-purpose tongs": "Pinces polyvalentes",
+    "Grip designated hot or awkward objects. Use the specific tong type suited to the item rather than substituting tools.": "Saisissent les objets chauds ou difficiles ? manipuler. Utilisez le type de pince adapt? ? l?objet plut?t que de le remplacer par un autre outil.",
+    "Hot plate": "Plaque chauffante",
+    "Provides controlled heating when authorized. Keep flammables away, use compatible glassware, and treat the surface as hot after switching off.": "Fournit une chaleur contr?l?e lorsqu?elle est autoris?e. ?loignez les mati?res inflammables, utilisez une verrerie compatible et consid?rez la surface comme chaude apr?s l?arr?t.",
+    "Wash bottle": "Pissette",
+    "Dispenses the labeled rinse liquid. Check its label first and never assume an unlabeled bottle contains water.": "Distribue le liquide de rin?age indiqu? sur l??tiquette. V?rifiez d?abord celle-ci et ne supposez jamais qu?un flacon non ?tiquet? contient de l?eau.",
+    "Beaker tongs": "Pinces ? b?cher",
+    "Grip beakers designed to fit their curved jaws. Check the grip before lifting and move hot glassware only as instructed.": "Saisissent les b?chers adapt?s ? leurs m?choires courbes. V?rifiez la prise avant de les soulever et ne d?placez la verrerie chaude que selon les consignes.",
+    "Bunsen burner": "Bec Bunsen",
+    "Provides a gas flame for authorized procedures. Tie back hair, secure loose clothing, clear flammables, and never leave a lit burner unattended.": "Fournit une flamme de gaz pour les proc?dures autoris?es. Attachez vos cheveux, maintenez les v?tements amples, ?loignez les produits inflammables et ne laissez jamais un bec allum? sans surveillance.",
+    "Clay triangle": "Triangle d?argile",
+    "Supports a crucible on a ring during heating. Use only in the demonstrated setup and treat it as hot after use.": "Soutient un creuset sur un anneau pendant le chauffage. Utilisez-le uniquement dans le montage d?montr? et consid?rez-le comme chaud apr?s utilisation.",
+    "Crucible & cover": "Creuset et couvercle",
+    "Holds small solid samples during high-temperature procedures. Use only with the prescribed support and heating method.": "Contient de petits ?chantillons solides lors de proc?dures ? haute temp?rature. Utilisez-le uniquement avec le support et la m?thode de chauffage prescrits.",
+    "Crucible tongs": "Pinces ? creuset",
+    "Move a crucible and cover with the tool intended for them. Confirm the grip and use a designated heat-safe resting place.": "D?placez le creuset et son couvercle avec l?outil pr?vu ? cet effet. V?rifiez la prise et utilisez un support r?sistant ? la chaleur pour les d?poser.",
+    "Evaporating dish": "Capsule d??vaporation",
+    "Holds a small amount of liquid for an authorized evaporation procedure. It can become very hot; use the assigned support and handling tool.": "Contient une petite quantit? de liquide pour une ?vaporation autoris?e. Elle peut devenir tr?s chaude ; utilisez le support et l?outil de manipulation pr?vus.",
+    "Flask tongs": "Pinces ? fiole",
+    "Handle flasks of compatible shape when directed. Verify the jaws fit securely before moving any vessel.": "Manipulez les fioles de forme compatible lorsque cela est indiqu?. V?rifiez que les m?choires tiennent bien avant de d?placer un r?cipient.",
+    "Flint lighter": "Allume-gaz ? pierre",
+    "Creates a spark to ignite a burner when the instructor authorizes it. Keep it pointed away from people and use it only as demonstrated.": "Produit une ?tincelle pour allumer un bec lorsque l?enseignant l?autorise. Dirigez-le loin des personnes et utilisez-le uniquement comme d?montr?.",
+    "Funnel": "Entonnoir",
+    "Guides liquids or solids into a narrow opening; with suitable filter paper, it can support filtration. Secure it and avoid overfilling.": "Guide les liquides ou les solides vers une ouverture ?troite ; avec un papier filtre adapt?, il permet une filtration. Fixez-le correctement et ?vitez de trop le remplir.",
+    "Glass stirring rod": "Tige de verre",
+    "Stirs or helps guide a liquid pour when instructed. Check for chips and avoid striking the vessel or using it as a thermometer.": "Agite ou aide ? guider le versement d?un liquide lorsque cela est indiqu?. V?rifiez qu?elle n?est pas ?br?ch?e et ?vitez de cogner le r?cipient ou de l?utiliser comme thermom?tre.",
+    "Mortar & pestle": "Mortier et pilon",
+    "Grinds solid samples when the procedure requires it. Use gentle, controlled pressure and avoid creating dust or contaminating other samples.": "Broie des ?chantillons solides lorsque la proc?dure l?exige. Exercez une pression douce et contr?l?e et ?vitez de produire de la poussi?re ou de contaminer d?autres ?chantillons.",
+    "Petri dish & cover": "Bo?te de P?tri et couvercle",
+    "Holds or covers shallow samples. Use only for the assigned materials and follow the lab’s directions for handling and disposal.": "Contient ou couvre des ?chantillons peu profonds. Utilisez-la uniquement pour les mati?res pr?vues et suivez les consignes du laboratoire pour sa manipulation et son ?limination.",
+    "Retort stand": "Support universel",
+    "Provides a stable support for clamps and apparatus. Secure the base and check every connection before use.": "Fournit un support stable pour les pinces et les montages. Stabilisez la base et v?rifiez tous les raccords avant utilisation.",
+    "Ring clamp": "Anneau de support",
+    "Attaches to a retort stand to support a funnel, wire mesh, or clay triangle. Tighten securely and keep the setup balanced.": "Se fixe ? un support universel pour soutenir un entonnoir, une grille m?tallique ou un triangle d?argile. Serrez-le bien et gardez le montage ?quilibr?.",
+    "Rubber stoppers": "Bouchons en caoutchouc",
+    "Close compatible vessels only when the procedure calls for it. Never stopper a vessel that is being heated or generating gas unless a specified safe setup requires it.": "Ferment les r?cipients compatibles uniquement lorsque la proc?dure le demande. Ne bouchez jamais un r?cipient en cours de chauffage ou de d?gagement gazeux, sauf si un montage s?r pr?cis l?exige.",
+    "Spot plate": "Plaque ? godets",
+    "Holds small, separate drops for microscale observations. Keep wells identified and avoid transferring material between them.": "Contient des gouttes distinctes pour les observations ? microscale. Identifiez les cavit?s et ?vitez de transf?rer de la mati?re de l?une ? l?autre.",
+    "Test tube clamp": "Pince ? tube ? essai",
+    "Secures a test tube to a stand. Adjust it to hold the tube firmly without crushing it and keep it away from the tube opening.": "Fixe un tube ? essai ? un support. R?glez-la pour maintenir le tube fermement sans l??craser et gardez-la ?loign?e de son ouverture.",
+    "Test tube holder": "Pince ? tube ? essai",
+    "Holds a single test tube by hand when directed, including during gentle warming. Keep the tube opening pointed away from everyone.": "Tient un tube ? essai ? la main lorsque cela est indiqu?, notamment pendant un chauffage doux. Dirigez son ouverture loin de toute personne.",
+    "Thermometer clamp": "Pince ? thermom?tre",
+    "Attaches a thermometer or probe to a stand. Secure it without overtightening or damaging the instrument.": "Fixe un thermom?tre ou une sonde ? un support. Maintenez-le sans trop serrer ni endommager l?instrument.",
+    "Tweezers": "Brucelles",
+    "Pick up small objects when the procedure directs. They are not a substitute for the specified chemical-resistant tool or protective equipment.": "Saisissent de petits objets lorsque la proc?dure l?indique. Elles ne remplacent pas l?outil r?sistant aux produits chimiques ni l??quipement de protection sp?cifi?s.",
+    "Watch glass": "Verre de montre",
+    "Covers a beaker or holds a small sample. It is not a sealed lid; use it for heating only if the procedure allows.": "Couvre un b?cher ou contient un petit ?chantillon. Ce n?est pas un couvercle ?tanche ; ne l?utilisez pour chauffer que si la proc?dure le permet.",
+    "Wire mesh": "Grille m?tallique",
+    "Supports compatible labware on a ring and spreads heat. Use only in the demonstrated setup and treat it as hot after heating.": "Soutient la verrerie compatible sur un anneau et r?partit la chaleur. Utilisez-la uniquement dans le montage d?montr? et consid?rez-la comme chaude apr?s chauffage.",
+    "Equipment descriptions are general. Verify compatibility, operating instructions, and hazards for your exact experiment with your instructor, procedure, equipment labels, and Safety Data Sheets.": "Ces descriptions du mat?riel sont g?n?rales. V?rifiez la compatibilit?, le mode d?emploi et les dangers propres ? votre exp?rience avec votre enseignant, la proc?dure, les ?tiquettes du mat?riel et les fiches de donn?es de s?curit?.",
+    "chemical bonds.": "liaisons chimiques.",
+    "Compare ionic, covalent, and metallic bonding, then build a simple pair of atoms to explore how sharing and electron transfer relate to bond polarity.": "Comparez les liaisons ioniques, covalentes et m?talliques, puis construisez une paire simple d?atomes pour explorer le lien entre le partage ou le transfert d??lectrons et la polarit? des liaisons.",
+    "Ionic": "Ionique",
+    "charge attraction": "attraction ?lectrostatique",
+    "Covalent": "Covalente",
+    "shared electrons": "?lectrons partag?s",
+    "Metallic": "M?tallique",
+    "mobile electrons": "?lectrons mobiles",
+    "A chemical bond is an attractive interaction that helps hold atoms or ions together. Bonding is about the distribution and energy of electrons and nuclei—not simply atoms “wanting” a full shell. The three broad introductory models are ionic, covalent, and metallic bonding, with real substances often showing mixed character.": "Une liaison chimique est une interaction attractive qui contribue ? maintenir les atomes ou les ions ensemble. La liaison d?pend de la distribution et de l??nergie des ?lectrons et des noyaux, et non simplement du fait que les atomes ? veulent ? remplir une couche. Les trois grands mod?les d?introduction sont ionique, covalent et m?tallique ; les substances r?elles pr?sentent souvent un caract?re mixte.",
+    "Bond type, bond polarity, molecular polarity, and intermolecular forces describe different things. A polar covalent bond is inside a molecule; hydrogen bonding and other intermolecular forces act between particles.": "Le type de liaison, sa polarit?, la polarit? mol?culaire et les forces intermol?culaires d?crivent des ph?nom?nes diff?rents. Une liaison covalente polaire se trouve dans une mol?cule ; les liaisons hydrog?ne et les autres forces intermol?culaires agissent entre les particules.",
+    "Oppositely charged ions attract": "Les ions de charges oppos?es s?attirent",
+    "In the introductory model, electron transfer produces cations and anions. Their electrostatic attractions extend through a crystal lattice; an ionic solid is not usually made of separate “molecules.”": "Dans le mod?le d?introduction, le transfert d??lectrons produit des cations et des anions. Leurs attractions ?lectrostatiques s??tendent dans un r?seau cristallin ; un solide ionique n?est g?n?ralement pas constitu? de mol?cules isol?es.",
+    "Many ionic compounds have high melting points and conduct electricity when their ions can move in a melt or solution, but not as rigid solids. Actual properties depend on the material.": "De nombreux compos?s ioniques ont un point de fusion ?lev? et conduisent l??lectricit? lorsque leurs ions peuvent se d?placer ? l??tat fondu ou en solution, mais pas ? l??tat solide rigide. Les propri?t?s r?elles d?pendent du mat?riau.",
+    "Example · NaCl(s): Na⁺ and Cl⁻ in a lattice": "Exemple ? NaCl(s) : Na? et Cl? dans un r?seau",
+    "Atoms share electron density": "Les atomes partagent une densit? ?lectronique",
+    "A covalent bond forms when atoms share electron density. One, two, or three shared pairs are commonly represented as single, double, or triple bonds. Bonds can be nonpolar or polar depending on the atoms and their electron distribution.": "Une liaison covalente se forme lorsque des atomes partagent une densit? ?lectronique. Une, deux ou trois paires partag?es sont g?n?ralement repr?sent?es par des liaisons simples, doubles ou triples. Les liaisons peuvent ?tre polaires ou non polaires selon les atomes et la r?partition des ?lectrons.",
+    "Covalent substances may be discrete molecules or extended networks, so their physical properties vary widely.": "Les substances covalentes peuvent former des mol?cules distinctes ou des r?seaux ?tendus ; leurs propri?t?s physiques varient donc consid?rablement.",
+    "Examples · H₂O, O₂, diamond": "Exemples ? H?O, O?, diamant",
+    "Delocalized valence electrons": "?lectrons de valence d?localis?s",
+    "In metals, valence electrons are spread across many atoms rather than assigned to one pair of neighbors. This model helps explain electrical and thermal conductivity, malleability, and ductility.": "Dans les m?taux, les ?lectrons de valence sont r?partis sur de nombreux atomes au lieu d??tre attribu?s ? une seule paire d?atomes voisins. Ce mod?le aide ? expliquer la conductivit? ?lectrique et thermique, la mall?abilit? et la ductilit?.",
+    "Real metallic structure is more nuanced than a simple sea-of-electrons picture, but it is a useful starting model.": "La structure m?tallique r?elle est plus complexe que la simple image d?une mer d??lectrons, mais celle-ci constitue un point de d?part utile.",
+    "Examples · Cu(s), Al(s), Fe(s)": "Exemples ? Cu(s), Al(s), Fe(s)",
+    "Choose two atoms, their electronegativities, and the number of shared electron pairs. This simplified model compares their electronegativity difference; it does not calculate an exact bond energy or polarity.": "Choisissez deux atomes, leurs ?lectron?gativit?s et le nombre de paires d??lectrons partag?es. Ce mod?le simplifi? compare leur diff?rence d??lectron?gativit? ; il ne calcule ni l??nergie ni la polarit? exactes de la liaison.",
+    "Hydrogen (H)": "Hydrog?ne (H)",
+    "Carbon (C)": "Carbone (C)",
+    "Nitrogen (N)": "Azote (N)",
+    "Oxygen (O)": "Oxyg?ne (O)",
+    "Fluorine (F)": "Fluor (F)",
+    "Chlorine (Cl)": "Chlore (Cl)",
+    "Sulfur (S)": "Soufre (S)",
+    "1 · Single bond": "1 ? Liaison simple",
+    "2 · Double bond": "2 ? Liaison double",
+    "3 · Triple bond": "3 ? Liaison triple",
+    "O–F bond": "Liaison O?F",
+    "Single": "Simple",
+    "A polar covalent bond with electron density pulled toward fluorine.": "Liaison covalente polaire dont la densit? ?lectronique est attir?e vers le fluor.",
+    "Model": "Mod?le",
+    "Polar covalent": "Covalente polaire",
+    "Electron-sharing sketch": "Sch?ma de partage des ?lectrons",
+    "Conceptual · not to scale": "Conceptuel ? non ? l??chelle",
+    "Unequal sharing": "Partage in?gal",
+    "Bonding is a continuum": "La liaison forme un continuum",
+    "Electronegativity difference (ΔEN) is a useful classroom guide, not a sharp boundary that determines every bond. Small differences often correspond to more even covalent sharing; larger differences indicate more uneven sharing and ionic character. Context, structure, and measured properties matter—there is no universal cutoff that perfectly classifies every bond.": "La diff?rence d??lectron?gativit? (?EN) est un rep?re p?dagogique utile, pas une fronti?re nette qui d?termine chaque liaison. Les faibles diff?rences correspondent souvent ? un partage covalent plus ?quilibr? ; les diff?rences plus importantes indiquent un partage moins ?quilibr? et un caract?re ionique plus marqu?. Le contexte, la structure et les propri?t?s mesur?es comptent : aucun seuil universel ne classe parfaitement toutes les liaisons.",
+    "More even sharing": "Partage plus ?quilibr?",
+    "More ionic character": "Caract?re ionique plus marqu?",
+    "Uneven sharing within a bond": "Partage in?gal au sein d?une liaison",
+    "A polar covalent bond has an uneven electron distribution. The δ− end is toward the more electronegative atom; δ+ marks the other end.": "Une liaison covalente polaire pr?sente une r?partition in?gale des ?lectrons. L?extr?mit? ?? est du c?t? de l?atome le plus ?lectron?gatif ; ?+ indique l?autre extr?mit?.",
+    "Whole-molecule shape matters": "La forme globale de la mol?cule compte",
+    "A molecule’s bond dipoles combine as vectors. A molecule can have polar bonds but no net dipole when its geometry is sufficiently symmetric, as in CO₂.": "Les dip?les de liaison d?une mol?cule s?additionnent comme des vecteurs. Une mol?cule peut avoir des liaisons polaires sans dip?le net si sa g?om?trie est suffisamment sym?trique, comme dans CO?.",
+    "03 · Bond strength": "03 ? Force de liaison",
+    "Breaking bonds takes energy": "Rompre des liaisons n?cessite de l??nergie",
+    "Bond dissociation energies are energy required to break bonds in a specified chemical environment. Forming bonds releases energy; reaction enthalpy reflects the net balance.": "Les ?nergies de dissociation des liaisons correspondent ? l??nergie n?cessaire pour rompre des liaisons dans un environnement chimique donn?. La formation de liaisons lib?re de l??nergie ; l?enthalpie de r?action refl?te le bilan net.",
+    "Attractions between particles": "Attractions entre particules",
+    "Dispersion, dipole–dipole interactions, and hydrogen bonding are intermolecular attractions, not the same thing as ionic, covalent, or metallic bonds.": "La dispersion, les interactions dip?le?dip?le et les liaisons hydrog?ne sont des attractions intermol?culaires, distinctes des liaisons ioniques, covalentes ou m?talliques.",
+    "Electronegativity values and ΔEN bands are qualitative teaching aids. Bonding in real materials is quantum-mechanical and can have mixed ionic, covalent, and metallic character.": "Les valeurs d??lectron?gativit? et les plages de ?EN sont des rep?res p?dagogiques qualitatifs. Les liaisons dans les mat?riaux r?els rel?vent de la m?canique quantique et peuvent pr?senter un caract?re ionique, covalent et m?tallique mixte.",
+    "01 · Atoms": "01 ? Atomes",
+    "Protons define the element, neutrons distinguish isotopes, and electrons determine the charge of an ion. The mass number is the total number of protons and neutrons.": "Les protons d?finissent l??l?ment, les neutrons distinguent les isotopes et les ?lectrons d?terminent la charge d?un ion. Le nombre de masse est la somme des protons et des neutrons.",
+    "02 · Ions": "02 ? Ions",
+    "02 · Patterns": "02 ? Tendances",
+    "Rows are periods and columns are groups. Elements in a group often have related valence-electron patterns and share some chemical properties.": "Les lignes sont des p?riodes et les colonnes des groupes. Les ?l?ments d?un m?me groupe pr?sentent souvent des configurations d??lectrons de valence apparent?es et certaines propri?t?s chimiques communes.",
+    "03 · Electron shells": "03 ? Couches ?lectroniques",
+    "Use an element’s electron configuration to show how electrons occupy principal energy levels, then relate the outer shell to valence electrons.": "Utilisez la configuration ?lectronique d?un ?l?ment pour montrer comment les ?lectrons occupent les niveaux d??nergie principaux, puis reliez la couche externe aux ?lectrons de valence.",
+    "04 · Valence electrons": "04 ? ?lectrons de valence",
+    "Represent valence electrons as dots, lone pairs as paired dots, and covalent bonds as shared pairs of electrons.": "Repr?sentez les ?lectrons de valence par des points, les doublets non liants par des paires de points et les liaisons covalentes par des paires d??lectrons partag?es.",
+    "05 · Bonds": "05 ? Liaisons",
+    "Ionic bonding describes electrostatic attraction between ions, covalent bonding describes shared electron density, and metallic bonding involves delocalized electrons.": "La liaison ionique d?crit l?attraction ?lectrostatique entre ions, la liaison covalente une densit? ?lectronique partag?e et la liaison m?tallique des ?lectrons d?localis?s.",
+    "06 · Shape": "06 ? Forme",
+    "VSEPR relates the arrangement of electron domains around a central atom to molecular shape. Lone pairs count as domains and can affect bond angles.": "La th?orie VSEPR relie la disposition des domaines ?lectroniques autour d?un atome central ? la forme mol?culaire. Les doublets non liants comptent comme des domaines et peuvent modifier les angles de liaison.",
+    "07 · Energy": "07 ? ?nergie",
+    "Calorimetry estimates heat transfer with q = mcΔT. Enthalpy tracks heat at constant pressure, while Gibbs energy describes thermodynamic favorability under stated conditions—not reaction speed.": "La calorim?trie estime le transfert de chaleur avec q = mc?T. L?enthalpie d?crit la chaleur ? pression constante, tandis que l??nergie de Gibbs d?crit la faveur thermodynamique dans des conditions donn?es, et non la vitesse de r?action.",
+    "08 · Lab": "08 ? Laboratoire",
+    "Follow the written procedure and instructor directions, use required protective equipment, report spills or injuries immediately, and use only the designated waste stream.": "Suivez la proc?dure ?crite et les consignes de l?enseignant, utilisez l??quipement de protection requis, signalez imm?diatement tout d?versement ou toute blessure et utilisez uniquement la fili?re de d?chets pr?vue.",
+    "09 · Matter": "09 ? Mati?re",
+    "Physical properties can be observed without changing a substance’s identity. Chemical properties describe how it can form new substances.": "Les propri?t?s physiques peuvent ?tre observ?es sans modifier l?identit? d?une substance. Les propri?t?s chimiques d?crivent sa capacit? ? former de nouvelles substances.",
+    "Explore properties": "Explorer les propri?t?s",
+    "10 · Chemical change": "10 ? Transformation chimique",
+    "Reactions rearrange atoms into new substances. Read reaction patterns and balance equations by changing coefficients, not formulas.": "Les r?actions r?organisent les atomes pour former de nouvelles substances. Rep?rez les types de r?actions et ?quilibrez les ?quations en modifiant les coefficients, pas les formules.",
+    "Explore chemical reactions": "Explorer les r?actions chimiques",
+    "11 · Stoichiometry": "11 ? St?chiom?trie",
+    "Explore stoichiometry": "Explorer la st?chiom?trie",
+    "12 · Solutions": "12 ? Solutions",
+    "13 · Acids and bases": "13 ? Acides et bases",
+    "Connect proton transfer, pH and pOH, and neutralization in aqueous solutions.": "Reliez le transfert de protons, le pH et le pOH, ainsi que la neutralisation dans les solutions aqueuses.",
+    "14 · Equilibrium": "14 ? ?quilibre",
+    "15 · Reaction rates": "15 ? Vitesse de r?action",
+    "✦ 0 points": "? 0 point",
+    "🔥 0-day streak": "?? S?rie de 0 jour",
+    "Explore ions": "Explorer les ions",
+    "07 · Matter": "07 ? Mati?re",
+    "A characteristic that can be observed or measured without changing a substance’s chemical identity.": "Caract?ristique observable ou mesurable sans modifier l?identit? chimique d?une substance.",
+    "A substance’s ability to form different substances through chemical change.": "Capacit? d?une substance ? former d?autres substances par transformation chimique.",
+    "Intensive property": "Propri?t? intensive",
+    "A property, such as density, that does not depend on the amount of sample.": "Propri?t?, telle que la masse volumique, qui ne d?pend pas de la quantit? d??chantillon.",
+    "Color, density, melting point, and conductivity are physical properties.": "La couleur, la masse volumique, le point de fusion et la conductivit? sont des propri?t?s physiques.",
+    "Flammability and reactivity describe chemical properties.": "L?inflammabilit? et la r?activit? d?crivent des propri?t?s chimiques.",
+    "A physical change alters form or state while the substance’s chemical identity stays the same.": "Une transformation physique modifie la forme ou l??tat, mais l?identit? chimique de la substance reste inchang?e.",
+    "Ice melting is a physical change: the substance remains H₂O.": "La fonte de la glace est une transformation physique : la substance reste H?O.",
+    "08 · Chemical change": "08 ? Transformation chimique",
+    "A chemical reaction forms substances with different chemical compositions.": "Une r?action chimique forme des substances de compositions chimiques diff?rentes.",
+    "09 · Stoichiometry": "09 ? St?chiom?trie",
+    "09 · Energy": "09 ? ?nergie",
+    "10 · Lab-ready habits": "10 ? Bonnes pratiques au laboratoire",
+    "Lab safety": "S?curit? au laboratoire",
+    "11 · Solutions": "11 ? Solutions",
+    "12 · Acids and bases": "12 ? Acides et bases",
+    "13 · Equilibrium": "13 ? ?quilibre",
+    "14 · Reaction rates": "14 ? Vitesse de r?action",
+    "Chema, Your Study Buddy.": "Chema, votre compagnon d??tude.",
+    "Built-in guide mode · Your questions stay private, not anywhere else. · Chema may make mistakes.": "Mode guide int?gr? ? Vos questions restent priv?es et ne sont partag?es nulle part. ? Chema peut se tromper.",
+    "A quick record of what’s new in your chemistry guide.": "Un aper?u rapide des nouveaut?s de votre guide de chimie.",
+    "Version 2.3.1": "Version 2.3.1",
+    "Translation Bug Fixes": "Corrections de bogues de traduction",
+    "Bug fixes to the Korean Language for translating wrong/improper version of Korean": "Corrections de la traduction cor?enne pour rem?dier aux versions incorrectes ou inadapt?es.",
+    "Version 2.3.0": "Version 2.3.0",
+    "Supports 3 New Languages and Added a custom background.": "Prise en charge de 3 nouvelles langues et ajout d?un arri?re-plan personnalis?.",
+    "MAJOR UPDATE": "MISE ? JOUR IMPORTANTE",
+    "Added 3 New Supported Languages, French, Korean, and Japanese! (It may still be incomplete) Added a feature where you can upload an image as your background for the site. Redesigned the Learning Path with sub-lessons, and added a custom feature for the periodic table. Bug fix to the interactive ionic formula.": "Ajout de 3 nouvelles langues : le fran?ais, le cor?en et le japonais (la traduction peut ?tre incompl?te). Ajout d?une fonction permettant d?utiliser une image comme arri?re-plan du site. Refonte du parcours d?apprentissage avec des sous-le?ons et ajout d?une fonction personnalis?e pour le tableau p?riodique. Correction d?un bogue dans la formule ionique interactive.",
+    "Version 2.2.0": "Version 2.2.0",
+    "Added More Lessons/Topics to Sections, redesigned Liquid Glass, removed Jiggles, and introducing a new feature: Pop-out.": "Ajout de le?ons et de sujets aux sections, refonte de Liquid Glass, suppression des effets de mouvement et lancement d?une nouvelle fonction : l?affichage d?tach?.",
+    "Suggested by a User": "Suggestion d?un utilisateur",
+    "Added more information to \"Types of Bonds\" and \"Chemical Reactions\" Added a search bar to find the topics you want, and made the liquid glass more \"liquidy\", and removed the jiggle effects. Now Chemicafe can be a pop-out so you can do your homework while being able to use tools to help you with your work. Fixed bugs for overlapping in the Molarity calculator.": "Ajout d?informations sur ? Types de liaisons ? et ? R?actions chimiques ?, d?une barre de recherche pour trouver les sujets souhait?s et d?un effet Liquid Glass plus fluide ; suppression des effets de mouvement. Chemicafe peut d?sormais s?ouvrir dans une fen?tre d?tach?e pour faire ses devoirs tout en utilisant les outils d?aide. Correction de probl?mes de chevauchement dans le calculateur de molarit?.",
+    "Version 2.1.0": "Version 2.1.0",
+    "Added More Molecules and redesigned Periodic table and AXE builder": "Ajout de mol?cules et refonte du tableau p?riodique et du constructeur AXE.",
+    "Added More Molecules to 3 Sections and changed AXE builder to use AXE, not other elements to avoid impossible molecules. Redesigned the Periodic Table to have minimal and full versions. Chema can now form chemical equation and sentences from your equation/sentences": "Ajout de mol?cules dans 3 sections et modification du constructeur AXE pour qu?il utilise AXE plut?t que d?autres ?l?ments, afin d??viter les mol?cules impossibles. Refonte du tableau p?riodique avec des versions minimale et compl?te. Chema peut d?sormais g?n?rer des ?quations et des phrases chimiques ? partir de vos ?quations ou phrases.",
+    "Version 2.0.3": "Version 2.0.3",
+    "Updated Periodic Table": "Mise ? jour du tableau p?riodique",
+    "Suggested by Ryan Liu": "Suggestion de Ryan Liu",
+    "Added density and information facts for elements. Bug fixes to overlapping inputs": "Ajout de donn?es de masse volumique et d?informations sur les ?l?ments. Correction de probl?mes de chevauchement des champs de saisie.",
+    "Version 2.0.2": "Version 2.0.2",
+    "New settings": "Nouveaux param?tres",
+    "Added a transparency and liquid slider to change the intensity. Also add a reduce motion": "Ajout de r?glages de transparence et de fluidit?, ainsi que d?une option de r?duction des animations.",
+    "Version 2.0.1": "Version 2.0.1",
+    "Bug Fix to Virtual Lab Sandbox": "Correction de bogues du laboratoire virtuel",
+    "Fixed the Virtual Sandbox due to limited \"Mix Predictions\" and improved the Site Guide.": "Correction du laboratoire virtuel, dont les pr?dictions ? Mix Predictions ? ?taient limit?es, et am?lioration du guide du site.",
+    "Version 2.0.0": "Version 2.0.0",
+    "UI Overhaul and Added 5 New Tools": "Refonte de l?interface et ajout de 5 nouveaux outils",
+    "Redesigned the entire site to glassmorphic design, added 5 new themes, and added 2 New tools for Stoichiometry, added a Acids, bases & pH and Solutions & solubility section, with a interactive virtual sandbox (beta 1). Improved Chema (Beta 4), and added a streak to learning path. If you want to save your progress accross platforms, theres now a feature where you can copy a unique code and paste it into your other devices, which will load EVERY progress and setting you had on the previous device. Updated the reset phrase to \"Reset_Progress\" avoiding confusions": "Refonte compl?te du site avec un design en verre d?poli, ajout de 5 nouveaux th?mes et de 2 outils de st?chiom?trie, ainsi que des sections ? Acides, bases et pH ? et ? Solutions et solubilit? ?, avec un laboratoire virtuel interactif (b?ta 1). Am?lioration de Chema (b?ta 4) et ajout d?une s?rie dans le parcours d?apprentissage. Vous pouvez d?sormais transf?rer votre progression et vos param?tres entre appareils en copiant un code unique sur l?autre appareil ; celui-ci chargera TOUT le contenu et les param?tres de l?appareil pr?c?dent. La phrase de r?initialisation est devenue ? Reset_Progress ? pour ?viter toute confusion.",
+    "Version 1.5.5": "Version 1.5.5",
+    "Anion Valance fix": "Correction de la valence des anions",
+    "Fixed a bug where Hydride ion (H⁻ anion-ion) had 8 valance electrons instead of 2": "Correction d?un bogue qui attribuait 8 ?lectrons de valence ? l?ion hydrure (anion H?) au lieu de 2.",
+    "Version 1.5.4": "Version 1.5.4",
+    "Moved Socials": "D?placement de la section des r?seaux sociaux",
+    "Moved Socials To the sidebar, and added a Youtube Page (Yes we have a Youtube Channel now!)": "D?placement des r?seaux sociaux dans la barre lat?rale et ajout d?une page YouTube (oui, nous avons maintenant une cha?ne YouTube !).",
+    "Polished Flashcard Count and Bug Fixes": "Am?lioration du d?compte des cartes m?moire et corrections de bogues",
+    "Improved the flashcard count display and fixed several bugs, like spectrum confusion for Elements 104-118, Periodic Table dissappearing all of a sudden, and dropdowns not working.": "Am?lioration de l?affichage du nombre de cartes et correction de plusieurs bogues, notamment une confusion de spectre pour les ?l?ments 104?118, la disparition soudaine du tableau p?riodique et des menus d?roulants d?fectueux.",
+    "Renamed Chemica to Chemicafe and Added 1000+ Questions.": "Chemica a ?t? renomm? Chemicafe et plus de 1 000 questions ont ?t? ajout?es.",
+    "Renamed the Site to Chemica, and added more than 1000 questions to lessons, quizzes, and flashcards. Add 4 New Themes. Impossible AXE molecules (NF4, AX4E2): patched. Flashcards Not Showing Up: patched.": "Le site a ?t? renomm? Chemica et plus de 1 000 questions ont ?t? ajout?es aux le?ons, aux quiz et aux cartes m?moire. Ajout de 4 nouveaux th?mes. Correction des mol?cules AXE impossibles (NF4, AX4E2) et du probl?me d?affichage des cartes m?moire.",
+    "Ions Section and Multiple Bugs": "Section sur les ions et plusieurs corrections",
+    "NEW SECTION": "NOUVELLE SECTION",
+    "Added a Ions Section with Monoatomic ions and Polyatomic ions and added more questions. Multiple bug fix for the following: Impossible AXE/Molecular Structures (NF6), Translation issues, Lewis Diagrams for Outer Elements in Group 17 with no lone pairs, and Flashcards having questions that wasn't answerable.": "Ajout d?une section sur les ions monoatomiques et polyatomiques, ainsi que de nouvelles questions. Correction de plusieurs bogues : structures AXE/mol?culaires impossibles (NF6), probl?mes de traduction, diagrammes de Lewis d??l?ments du groupe 17 sans doublets non liants et questions de cartes m?moire auxquelles il ?tait impossible de r?pondre.",
+    "Version 1.5.0": "Version 1.5.0",
+    "Added a Stoichiometry and the Mole lesson, and a States of Matter page with an interactive particle explorer. Chema can now explain phase changes, balance equations, and solve more mole calculations. Fixed a bug where there was 6 lone pairs on the chlorine atom for CH₃Cl": "Ajout d?une le?on sur la st?chiom?trie et la mole, ainsi que d?une page sur les ?tats de la mati?re avec un explorateur interactif de particules. Chema peut d?sormais expliquer les changements d??tat, ?quilibrer des ?quations et r?soudre davantage de calculs de quantit? de mati?re. Correction d?un bogue qui affichait 6 doublets non liants sur l?atome de chlore de CH?Cl.",
+    "Version 1.4.2": "Version 1.4.2",
+    "More Bug Fixes": "Autres corrections de bogues",
+    "The spectrum not showing up is patched; included an API. The ability to add 3 bonds to oxygen is patched. Rearranged Practice Quiz so numbers matched the Learning Path and Lessons. Properties and Reaction have been split, so more data can be fitted. Issues with translation not functioning properly is patched.": "Correction du probl?me d?affichage du spectre et ajout d?une API. Correction de la possibilit? d?attribuer 3 liaisons ? l?oxyg?ne. R?organisation du quiz d?entra?nement pour faire correspondre les num?ros au parcours d?apprentissage et aux le?ons. S?paration des sections sur les propri?t?s et les r?actions pour int?grer davantage de donn?es. Correction de probl?mes de fonctionnement des traductions.",
+    "Version 1.4.1": "Version 1.4.1",
+    "Bug Fixes": "Corrections de bogues",
+    "Fixed a bug where you are able to select double and triple bonds when hydrogen was selected, and translation issues.": "Correction d?un bogue qui permettait de s?lectionner des liaisons doubles et triples lorsque l?hydrog?ne ?tait s?lectionn?, ainsi que de probl?mes de traduction.",
+    "Version 1.4.0": "Version 1.4.0",
+    "New Learning Path and Flashcard Mode and more Bug Fixes": "Nouveau parcours d?apprentissage, mode cartes m?moire et autres corrections",
+    "Introducing a Learning Path to help you learn the concepts, or review if you forget, and a Flashcard Mode to review key concepts. Chema is now in beta 2, introducing more features. Multiple bug fixes regarding translation in questions, Chema, and descriptions, and Element taking up entire screen with the spectrum not showing data. Fixed the Guide so that it doesnt take up the entire screen. Language selection is also added on the welcome screen for first time users.": "Pr?sentation d?un parcours d?apprentissage pour d?couvrir ou r?viser les notions, et d?un mode cartes m?moire pour revoir les concepts cl?s. Chema passe en b?ta 2 avec de nouvelles fonctions. Correction de plusieurs bogues de traduction dans les questions, Chema et les descriptions, ainsi que d?un probl?me o? un ?l?ment occupait tout l??cran sans afficher de donn?es de spectre. Correction du guide qui occupait tout l??cran. Ajout du choix de la langue sur l??cran d?accueil pour les nouveaux visiteurs.",
+    "Version 1.3.0": "Version 1.3.0",
+    "Four Supported Languages! Plus a Welcome Popup": "Quatre langues disponibles et une fen?tre d?accueil !",
+    "Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users with a guide. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema's functionality. Included more questions and added a \"Show Periodic Table\" feature for questions that may require it.": "Le site est d?sormais disponible en anglais, espagnol, chinois simplifi? et chinois traditionnel. Ajout d?un message de bienvenue avec un guide pour les nouveaux visiteurs. Correction de probl?mes qui coupaient le menu en haut ou en bas et am?lioration de Chema. Ajout de questions et d?une fonction ? Afficher le tableau p?riodique ? pour les questions qui le n?cessitent.",
+    "Version 1.2.1": "Version 1.2.1",
+    "Bug fixes to Menu and more science lab rules/equipment": "Corrections du menu et ajout de r?gles et de mat?riel de laboratoire",
+    "Fixed issues with the menu navigation and updated science lab rules and equipment information.": "Correction de la navigation du menu et mise ? jour des informations sur les r?gles et le mat?riel du laboratoire de sciences.",
+    "Version 1.2.0": "Version 1.2.0",
+    "New Menu Layout and More Tools, Added 3D interactive models instead of 2D": "Nouvelle disposition du menu et nouveaux outils ; mod?les interactifs 3D au lieu de 2D",
+    "Easily Navigate through the lessons. Also added new resources and new rules for science labs. Switched to Interactive 3D models instead of 2D.": "Naviguez facilement parmi les le?ons. Ajout de ressources et de r?gles pour les laboratoires de sciences. Remplacement des mod?les 2D par des mod?les interactifs 3D.",
+    "Version 1.1.0": "Version 1.1.0",
+    "Meet Chema, your study helper": "D?couvrez Chema, votre assistant d??tude",
+    "Beta": "B?ta",
+    "Ask chemistry questions, get guided explanations, and jump straight to the matching lesson.": "Posez vos questions de chimie, obtenez des explications guid?es et acc?dez directement ? la le?on correspondante.",
+    "Version 1.0.0": "Version 1.0.0",
+    "Released to Public": "Lancement public",
+    "First Release": "Premi?re version",
+    "Initial Release to Public": "Premi?re mise ? disposition du public",
+    "Have a suggestion, found something that needs a fix, or just want to say hello? I’d love to hear from you.": "Une suggestion, un probl?me ? signaler ou simplement envie de dire bonjour ? N?h?sitez pas ? m??crire.",
+    "Your default email app will open with a message addressed to the site owner. Add your feedback and send it when you’re ready.": "Votre application de messagerie par d?faut s?ouvrira avec un message adress? au responsable du site. Ajoutez vos commentaires et envoyez-le quand vous le souhaitez.",
+    "Hello!": "Bonjour !",
+    "Me and the snow": "Moi et la neige",
+    "About Me": "? propos de moi",
+    "Hey! I’m Parker Lu, a high school student and the developer behind the website you’re on right now. I’ve been developing for about two years, mostly with Python, HTML, and CSS. I also know some JavaScript and C++, although C++ and I are still working on our relationship.": "Bonjour ! Je suis Parker Lu, lyc?en et d?veloppeur du site que vous consultez. Je d?veloppe depuis environ deux ans, principalement en Python, HTML et CSS. Je connais aussi un peu JavaScript et C++, m?me si C++ et moi devons encore am?liorer notre relation.",
+    "So, why did I build Chemicafe? I got tired of clicking on sites promising “chemistry practice” only to find a paywall, a request for my personal information, or questions that apparently missed chemistry class entirely.": "Alors, pourquoi ai-je cr?? Chemicafe ? J?en avais assez de cliquer sur des sites promettant des ? exercices de chimie ? pour tomber sur un p?age, une demande de renseignements personnels ou des questions qui semblaient n?avoir jamais assist? ? un cours de chimie.",
+    "Chemicafe is my answer: free, accurate, interactive chemistry content without the unnecessary hassle. No payments. No personal information required. No pop-ups standing between you and understanding what electrons are up to.": "Chemicafe est ma r?ponse : du contenu de chimie gratuit, exact et interactif, sans tracas inutiles. Aucun paiement. Aucune donn?e personnelle requise. Aucune fen?tre surgissante pour vous emp?cher de comprendre ce que font les ?lectrons.",
+    "Whether you’re reviewing ahead of time or cramming for tomorrow’s test, Chemicafe is here to help—because chemistry already has enough barriers without an “Enter your credit card” button.": "Que vous r?visiez ? l?avance ou ? la derni?re minute pour l?examen de demain, Chemicafe est l? pour vous aider : la chimie comporte d?j? assez d?obstacles sans bouton ? Saisissez votre carte de cr?dit ?.",
+    "Click here!": "Cliquez ici !",
+    "Adjust the reading and visualization experience. Your preferences are saved in this browser.": "Ajustez l?exp?rience de lecture et de visualisation. Vos pr?f?rences sont enregistr?es dans ce navigateur.",
+    "Scales the page interface, including text and controls.": "Redimensionne l?interface de la page, y compris le texte et les commandes.",
+    "Changes element tile height, spacing, and labels.": "Modifie la hauteur, l?espacement et les ?tiquettes des cases des ?l?ments.",
+    "Changes the display area and scale of interactive diagrams and atom models.": "Modifie la zone d?affichage et l??chelle des diagrammes interactifs et des mod?les atomiques.",
+    "Chemicafe Original": "Chemicafe original",
+    "Ocean": "Oc?an",
+    "Choose the accent and background palette used across the guide.": "Choisissez les couleurs d?accentuation et d?arri?re-plan du guide.",
+    "Pick a custom page background color. Changing the theme resets it to that theme’s default.": "Choisissez une couleur personnalis?e pour l?arri?re-plan de la page. Le changement de th?me r?tablit l?arri?re-plan par d?faut de ce th?me.",
+    "Glass transparency": "Transparence du verre",
+    "Makes glass surfaces more transparent while keeping text fully opaque.": "Rend les surfaces vitr?es plus transparentes tout en gardant le texte enti?rement opaque.",
+    "Reset your progress and usage to restore Chemicafe to its factory settings. This removes saved learning progress, quiz results, study streak, display preferences, language choice, and onboarding preferences from this browser.": "R?initialisez votre progression et votre utilisation pour r?tablir les param?tres d?usine de Chemicafe. Cette op?ration supprime de ce navigateur la progression d?apprentissage enregistr?e, les r?sultats des quiz, la s?rie d??tude, les pr?f?rences d?affichage, la langue et les pr?f?rences de bienvenue.",
+    "Learn how physical and chemical properties describe a substance and help identify, compare, and choose materials.": "D?couvrez comment les propri?t?s physiques et chimiques d?crivent une substance et aident ? identifier, comparer et choisir des mat?riaux.",
+    "mass to amount": "de la masse ? la quantit? de mati?re",
+    "Divide the sample mass by its molar mass:": "Divisez la masse de l??chantillon par sa masse molaire :",
+    ". For example, 36.0 g H₂O ÷ 18.02 g/mol ≈ 2.00 mol H₂O.": ". Par exemple, 36.0 g de H?O ? 18.02 g/mol ? 2.00 mol de H?O.",
+    "Multiply amount by molar mass:": "Multipliez la quantit? de mati?re par la masse molaire :",
+    ". For example, 0.50 mol NaCl × 58.44 g/mol = 29.22 g NaCl.": ". Par exemple, 0.50 mol de NaCl ? 58.44 g/mol = 29.22 g de NaCl.",
+    "Multiply by Avogadro’s constant:": "Multipliez par la constante d?Avogadro :",
+    ". For example, 0.50 mol H₂O contains about 3.01 × 10²³ molecules.": ". Par exemple, 0.50 mol de H?O contient environ 3.01 ? 10?? mol?cules.",
+    "Divide the particle count by Avogadro’s constant:": "Divisez le nombre de particules par la constante d?Avogadro :",
+    ". State which entities you are counting.": ". Pr?cisez les entit?s compt?es.",
+    "neutral compounds": "compos?s neutres",
+    "at 25 °C": "? 25 ?C",
+    "pH against sodium hydroxide volume, with the equivalence point and current titration volume marked.": "pH en fonction du volume d?hydroxyde de sodium, avec indication du point d??quivalence et du volume actuel de titrage.",
+    "Equivalence at 25.0 mL": "?quivalence ? 25.0 mL",
+    "red · acidic": "rouge ? acide",
+    "Lab equipment guide": "Guide du mat?riel de laboratoire",
+    "Illustration · designs vary by lab": "Illustration ? les mod?les varient selon les laboratoires",
+    "What it’s for": "Utilisation",
+    "Using it carefully": "Pr?cautions d?utilisation",
+    "After use": "Apr?s utilisation",
+    "Follow the procedure, equipment label, and instructor’s directions. Check chemical compatibility and the relevant Safety Data Sheet; this illustration is a schematic, not an operating instruction.": "Suivez la proc?dure, l??tiquette du mat?riel et les consignes de l?enseignant. V?rifiez la compatibilit? chimique et consultez la fiche de donn?es de s?curit? correspondante ; cette illustration est sch?matique et ne constitue pas un mode d?emploi.",
+    "Quiz reference": "R?f?rence pour le quiz",
+    "Use the element positions and atomic numbers as a reference. Select an element for its mass and family.": "Utilisez la position et le num?ro atomique des ?l?ments comme r?f?rence. S?lectionnez un ?l?ment pour consulter sa masse et sa famille.",
+    "Select an element to see its atomic number, standard atomic mass, and family.": "S?lectionnez un ?l?ment pour afficher son num?ro atomique, sa masse atomique standard et sa famille.",
+    "Atomic mass is an abundance-weighted average for naturally occurring isotopes, so it is usually not a whole number. Lanthanides and actinides are shown in the two rows below the main table.": "La masse atomique est une moyenne pond?r?e par l?abondance des isotopes naturels ; elle n?est donc g?n?ralement pas un nombre entier. Les lanthanides et les actinides sont pr?sent?s dans les deux rang?es sous le tableau principal.",
+    "Made for the endlessly curious. An independent field guide to the world of chemistry.": "Con?u pour les esprits insatiablement curieux. Un guide de terrain ind?pendant sur le monde de la chimie.",
+    "Element names follow IUPAC ↗": "Les noms des ?l?ments suivent les recommandations de l?IUPAC ?",
+    "What’s new": "Nouveaut?s",
+    "Beta 2": "B?ta 2",
+    "Beta 5": "B?ta 5",
+    "6.02214076 ? 10?? entities": "6.02214076 ? 10?? entit?s",
+    "2H?O = 4 H atoms + 2 O atoms": "2H?O = 4 atomes de H + 2 atomes de O"
   },
   "ui": {
     "welcome.kicker": "Bienvenue sur Chemicafe",
     "welcome.title": "Un guide pratique de chimie.",
     "welcome.description": "Explorez les constituants de la matière, expérimentez avec des modèles interactifs et apprenez à votre rythme.",
+    "support.tab": "Me soutenir",
+    "support.eyebrow": "Chaque geste compte",
+    "support.title": "Soutenez mon travail.",
+    "support.description": "J’ai créé Chemicafe pour rendre l’apprentissage de la chimie gratuit et accessible. Si le site vous a été utile, vous pouvez soutenir mon travail par un don facultatif. Chaque contribution m’aide à continuer à l’améliorer. Merci d’être là.",
+    "support.heading": "Merci de soutenir Chemicafe",
+    "support.note": "Les dons sont entièrement facultatifs et Chemicafe restera gratuit.",
+    "support.button": "Faire un don",
+    "support.popup.kicker": "Un mot de ma part",
+    "support.popup.title": "Pourriez-vous soutenir mon travail ?",
+    "support.popup.description": "J’ai créé Chemicafe pour rendre l’apprentissage de la chimie gratuit et accessible. Si le site vous a été utile, un don facultatif m’aide à continuer à l’améliorer. Aucune obligation : merci d’apprendre avec moi.",
+    "support.popup.later": "Peut-être plus tard",
     "site.metaDescription": "Explorez le tableau périodique, les modèles interactifs de Bohr et de Lewis, les formes moléculaires, les liaisons chimiques et les leçons de chimie avec Chemicafe."
   },
   "chema": {
     "terms": [
       [
-        "comment nombreux",
-        "how many"
+        " and ",
+        " and "
       ],
       [
-        "comment nombreux",
-        "how many"
+        " decomposes into ",
+        " decomposes into "
       ],
       [
-        "comment nombreux",
-        "how many"
+        " produce ",
+        " produce "
       ],
       [
-        "splash",
-        "splash"
+        " react ",
+        " react "
       ],
       [
-        "splash",
-        "splash"
-      ],
-      [
-        "eyes",
-        "eyes"
-      ],
-      [
-        "skin",
-        "skin"
-      ],
-      [
-        "chimique",
-        "chemical"
-      ],
-      [
-        "chimique équation",
-        "chemical equation"
-      ],
-      [
-        "équation",
-        "equation"
-      ],
-      [
-        "réaction",
-        "reaction"
-      ],
-      [
-        "words",
-        "words"
-      ],
-      [
-        "sentence",
-        "sentence"
-      ],
-      [
-        "sentence",
-        "sentence"
-      ],
-      [
-        "écrire",
-        "write"
-      ],
-      [
-        "écrire",
-        "write"
-      ],
-      [
-        "translate",
-        "translate"
-      ],
-      [
-        "translate",
-        "translate"
-      ],
-      [
-        "réaction avec",
-        "reacting with"
-      ],
-      [
-        "réagit avec",
-        "reacts with"
-      ],
-      [
-        "réagir avec",
-        "react with"
-      ],
-      [
-        "à produire",
-        "to produce"
-      ],
-      [
-        "à former",
-        "to form"
-      ],
-      [
-        "se décompose into",
-        "decomposes into"
-      ],
-      [
-        "states de matière",
-        "states of matter"
-      ],
-      [
-        "states de matière",
-        "states of matter"
-      ],
-      [
-        "state de matière",
-        "state of matter"
-      ],
-      [
-        "phase variation",
-        "phase change"
-      ],
-      [
-        "phase variation",
-        "phase change"
-      ],
-      [
-        "phase changes",
-        "phase changes"
-      ],
-      [
-        "solide",
-        "solid"
-      ],
-      [
-        "solide",
-        "solid"
-      ],
-      [
-        "liquide",
-        "liquid"
-      ],
-      [
-        "liquide",
-        "liquid"
-      ],
-      [
-        "gaz",
-        "gas"
-      ],
-      [
-        "gaz",
-        "gas"
-      ],
-      [
-        "particles",
-        "particles"
-      ],
-      [
-        "ice",
-        "ice"
-      ],
-      [
-        "melting",
-        "melting"
-      ],
-      [
-        "melt",
-        "melt"
-      ],
-      [
-        "freezing",
-        "freezing"
-      ],
-      [
-        "freeze",
-        "freeze"
-      ],
-      [
-        "evaporation",
-        "evaporation"
-      ],
-      [
-        "evaporate",
-        "evaporate"
-      ],
-      [
-        "boiling",
-        "boiling"
-      ],
-      [
-        "boiling",
-        "boiling"
-      ],
-      [
-        "boiling",
-        "boiling"
-      ],
-      [
-        "boil",
-        "boil"
-      ],
-      [
-        "condensation",
-        "condensation"
-      ],
-      [
-        "sublimation",
-        "sublimation"
-      ],
-      [
-        "deposition",
-        "deposition"
-      ],
-      [
-        "comparer",
-        "compare"
-      ],
-      [
-        "différence",
-        "difference"
-      ],
-      [
-        "équilibrer",
-        "balance"
-      ],
-      [
-        "équilibrer",
-        "balance"
-      ],
-      [
-        "moyenne atomique masse",
-        "average atomic mass"
-      ],
-      [
-        "stoichiometry",
-        "stoichiometry"
-      ],
-      [
-        "mole rapport",
-        "mole ratio"
-      ],
-      [
-        "limitant réactif",
-        "limiting reactant"
-      ],
-      [
-        "pourcentage composition",
-        "percent composition"
-      ],
-      [
-        "masse pourcentage",
-        "mass percent"
-      ],
-      [
-        "théorique rendement",
-        "theoretical yield"
-      ],
-      [
-        "en excès réactif",
-        "excess reactant"
-      ],
-      [
-        "equivalence point",
-        "equivalence point"
-      ],
-      [
-        "hydrogène ion concentration",
-        "hydrogen ion concentration"
-      ],
-      [
-        "hydroxide concentration",
-        "hydroxide concentration"
-      ],
-      [
-        "acids",
-        "acids"
-      ],
-      [
-        "bases",
-        "bases"
+        " to produce ",
+        " to produce "
       ],
       [
         "acide",
@@ -3947,104 +4149,304 @@
         "acidic"
       ],
       [
-        "basique",
-        "basic"
+        "acids",
+        "acids"
       ],
       [
-        "basique",
-        "basic"
-      ],
-      [
-        "resonance",
-        "resonance"
-      ],
-      [
-        "delocalized",
-        "delocalized"
-      ],
-      [
-        "valence électrons",
-        "valence electrons"
-      ],
-      [
-        "net charge",
-        "net charge"
-      ],
-      [
-        "convert",
-        "convert"
-      ],
-      [
-        "lab",
-        "lab"
-      ],
-      [
-        "safety",
-        "safety"
-      ],
-      [
-        "°C",
-        "°C"
-      ],
-      [
-        "weighted moyenne",
-        "weighted average"
+        "atome",
+        "atom"
       ],
       [
         "atomique number",
         "atomic number"
       ],
       [
-        "molaire masse",
-        "molar mass"
+        "atomique radius",
+        "atomic radius"
       ],
       [
-        "formule masse",
-        "formula mass"
+        "atomes",
+        "atoms"
       ],
       [
-        "specific chaleur",
-        "specific heat"
+        "moyenne atomique masse",
+        "average atomic mass"
+      ],
+      [
+        "équilibrer",
+        "balance"
+      ],
+      [
+        "base",
+        "base"
+      ],
+      [
+        "bases",
+        "bases"
+      ],
+      [
+        "basique",
+        "basic"
+      ],
+      [
+        "boil",
+        "boil"
+      ],
+      [
+        "boiling",
+        "boiling"
+      ],
+      [
+        "liaison",
+        "bond"
       ],
       [
         "calorimetry",
         "calorimetry"
       ],
       [
-        "électron configuration",
-        "electron configuration"
+        "carbon",
+        "carbon"
       ],
       [
-        "periodic tableau",
-        "periodic table"
+        "chimique",
+        "chemical"
       ],
       [
-        "electronegativity",
-        "electronegativity"
+        "chimique équation",
+        "chemical equation"
       ],
       [
-        "atomique radius",
-        "atomic radius"
+        "chlorine",
+        "chlorine"
+      ],
+      [
+        "comparer",
+        "compare"
+      ],
+      [
+        "condensation",
+        "condensation"
+      ],
+      [
+        "convert",
+        "convert"
+      ],
+      [
+        "copper",
+        "copper"
       ],
       [
         "covalente liaison",
         "covalent bond"
       ],
       [
-        "ionique liaison",
-        "ionic bond"
+        "se décompose into",
+        "decomposes into"
       ],
       [
-        "metallic liaison",
-        "metallic bond"
+        "delocalized",
+        "delocalized"
+      ],
+      [
+        "deposition",
+        "deposition"
+      ],
+      [
+        "différence",
+        "difference"
+      ],
+      [
+        "électron",
+        "electron"
+      ],
+      [
+        "électron configuration",
+        "electron configuration"
+      ],
+      [
+        "electronegativity",
+        "electronegativity"
+      ],
+      [
+        "électrons",
+        "electrons"
+      ],
+      [
+        "élément",
+        "element"
+      ],
+      [
+        "éléments",
+        "elements"
+      ],
+      [
+        "énergie",
+        "energy"
+      ],
+      [
+        "équation",
+        "equation"
+      ],
+      [
+        "equivalence point",
+        "equivalence point"
+      ],
+      [
+        "evaporate",
+        "evaporate"
+      ],
+      [
+        "evaporation",
+        "evaporation"
+      ],
+      [
+        "en excès réactif",
+        "excess reactant"
+      ],
+      [
+        "eyes",
+        "eyes"
+      ],
+      [
+        "formule masse",
+        "formula mass"
+      ],
+      [
+        "freeze",
+        "freeze"
+      ],
+      [
+        "freezing",
+        "freezing"
+      ],
+      [
+        "g",
+        "g"
+      ],
+      [
+        "gaz",
+        "gas"
+      ],
+      [
+        "gramme",
+        "gram"
+      ],
+      [
+        "grammes",
+        "grams"
+      ],
+      [
+        "chaleur",
+        "heat"
+      ],
+      [
+        "comment nombreux",
+        "how many"
+      ],
+      [
+        "how many ",
+        "how many "
+      ],
+      [
+        "hydrogène",
+        "hydrogen"
       ],
       [
         "hydrogène liaison",
         "hydrogen bond"
       ],
       [
+        "hydrogène ion concentration",
+        "hydrogen ion concentration"
+      ],
+      [
+        "hydroxide concentration",
+        "hydroxide concentration"
+      ],
+      [
+        "ice",
+        "ice"
+      ],
+      [
+        "ion",
+        "ion"
+      ],
+      [
+        "ionique liaison",
+        "ionic bond"
+      ],
+      [
+        "ions",
+        "ions"
+      ],
+      [
+        "iron",
+        "iron"
+      ],
+      [
+        "isotope",
+        "isotope"
+      ],
+      [
+        "isotope abundance",
+        "isotope abundance"
+      ],
+      [
+        "isotopes",
+        "isotopes"
+      ],
+      [
+        "lab",
+        "lab"
+      ],
+      [
+        "limitant",
+        "limiting"
+      ],
+      [
+        "limitant réactif",
+        "limiting reactant"
+      ],
+      [
+        "liquide",
+        "liquid"
+      ],
+      [
         "lone pair",
         "lone pair"
+      ],
+      [
+        "masse",
+        "mass"
+      ],
+      [
+        "masse pourcentage",
+        "mass percent"
+      ],
+      [
+        "melt",
+        "melt"
+      ],
+      [
+        "melting",
+        "melting"
+      ],
+      [
+        "metallic liaison",
+        "metallic bond"
+      ],
+      [
+        "mol",
+        "mol"
+      ],
+      [
+        "molaire masse",
+        "molar mass"
+      ],
+      [
+        "mole rapport",
+        "mole ratio"
       ],
       [
         "molecular geometry",
@@ -4055,172 +4457,608 @@
         "molecular shape"
       ],
       [
-        "isotope abundance",
-        "isotope abundance"
-      ],
-      [
-        "neutrons",
-        "neutrons"
-      ],
-      [
-        "neutron",
-        "neutron"
-      ],
-      [
-        "protons",
-        "protons"
-      ],
-      [
-        "proton",
-        "proton"
-      ],
-      [
-        "électrons",
-        "electrons"
-      ],
-      [
-        "électron",
-        "electron"
-      ],
-      [
-        "isotopes",
-        "isotopes"
-      ],
-      [
-        "isotope",
-        "isotope"
-      ],
-      [
-        "atomes",
-        "atoms"
-      ],
-      [
-        "atome",
-        "atom"
+        "molécule",
+        "molecule"
       ],
       [
         "molécules",
         "molecules"
       ],
       [
-        "molécule",
-        "molecule"
-      ],
-      [
-        "éléments",
-        "elements"
-      ],
-      [
-        "élément",
-        "element"
-      ],
-      [
-        "ions",
-        "ions"
-      ],
-      [
-        "ion",
-        "ion"
-      ],
-      [
-        "chaleur",
-        "heat"
-      ],
-      [
-        "énergie",
-        "energy"
-      ],
-      [
-        "masse",
-        "mass"
-      ],
-      [
         "moles",
         "moles"
       ],
       [
-        "mol",
-        "mol"
-      ],
-      [
-        "grammes",
-        "grams"
-      ],
-      [
-        "gramme",
-        "gram"
-      ],
-      [
-        "polarité",
-        "polarity"
-      ],
-      [
-        "polaire",
-        "polar"
-      ],
-      [
-        "liaison",
-        "bond"
-      ],
-      [
-        "shape",
-        "shape"
-      ],
-      [
-        "électron",
-        "electron"
+        "net charge",
+        "net charge"
       ],
       [
         "neutre",
         "neutral"
       ],
       [
-        "neutre",
-        "neutral"
+        "neutron",
+        "neutron"
       ],
       [
-        "réactif",
-        "reactant"
-      ],
-      [
-        "réactif",
-        "reactant"
-      ],
-      [
-        "limitant",
-        "limiting"
-      ],
-      [
-        "carbon",
-        "carbon"
+        "neutrons",
+        "neutrons"
       ],
       [
         "oxygen",
         "oxygen"
       ],
       [
-        "hydrogène",
-        "hydrogen"
+        "particles",
+        "particles"
       ],
       [
-        "iron",
-        "iron"
+        "pourcentage composition",
+        "percent composition"
       ],
       [
-        "copper",
-        "copper"
+        "periodic tableau",
+        "periodic table"
+      ],
+      [
+        "phase variation",
+        "phase change"
+      ],
+      [
+        "phase changes",
+        "phase changes"
+      ],
+      [
+        "plasma",
+        "plasma"
+      ],
+      [
+        "polaire",
+        "polar"
+      ],
+      [
+        "polar molecule",
+        "polar molecule"
+      ],
+      [
+        "polarité",
+        "polarity"
+      ],
+      [
+        "proton",
+        "proton"
+      ],
+      [
+        "protons",
+        "protons"
+      ],
+      [
+        "réagir avec",
+        "react with"
+      ],
+      [
+        "réactif",
+        "reactant"
+      ],
+      [
+        "réaction avec",
+        "reacting with"
+      ],
+      [
+        "réaction",
+        "reaction"
+      ],
+      [
+        "réagit avec",
+        "reacts with"
+      ],
+      [
+        "resonance",
+        "resonance"
+      ],
+      [
+        "room temperature",
+        "room temperature"
+      ],
+      [
+        "safety",
+        "safety"
+      ],
+      [
+        "sentence",
+        "sentence"
+      ],
+      [
+        "shape",
+        "shape"
+      ],
+      [
+        "skin",
+        "skin"
       ],
       [
         "sodium",
         "sodium"
       ],
       [
-        "chlorine",
-        "chlorine"
+        "solide",
+        "solid"
+      ],
+      [
+        "specific chaleur",
+        "specific heat"
+      ],
+      [
+        "splash",
+        "splash"
+      ],
+      [
+        "state de matière",
+        "state of matter"
+      ],
+      [
+        "states de matière",
+        "states of matter"
+      ],
+      [
+        "stoichiometry",
+        "stoichiometry"
+      ],
+      [
+        "sublimation",
+        "sublimation"
+      ],
+      [
+        "théorique rendement",
+        "theoretical yield"
+      ],
+      [
+        "à former",
+        "to form"
+      ],
+      [
+        "à produire",
+        "to produce"
+      ],
+      [
+        "translate",
+        "translate"
+      ],
+      [
+        "valence électrons",
+        "valence electrons"
       ],
       [
         "eau",
         "water"
+      ],
+      [
+        "weighted moyenne",
+        "weighted average"
+      ],
+      [
+        "word equation",
+        "word equation"
+      ],
+      [
+        "words",
+        "words"
+      ],
+      [
+        "écrire",
+        "write"
+      ],
+      [
+        "°C",
+        "°C"
+      ],
+      [
+        "가중 평균",
+        "가중 평균"
+      ],
+      [
+        "결합",
+        "결합"
+      ],
+      [
+        "고체",
+        "고체"
+      ],
+      [
+        "공명",
+        "공명"
+      ],
+      [
+        "공유 결합",
+        "공유 결합"
+      ],
+      [
+        "과량 반응물",
+        "과량 반응물"
+      ],
+      [
+        "구리",
+        "구리"
+      ],
+      [
+        "균형 맞추기",
+        "균형 맞추기"
+      ],
+      [
+        "그램",
+        "그램"
+      ],
+      [
+        "극성",
+        "극성"
+      ],
+      [
+        "금속 결합",
+        "금속 결합"
+      ],
+      [
+        "기체",
+        "기체"
+      ],
+      [
+        "끓다",
+        "끓다"
+      ],
+      [
+        "끓음",
+        "끓음"
+      ],
+      [
+        "나트륨",
+        "나트륨"
+      ],
+      [
+        "녹다",
+        "녹다"
+      ],
+      [
+        "녹음",
+        "녹음"
+      ],
+      [
+        "눈",
+        "눈"
+      ],
+      [
+        "단어",
+        "단어"
+      ],
+      [
+        "당량점",
+        "당량점"
+      ],
+      [
+        "동위원소",
+        "동위원소"
+      ],
+      [
+        "동위원소 존재비",
+        "동위원소 존재비"
+      ],
+      [
+        "몇 개",
+        "몇 개"
+      ],
+      [
+        "모양",
+        "모양"
+      ],
+      [
+        "몰",
+        "몰"
+      ],
+      [
+        "몰 질량",
+        "몰 질량"
+      ],
+      [
+        "몰비",
+        "몰비"
+      ],
+      [
+        "문장",
+        "문장"
+      ],
+      [
+        "물",
+        "물"
+      ],
+      [
+        "물질의 상태",
+        "물질의 상태"
+      ],
+      [
+        "반응",
+        "반응"
+      ],
+      [
+        "반응물",
+        "반응물"
+      ],
+      [
+        "반응식",
+        "반응식"
+      ],
+      [
+        "백분율 조성",
+        "백분율 조성"
+      ],
+      [
+        "변환",
+        "변환"
+      ],
+      [
+        "분자",
+        "분자"
+      ],
+      [
+        "분자 기하",
+        "분자 기하"
+      ],
+      [
+        "분자 모양",
+        "분자 모양"
+      ],
+      [
+        "분해되어 생성",
+        "분해되어 생성"
+      ],
+      [
+        "비공유 전자쌍",
+        "비공유 전자쌍"
+      ],
+      [
+        "비교",
+        "비교"
+      ],
+      [
+        "비열",
+        "비열"
+      ],
+      [
+        "비편재화된",
+        "비편재화된"
+      ],
+      [
+        "산",
+        "산"
+      ],
+      [
+        "산성",
+        "산성"
+      ],
+      [
+        "산소",
+        "산소"
+      ],
+      [
+        "상 변화",
+        "상 변화"
+      ],
+      [
+        "수산화 이온 농도",
+        "수산화 이온 농도"
+      ],
+      [
+        "수소",
+        "수소"
+      ],
+      [
+        "수소 결합",
+        "수소 결합"
+      ],
+      [
+        "수소 이온 농도",
+        "수소 이온 농도"
+      ],
+      [
+        "승화",
+        "승화"
+      ],
+      [
+        "승화 응결",
+        "승화 응결"
+      ],
+      [
+        "실험식량",
+        "실험식량"
+      ],
+      [
+        "실험실",
+        "실험실"
+      ],
+      [
+        "쓰기",
+        "쓰기"
+      ],
+      [
+        "안전",
+        "안전"
+      ],
+      [
+        "알짜 전하",
+        "알짜 전하"
+      ],
+      [
+        "액체",
+        "액체"
+      ],
+      [
+        "양성자",
+        "양성자"
+      ],
+      [
+        "얼다",
+        "얼다"
+      ],
+      [
+        "얼음",
+        "얼음"
+      ],
+      [
+        "에너지",
+        "에너지"
+      ],
+      [
+        "열",
+        "열"
+      ],
+      [
+        "열량 측정",
+        "열량 측정"
+      ],
+      [
+        "염기",
+        "염기"
+      ],
+      [
+        "염기성",
+        "염기성"
+      ],
+      [
+        "염소",
+        "염소"
+      ],
+      [
+        "와 반응",
+        "와 반응"
+      ],
+      [
+        "원소",
+        "원소"
+      ],
+      [
+        "원자",
+        "원자"
+      ],
+      [
+        "원자 반지름",
+        "원자 반지름"
+      ],
+      [
+        "원자 번호",
+        "원자 번호"
+      ],
+      [
+        "원자가 전자",
+        "원자가 전자"
+      ],
+      [
+        "을 생성하기 위해",
+        "을 생성하기 위해"
+      ],
+      [
+        "을 형성하기 위해",
+        "을 형성하기 위해"
+      ],
+      [
+        "응축",
+        "응축"
+      ],
+      [
+        "이론적 수득량",
+        "이론적 수득량"
+      ],
+      [
+        "이온",
+        "이온"
+      ],
+      [
+        "이온 결합",
+        "이온 결합"
+      ],
+      [
+        "입자",
+        "입자"
+      ],
+      [
+        "전기음성도",
+        "전기음성도"
+      ],
+      [
+        "전자",
+        "전자"
+      ],
+      [
+        "전자 배치",
+        "전자 배치"
+      ],
+      [
+        "주기율표",
+        "주기율표"
+      ],
+      [
+        "중성",
+        "중성"
+      ],
+      [
+        "중성자",
+        "중성자"
+      ],
+      [
+        "증발",
+        "증발"
+      ],
+      [
+        "증발하다",
+        "증발하다"
+      ],
+      [
+        "질량",
+        "질량"
+      ],
+      [
+        "질량 백분율",
+        "질량 백분율"
+      ],
+      [
+        "차이",
+        "차이"
+      ],
+      [
+        "철",
+        "철"
+      ],
+      [
+        "탄소",
+        "탄소"
+      ],
+      [
+        "튀김",
+        "튀김"
+      ],
+      [
+        "평균 원자량",
+        "평균 원자량"
+      ],
+      [
+        "피부",
+        "피부"
+      ],
+      [
+        "한계",
+        "한계"
+      ],
+      [
+        "한계 반응물",
+        "한계 반응물"
+      ],
+      [
+        "화학 물질",
+        "화학 물질"
+      ],
+      [
+        "화학 반응식",
+        "화학 반응식"
+      ],
+      [
+        "화학량론",
+        "화학량론"
       ]
     ],
     "phrases": {

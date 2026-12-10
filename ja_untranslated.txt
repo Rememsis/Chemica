@@ -1,0 +1,1494 @@
+2–8
+8–2
+2–6–2
+Why is CO₂ nonpolar overall?
+Balanced chemical equation:
+red · strongly acidic
+orange/yellow · acidic
+green · near neutral
+blue-green · basic
+blue/violet · strongly basic
+· one curious universe
+Add your introduction here. Share a little about yourself, your interests, or what inspired you to create Chemicafe.
+A different way to explore the building blocks of our universe. Pick an element, follow a hunch, see where it takes you.
+Find an element…
+Choose an element to see its nucleus and electron-shell arrangement. The model uses each element’s electron configuration to show shell populations.
+Shell model — schematic, not to scale
+Neutrons*
+Dots, pairs, and bonds
+Your atoms, your arrangement
+Specific heat (J/g·°C)
+Temperature change ΔT (°C)
+Reaction enthalpy from ΔH°
+Entropy change ΔS (J/mol·K)
+Use kelvin, not °C
+Prepare · protect · observe
+plan & protect
+clean & report
+Clothing & personal protection
+Accidents & injuries
+Glassware & equipment
+Clean up & questions
+Handling & heating
+What is a chemical bond?
+Chemistry, one concept at a time
+Matter & change
+Physical change or chemical reaction?
+Which of the following about subatomic particles is true?
+Protons and neutrons have similar mass, while electrons are much lighter.
+Which particle has a positive charge?
+Protons carry a +1 charge; neutrons are neutral and electrons carry a −1 charge.
+Where are protons and neutrons found?
+The nucleus contains protons and neutrons; electrons occupy regions around it.
+What does an element’s atomic number tell you?
+An element is defined by its proton count, which is its atomic number.
+A carbon-12 atom has 6 protons. How many neutrons does it have?
+Mass number equals protons plus neutrons: 12 − 6 = 6 neutrons.
+How many electrons does a neutral oxygen atom have if it has 8 protons?
+Isotopes of the same element differ in their number of…
+An atom loses one electron. What charge does it have?
+Losing a negative electron leaves one more proton than electron, giving a +1 ion.
+An atom gains two electrons. What charge does it have?
+Each gained electron adds one negative charge, so two gained electrons give −2.
+Which particle contributes most of an atom’s volume?
+The nucleus is tiny compared with the atom; the electron cloud spans most of its volume.
+What is the mass number of an atom with 11 protons and 12 neutrons?
+Mass number is the total number of protons and neutrons: 11 + 12 = 23.
+What should you do if a procedure step is unclear?
+When should required splash goggles be worn?
+What should you do if a spill or injury occurs?
+How should you smell a chemical if the procedure specifically requires checking an odor?
+Which direction is correct when diluting an acid, if instructed?
+How long does the supplied contract say to flush a chemical splash on skin or in eyes?
+What should you do with broken glass?
+Is it okay to heat a closed container?
+What should you assume about recently heated glass?
+Where should chemical waste go?
+As directed for the activity, before handling materials
+Only use the instructed wafting method, if authorized
+Yes, if it is small
+Yes, if watched closely
+Never directly smell or taste chemicals; follow instructor directions and approved procedures.
+The standard safety rule is add acid to water, not water to acid, when dilution is directed.
+Broken glass must be handled using the lab’s designated procedure, never by bare hands.
+Never heat a closed container; pressure can build up.
+Hot glass can look like cool glass; use appropriate tools and allow it to cool as directed.
+Use the disposal route specified for that material; never assume drain or regular trash disposal is allowed.
+Suggestions, bugs, or say hi?
+Don’t Show this Again
+Text & interface size
+Choose a PNG, JPEG, or WebP up to 12 MB. It is resized and stored only in this browser.
+Preparing background image…
+Choose a PNG, JPEG, or WebP image.
+Use refractive liquid-glass surfaces with glossy, translucent highlights throughout the site.
+Interactive · identify the property or change
+Interactive · chemical equation balancer
+Interactive · classify the reaction pattern
+Physical change or chemical change?
+Learn how physical and chemical properties describe a substance, and how to distinguish a physical change from a chemical one.
+Observed or measured without changing a substance’s chemical identity. Examples include color, density, melting point, electrical conductivity, and whether a sample is solid, liquid, or gas at a stated temperature and pressure.
+Example · liquid water freezes → solid water (H₂O remains H₂O)
+Describe a substance’s ability to form different substances through chemical change. Examples include flammability, tendency to react with acids or oxygen, and resistance to corrosion.
+Example · iron can react with oxygen and water to form rust
+Form, size, or state changes, but the particles remain the same substance. Many physical changes can be reversed by another physical process.
+Examples · ice melting · cutting copper · salt dissolving in water
+Examples · iron rusting · food digesting · fuel burning
+A persistent color change, gas formation, a precipitate, or energy transfer may be evidence of a reaction. None proves a chemical reaction by itself: boiling makes bubbles, and mixing can change temperature without forming a new substance.
+Ask · did the substances’ chemical identities change?
+A property is useful when it helps identify, compare, or choose a material for a purpose.
+A copper sample is much denser than an equal-volume sample of cork. Density = mass ÷ volume.
+Copper carries electric current well; rubber is an electrical insulator in ordinary conditions.
+Table salt dissolves readily in water, while sand does not dissolve appreciably.
+Pure ice melts near 0 °C at standard pressure; melting is a physical change.
+Iron is attracted to a magnet; this observation does not change iron into a new substance.
+Iron can react with oxygen and moisture to form rust, so rusting behavior is a chemical property.
+The tendency to react and form rust describes iron’s chemical property.
+The state changes, but the particles remain H₂O.
+A new substance, magnesium oxide, forms during the reaction.
+Its density is 3 g/mL, a physical property that does not change the sample’s identity.
+Flammability describes a substance’s ability to form new substances by reacting.
+The size and shape change, but the chalk’s chemical identity is unchanged.
+A precipitate is a new solid product, which is evidence of a chemical reaction.
+The ions exchange partners; insoluble AgCl forms.
+Reactants are the starting substances in a chemical reaction. Atoms rearrange as bonds break and form, producing substances with different chemical compositions.
+Reactants → products
+In ordinary chemical reactions, atoms are not created or destroyed. A balanced equation has the same number of each kind of atom on both sides.
+Balance equations with coefficients, never by changing formulas.
+Balancing changes how many particles take part, not which substances they are.
+1 · Write correct formulas
+2 · Count each element
+3 · Add coefficients
+Adjust whole-number coefficients in front of formulas. Balance elements that appear in fewer compounds first; often leave H and O until later.
+4 · Reduce and check
+Reduce coefficients to the smallest whole-number ratio, then recount every element on both sides.
+Enter formulas separated by + and use → or -> between sides. Parentheses are supported. The balancer returns the smallest whole-number coefficients.
+Use element symbols, subscripts, and parentheses only.
+Examples: H2 + O2 -> H2O · Al2(SO4)3 + Ca(OH)2 -> Al(OH)3 + CaSO4
+These patterns help organize reactions, but not every reaction fits one introductory category perfectly.
+A compound breaks down, sometimes with heat, light, electricity, or a catalyst.
+An element reacts with a compound to form a new compound and a different element, when the reaction is favorable.
+Two ionic compounds exchange ions in solution; a reaction proceeds when a product such as a precipitate, water, or gas forms.
+In complete combustion of a hydrocarbon in sufficient oxygen, the products are carbon dioxide and water. Other conditions can produce different products.
+These equations illustrate atom rearrangement; equations are not instructions to perform reactions.
+Reactants are written to the left of the arrow and products to the right. A balanced equation has the same number of each kind of atom on both sides; balance by changing coefficients, never the chemical formulas. Follow your instructor’s safety procedures—reaction examples are not instructions to perform them.
+Observe matter · explain change
+Properties &
+Acid–base neutralization
+Reading equations:
+Opened in a regular window; it may not stay on top.
+Reset your progress and usage to restore Chemicafe to its factory settings. This removes saved learning progress, quiz results, display preferences, language choice, and onboarding preferences from this browser.
+Reset Progress and Usage?
+This permanently removes Chemicafe data saved in this browser, including learning progress, quiz results, display settings, language choice, and onboarding preferences. The site will reload with factory defaults.
+To confirm, type
+Search or filter the 118 elements, then select one to explore its properties, isotopes, and atomic model.
+Use ← and → to move between steps. Press Esc to close the tour.
+Follow the learning path one topic at a time, or open practice quizzes to test what you know.
+Review safety reminders and browse common equipment before starting a lab activity. Always follow your instructor’s directions.
+Compare physical and chemical properties, then try the quick activity to practice identifying properties and changes.
+Enter formulas with + between substances and an arrow between sides. Try an example, then balance it to see the smallest whole-number coefficients.
+Browse the topic lessons for key rules and examples. Choose Practice this topic when you’re ready to check your understanding.
+What’s new in Chemicafe?
+Version 1.3.0 - Four Supported Languages!
+Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema functionality. Included more questions and added a "Show Periodic Table" feature for questions that may require it.
+Version 1.3.0 - Four Supported Languages! Plus a Welcome Popup
+Site now supports English, Spanish, Simplified Chinese, and Traditional Chinese. Added a new Welcome Sign for first-time users with a guide. Fixed issues with the menu, where it gets cut off at the top and bottom, and improved Chema functionality. Included more questions and added a "Show Periodic Table" feature for questions that may require it.
+A species has 17 protons, 18 electrons, and 20 neutrons. Which description is correct?
+A neutral isotope has mass number 23 and atomic number 11. How many neutrons does it contain?
+An ion has 13 protons and 10 electrons. What is its charge?
+Which pair represents isotopes of the same element?
+An element has isotopes of mass 10 u (20%) and 11 u (80%). What is its average atomic mass?
+Which change converts a neutral atom into a 2+ ion?
+An atom has 26 protons and 30 neutrons. Which values are its atomic number and mass number?
+A neutral atom becomes a −1 ion. Which statement must be true?
+Which statement about a neutral atom of ¹⁵₇N is correct?
+A sample contains two isotopes in a 1:1 abundance ratio, with masses 24 u and 26 u. What average mass should be expected?
+A 2+ ion contains 18 electrons. How many protons does it have?
+An isotope has 35 protons and 45 neutrons. Which nuclide notation is correct?
+A neutral atom has 12 protons. It gains two electrons and loses one neutron. Which description is correct?
+An element has isotopes ⁶³X (70%) and ⁶⁵X (30%). What is its average atomic mass?
+Which change would alter an atom's identity as an element?
+A liquid spills, but its identity and hazard are unclear. What should you do?
+What is a horizontal row on the periodic table called?
+Elements in the same column often share similar chemistry because they have…
+Where are most metals found?
+Which group contains the noble gases?
+Which family is in group 17?
+Which family is in group 1 (excluding hydrogen’s special placement)?
+Moving left to right across a period, atomic number generally…
+Moving down a group, atoms generally gain…
+Which is a metalloid?
+Which element is a halogen?
+Element X is in group 2 and period 3. Which is its element and likely valence-electron count?
+Across a period from left to right, effective nuclear charge generally increases. What is the usual consequence for atomic radius?
+Which atom is expected to have the largest radius?
+Why are noble gases generally unreactive in simple introductory models?
+Which element is expected to have the strongest attraction for an added electron among these?
+Which pair is most likely to form ions with charges +2 and −1, respectively?
+An element forms a stable 2− ion. Which family is it most likely in?
+Which comparison is generally correct for a neutral atom and its cation?
+Which element is a metalloid, often showing properties intermediate between metals and nonmetals?
+Why do elements in one main-group column often show related chemistry?
+Which element is expected to have the strongest attraction for its valence electrons?
+Which is the correct order of increasing atomic radius for these group 2 elements?
+An element forms a 3+ ion and is in period 3. Which is the likely element?
+Which pair is expected to have similar chemical behavior?
+Why are anions generally larger than their neutral atoms?
+A neutral sodium atom has 11 electrons. What is its shell arrangement in the basic Bohr model?
+How many protons are in a neutral atom of oxygen?
+How many valence electrons does a neutral chlorine atom have?
+A neutral magnesium atom has the shell arrangement 2–8–2. How many electrons are in its outer shell?
+What happens to the proton count when a neutral atom becomes an ion?
+A chlorine atom gains one electron. What charge does the ion have?
+Which shell arrangement represents a neutral atom with 10 electrons?
+How many electrons can the first shell hold in the introductory shell model?
+Two isotopes of carbon have different neutron counts. What remains the same?
+A neutral sodium atom loses one electron. Which description is correct?
+A neutral rubidium atom has 37 electrons. Which shell arrangement matches its configuration?
+A neutral nickel atom has configuration [Ar] 3d⁸ 4s². What are its shell populations?
+What is the shell arrangement of Ca²⁺?
+How many neutrons are in a neutral ²³Na atom?
+A neutral atom’s shell populations are 2–8–6. Which element is it?
+Which shell arrangement matches a neutral potassium atom with 19 electrons?
+A neutral aluminum atom has atomic number 13. How many electrons are in its third shell?
+A neutral iron atom has 26 electrons and configuration [Ar] 3d⁶ 4s². What are its shell populations?
+What is the electron arrangement of Na⁺ in the basic shell model?
+How many neutrons are in a neutral ³⁵Cl atom?
+Two neutral isotopes of the same element have different mass numbers. Which Bohr-model count stays the same?
+Using the 2n² capacity rule, what is the maximum electron capacity of the third shell?
+A neutral atom has 20 protons. Which element and neutral electron count does it have?
+A neutral oxygen atom gains two electrons. What shell arrangement does O²⁻ have?
+Which is a limitation of a Bohr shell diagram for multi-electron atoms?
+What does one line between two atoms represent in a Lewis structure?
+How many valence electrons does a neutral oxygen atom have?
+How many electrons are shown in one lone pair?
+How many total valence electrons are in a neutral H₂O molecule?
+How many shared pairs are represented by a double bond?
+How many single bonds does carbon form in the usual Lewis structure of methane, CH₄?
+How many lone pairs are usually shown on each fluorine atom in HF?
+What is the total number of valence electrons in CO₂?
+Which Lewis structure contains a triple bond?
+Why is BF₃ commonly shown with only six electrons around boron?
+How many total valence electrons should be shown for formaldehyde, CH₂O?
+In the usual Lewis structure of CH₂O, how many lone pairs are on oxygen?
+What is the formal charge on oxygen in a neutral water Lewis structure with two O–H bonds and two lone pairs?
+How many electron pairs are shared in the two C=O bonds of a CO₂ Lewis structure?
+A Lewis drawing has three single bonds and three lone pairs on each fluorine in BF₃. How many electrons are around boron?
+How many total valence electrons should be shown for HCN?
+Which Lewis structure uses all 10 HCN valence electrons and gives carbon an octet?
+How many valence electrons are in C₂H₄ (ethene)?
+In the usual Lewis structure of C₂H₄, how many bonding pairs are present?
+How many valence electrons are in NH₄⁺?
+How many lone pairs are on nitrogen in the common Lewis structure of NH₄⁺?
+In a neutral O₂ Lewis structure with an O=O double bond, how many lone pairs are on each oxygen?
+Which statement about BF₃ is correct?
+How many lone pairs are on the fluorine atom in CH₃F?
+Which Lewis-structure adjustment is allowed when calculating formal charges?
+In the basic model, ionic bonding involves…
+Covalent bonds are commonly described as atoms…
+What is a useful introductory model for metallic bonding?
+What kind of solid is sodium chloride?
+How many shared electron pairs are represented by a double bond?
+A polar covalent bond has…
+Why does solid NaCl not conduct electricity well?
+When can many ionic compounds conduct electricity?
+Which description best fits O₂?
+Which is an intermolecular force rather than a primary bond type?
+A solid is brittle, has a high melting point, and conducts electricity only when molten. Which bonding model best fits?
+A substance has a low boiling point and consists of separate molecules. Which attraction usually must be overcome when it boils?
+Why can copper conduct electricity as a solid?
+Which description correctly distinguishes a polar bond from a polar molecule?
+CO₂ has polar C=O bonds but is linear. What is the best explanation for its nonpolar molecular classification?
+Which substance is an extended covalent network rather than a collection of separate molecules?
+What particles and forces make up solid NaCl?
+A pure molecular substance does not conduct electricity as a liquid. What is a reasonable interpretation?
+Which change most directly disrupts covalent bonds within water molecules?
+A material is malleable and conducts as a solid. Which bonding model best accounts for both?
+A molecular solid melts at a relatively low temperature and does not conduct electricity. Which explanation is most consistent?
+A crystal dissolves in water, and the resulting solution conducts electricity. What is a likely explanation?
+Which molecule has polar bonds but is nonpolar overall because of its geometry?
+Why can graphite conduct electricity although it is a covalent network solid?
+Which statement best explains why many ionic solids are brittle?
+In AXE notation, what does A represent?
+In AXE notation, X counts…
+What does E count in AXE notation?
+In VSEPR, a double bond around the central atom counts as…
+What is the molecular shape of H₂O (AX₂E₂)?
+What is the molecular shape of NH₃ (AX₃E)?
+What is the shape of CO₂ (AX₂)?
+What is the shape of CH₄ (AX₄)?
+What is the molecular shape of XeF₄ (AX₄E₂)?
+Why are many bond angles smaller when a central atom has lone pairs?
+A central atom has four electron domains: three bonding domains and one lone pair. What are its electron geometry and molecular shape?
+A central atom has five domains, including one lone pair and four bonded atoms. What is the molecular shape?
+Why does NH₃ have a net dipole while BF₃ does not in the usual model?
+A molecule has AX₂E₂ arrangement around its central atom. What is its molecular shape?
+In basic VSEPR counting, how many electron domains does a double bond contribute around a central atom?
+A central atom has six electron domains, two of which are opposite lone pairs. What shape do the four bonded atoms form?
+Which molecule is expected to be linear in basic VSEPR?
+Two molecules have polar bonds. Which additional information is essential to determine whether each molecule has a net dipole?
+A molecule is AX₃E₂ with five electron domains. Which shape is predicted for the bonded atoms?
+Why can lone pairs compress nearby bond angles?
+A central atom has three bonded atoms and no lone pairs. Which molecular shape is expected?
+Which AXE notation describes a bent molecule with four electron domains around its central atom?
+A molecule has polar bonds arranged symmetrically around the central atom. What is the likely relationship between bond and molecular polarity?
+Which molecule has tetrahedral electron geometry but a trigonal-pyramidal molecular shape?
+For an AX₄E molecule, which position does the lone pair favor in a trigonal-bipyramidal electron arrangement?
+Which equation estimates heat transferred to a sample?
+If a solution warms up, what is the sign of q for the solution?
+At constant pressure, an exothermic reaction generally has…
+If the surroundings gain heat from a reaction, the reaction…
+What is the standard enthalpy of formation of an element in its standard state?
+How is reaction enthalpy calculated from formation enthalpies?
+What does Hess’s law use?
+In ΔG = ΔH − TΔS, what temperature unit should be used?
+If ΔG is negative at stated conditions, what does that indicate?
+If ΔS is given in J/(mol·K) and ΔH in kJ/mol, what must you do?
+A 50.0 g sample with c = 4.18 J/(g·°C) warms by 3.0°C. How much heat does it absorb?
+A reaction releases 2.5 kJ to its surroundings. What is q for the reacting system?
+At constant pressure, a reaction absorbs heat from its surroundings. What sign is expected for ΔH of the system?
+For a reaction, ΔH = +40 kJ/mol and ΔS = +100 J/(mol·K). At 298 K, is ΔG positive or negative?
+Why must entropy and enthalpy units be made consistent when using ΔG = ΔH − TΔS?
+A reaction has ΔH < 0 and ΔS > 0. What does ΔG = ΔH − TΔS predict for positive T?
+A reaction has ΔH > 0 and ΔS < 0. What is the sign of ΔG at positive temperature?
+What does a negative ΔG at stated conditions establish?
+Using formation enthalpies, what is the general expression for ΔH°rxn?
+A solution loses 840 J of heat to the surroundings. Assuming only this heat exchange, what is q for the surroundings?
+A 100. g sample with c = 2.00 J/(g·°C) cools from 30.0°C to 25.0°C. What is q for the sample?
+A system absorbs 15 kJ of heat and has 4 kJ of work done on it. What is ΔE using ΔE = q + w?
+For a reaction, ΔH = −25 kJ/mol and ΔS = −50 J/(mol·K). At 298 K, what is the approximate ΔG?
+A reaction has ΔH = +12 kJ/mol and ΔS = +60 J/(mol·K). Above approximately what temperature does ΔG become negative?
+Why does a catalyst not change the reaction's ΔH?
+You notice an unlabeled container beside your assigned reagents. What is the safest response?
+A splash reaches a student's eye during a lab. What should happen first?
+A reaction vessel feels warm, but no visible change occurs. What can be concluded?
+A procedure says to add acid to water. Why should the order be followed?
+You break a glass beaker. What should you do?
+A bottle's label conflicts with the written procedure. What is the safest choice?
+Why should chemical waste not be poured down a sink by default?
+A student removes goggles because a reaction seems nearly finished. What is the best correction?
+Why must a container not be heated while closed?
+A thermometer breaks during an experiment, but no liquid is visible. What should you do?
+You finish handling reagents but will continue writing at the bench. What is the appropriate practice?
+A classmate suggests heating an unlabeled test tube because it probably contains water. What should you do?
+A chemical splashes onto clothing but not skin. What is the safest next action?
+Why should long hair and loose clothing be secured during lab work?
+Which is a physical property of a substance?
+Which describes a chemical property?
+Which is a physical change?
+Which is a chemical change?
+What happens to atoms in an ordinary chemical reaction?
+Which pattern is shown by 2H₂ + O₂ → 2H₂O?
+Which pattern is shown by 2H₂O₂ → 2H₂O + O₂?
+Which equation shows a single-replacement pattern?
+For complete combustion of methane in sufficient oxygen, which products form?
+Bubbles appear while water boils. Does that alone prove a chemical reaction?
+A 10.0 g metal sample displaces 2.0 mL of water and remains chemically unchanged. Which property is measured, and what is its value?
+A sealed sample changes from a clear liquid to a colorless gas on heating and returns to the same liquid on cooling. What is the strongest conclusion?
+Which observation most strongly supports formation of a new substance rather than only a phase change?
+Balance: __ Al + __ O₂ → __ Al₂O₃. Which coefficients are the smallest whole numbers?
+Classify: CaCO₃ → CaO + CO₂.
+For 2KClO₃ → 2KCl + 3O₂, how many oxygen atoms are present on each side?
+A metal reacts with oxygen to form an oxide. Which statement describes a chemical property of the metal?
+In aqueous solution, AgNO₃ and NaCl form AgCl(s) and NaNO₃(aq). What drives this double-replacement reaction?
+Which statement about balancing a chemical equation is correct?
+A gas appears when two solutions are mixed. What is the most careful interpretation?
+Which is an intensive physical property, independent of sample size?
+A beaker of water is poured into a differently shaped flask. Which statement is correct?
+Balance: __ Fe + __ O₂ → __ Fe₂O₃. Which coefficients are smallest whole numbers?
+A student changes H₂O to H₂ and O₂ while balancing an equation. Why is that invalid?
+Which equation represents neutralization and is balanced as written?
+In a closed reaction vessel, the measured total mass is the same before and after reaction. Which principle does this demonstrate?
+A solid product forms after two clear solutions are mixed. What is that solid called?
+Which is a chemical property rather than a physical property?
+For 2Al + 3Cl₂ → 2AlCl₃, how many chlorine atoms are represented on each side?
+A candle wax sample melts, then the vapor burns. Which classification is most accurate?
+Warn others, notify the instructor, and do not clean it unless directed and trained
+Do not attempt to clean an unknown spill; alert the instructor and follow the site's spill response.
+Do not use it; alert the instructor and follow the lab procedure
+Use the eyewash immediately, flush as directed, and alert the instructor
+Energy transfer occurred, but temperature change alone does not prove a new substance formed
+Keep others clear, notify the instructor, and use the designated cleanup procedure
+Stop, keep others clear, and notify the instructor to follow the correct cleanup procedure
+Do not heat or use it; ask the instructor to identify it
+Smell it first, then decide
+Alert the instructor immediately and follow the lab's emergency procedure
+To reduce contact with flames, chemicals, and equipment
+Do not handle unknown containers; ask the instructor to identify them and follow the lab procedure.
+Use the eyewash immediately, flush as directed, and alert the instructor.
+Energy transfer occurred, but temperature change alone does not prove a new substance formed.
+Keep others clear, notify the instructor, and use the designated cleanup procedure.
+Do not assume the label or procedure is correct when they conflict; stop and ask the instructor before proceeding.
+Compatibility and disposal requirements vary; use only the designated waste stream.
+Broken lab equipment should be reported; cleanup and disposal depend on the material and site procedure.
+Gloves can transfer contamination; follow the lab's removal and handwashing procedure and avoid contaminating shared surfaces.
+Never handle or heat an unidentified substance; stop and ask the instructor.
+Report exposure immediately and follow the site's emergency procedure; do not improvise a treatment.
+A 20.0 g piece of hot iron (q = −450 J) is placed in insulated water. Assuming no heat loss outside the calorimeter, what is q_water?
+A 20.0 g sample has a volume of 4.0 mL. What is its density?
+A 25.0 g metal block with c = 0.80 J/(g·°C) cools by 10.0°C. What is q for the metal block?
+A 27.0 g block of aluminum has a density of 2.70 g/cm³. What is its volume?
+A balanced equation has 4 hydrogen atoms on the left. How many hydrogen atoms must it have on the right?
+A compound has the empirical formula NO₂ (M ≈ 46.01 g/mol) and a molar mass of 92.02 g/mol. What is its molecular formula?
+A gas absorbs 500 J of heat and performs 300 J of work on its surroundings. What is ΔE for the gas?
+A liquid evaporates from an open dish. What kind of change is this?
+A liquid has a mass of 31.6 g and occupies a volume of 40.0 mL. What is its density?
+A metal is shiny and can be drawn into wire. Which description is correct?
+A metal sample conducts heat and electricity well, has a high luster, and does not react with cold water. Which property listed is a chemical property?
+A molecule has AX₅ arrangement around its central atom (such as PCl₅). What is its molecular shape?
+A negatively charged ion is called an…
+A neutral aluminum atom has 13 electrons. What is its Bohr shell arrangement?
+A neutral atom has 4 valence electrons and 2 occupied shells. What is its atomic number?
+A neutral atom has configuration 2–8–18–8. Which group does it belong to?
+A neutral atom has the shell arrangement 2–6. Which element is it?
+A neutral atom has the shell configuration 2–8–18–4. What is its group and period on the periodic table?
+A neutral bromine atom has 35 electrons. Which shell arrangement matches its ground-state configuration?
+A neutral calcium atom (20 protons) loses 2 electrons. How many electrons remain?
+A neutral calcium atom has 20 electrons. What is its basic shell arrangement?
+A neutral carbon atom has 6 electrons. What is its shell arrangement in the basic Bohr model?
+A neutral nitrogen atom has 7 protons. How many electrons does it have?
+A neutral phosphorus atom has 15 electrons. What is its shell arrangement?
+A neutral potassium atom has 19 electrons. Why does its 19th electron enter the 4th shell (2–8–8–1) instead of the 3rd shell (2–8–9)?
+A positively charged ion is called a…
+A reaction has ΔH < 0 and ΔS < 0. When is ΔG negative?
+A reaction has ΔH = +50 kJ/mol and ΔS = −80 J/(mol·K). When is ΔG < 0?
+A reaction has ΔH = −30 kJ/mol and ΔS = +40 J/(mol·K). At which temperatures is this reaction spontaneous?
+A reaction has ΔH = −40 kJ/mol and ΔS = −100 J/(mol·K). Below what temperature is the reaction spontaneous?
+A reaction has ΔH > 0 and ΔS > 0. Under what temperature condition does ΔG become negative?
+A sample has a density of 2 g/mL. What is the density of a larger uniform sample of the same material?
+A small fire ignites inside a beaker on your lab bench. What is often the safest immediate way to smother it if no flammable vapors surround it?
+A sodium ion (Na⁺) has 11 protons and 10 electrons. Why does it have a +1 charge?
+A solid has a definite volume, takes the shape of its container when poured, and has particles that slide past one another. Which state of matter is described?
+A solid keeps its composition while being crushed into powder. Which changed?
+A student folds a piece of aluminum foil into a boat. What kind of change occurred?
+A student mixes sand and table salt with water, stirs thoroughly, and pours the mixture through filter paper. What stays on the filter paper and why?
+A yellow powder is heated and turns into a black solid that no longer has the same melting point or density. What likely occurred?
+About how many moles are in 88.0 g CO₂? Use M = 44.01 g/mol.
+Among the nonpolar halogens F₂, Cl₂, Br₂, and I₂, why is I₂ a solid at room temperature while F₂ and Cl₂ are gases?
+An atom has 15 protons, 16 neutrons, and 18 electrons. What is its overall charge?
+An atom has mass number 40 and 22 neutrons. How many protons does it have?
+An atom of fluorine has 9 protons and 10 neutrons. What is its mass number?
+An atom of ⁴⁰₁₉K⁺ has how many protons, neutrons, and electrons?
+An element has two main isotopes: ⁶³Cu (69.0%) and ⁶⁵Cu (31.0%). Which value is closest to its average atomic mass?
+An element is shiny, malleable, ductile, and conducts electricity well. Where is it most likely located on the periodic table?
+An endothermic process…
+An ion X²⁻ has 36 electrons and 45 neutrons. What is its mass number?
+An irregular rock with a mass of 42.0 g is lowered into a graduated cylinder containing 30.0 mL of water, raising the water level to 44.0 mL. What is the rock's density?
+An oxide ion (O²⁻) has 8 protons. How many electrons does it contain?
+An oxide ion (O²⁻) has 8 protons. How many electrons does it have?
+An unknown ion X²⁻ has 36 electrons. Which element is X?
+An unknown ion X³⁺ has 23 electrons. What element is X?
+Are unauthorized experiments or mixing random chemicals allowed in the lab?
+Arrange CH₄, NH₃, and H₂O in order of decreasing H–X–H bond angle (largest to smallest).
+Arrange K⁺, Cl⁻, and Ar in order of increasing radius (smallest to largest).
+As you move down a group from top to bottom, atomic radius generally…
+As you move from left to right across a period, metallic character generally…
+Balance: N₂ + H₂ → NH₃. What is the smallest whole-number coefficient set?
+Balance: __ Al₂(SO₄)₃ + __ Ca(OH)₂ → __ Al(OH)₃ + __ CaSO₄. What is the coefficient of CaSO₄?
+Balance: __ C₃H₈ + __ O₂ → __ CO₂ + __ H₂O. Which coefficients are the smallest whole numbers?
+Balance: __ Fe + __ O₂ → __ Fe₂O₃. What is the coefficient in front of O₂?
+Balance: __ Fe + __ S → __ FeS.
+Balance: __ H₂ + __ Cl₂ → __ HCl. Which coefficients are correct?
+Balance: __ Mg + __ O₂ → __ MgO. Which coefficients are the smallest whole numbers?
+Balance: __ N₂ + __ H₂ → __ NH₃. Which set of coefficients balances the equation?
+Balance: __ P₄ + __ O₂ → __ P₄O₁₀. Which coefficients are correct?
+Before lighting a Bunsen burner, what should you check in your immediate work area?
+Before using an unfamiliar chemical, where can you find standardized information on its hazards, PPE, and first-aid measures?
+Between Na, Mg, Al, and Si, which element experiences a dramatic jump between its first and second ionization energies?
+Between NaF and MgO, which ionic solid has a greater lattice energy and higher melting point?
+Changing the number of neutrons in an atom's nucleus produces a different:
+Classify the reaction: 2Na + Cl₂ → 2NaCl.
+Classify the reaction: Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g).
+Classify: 2Na + Cl₂ → 2NaCl.
+Classify: Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag.
+Compare a carbon–carbon single bond (C–C), double bond (C=C), and triple bond (C≡C). Which statement is correct?
+Copper can be drawn into thin electrical wires. What physical property does this describe?
+Dissolving ammonium nitrate (NH₄NO₃) in water makes the beaker feel cold. What is true about this dissolution?
+During a phase change like boiling at constant pressure, why does temperature stay constant even though heat is added?
+Element X has an average atomic mass of 35.45 u and consists of ³⁵X and ³⁷X. Which isotope is more abundant?
+For 2KClO₃ → 2KCl + 3O₂, how many moles of O₂ are produced from 4.0 mol KClO₃?
+For N₂ + 3H₂ → 2NH₃, a mixture contains 2.0 mol N₂ and 3.0 mol H₂. Which reactant is limiting?
+For N₂ + 3H₂ → 2NH₃, how many moles of H₂ are required to react completely with 2.5 mol N₂?
+For N₂ + 3H₂ → 2NH₃, how many moles of NH₃ form from 6.0 mol H₂ with excess N₂?
+For a process at constant pressure, when does ΔH equal ΔE?
+For a reaction at 300 K with ΔH = +15.0 kJ/mol and ΔS = +50.0 J/(mol·K), what is ΔG?
+For a reaction, ΔH = −60 kJ/mol and ΔS = −150 J/(mol·K). Above what temperature does ΔG become positive?
+For the reaction 2A + B → C, ΔH° = −120 kJ. What is ΔH° for ½C → A + ½B?
+Gold can be hammered into ultra-thin sheets without breaking. What physical property does this describe?
+Honey flows much more slowly than water at room temperature. Which physical property is higher for honey than for water?
+How can you tell whether a glass beaker or crucible that was recently heated is cool enough to touch?
+How do carbon-12 and carbon-14 compare?
+How do the H–X–H bond angles compare across CH₄, NH₃, and H₂O?
+How do you convert a Celsius temperature to Kelvin for ΔG = ΔH − TΔS?
+How does a triple bond count when determining the VSEPR electron geometry of HCN (H–C≡N)?
+How does first ionization energy generally change as you move from left to right across a period?
+How does metallic character change across a period from left to right?
+How is density calculated?
+How is temperature change (ΔT) defined in calorimetry calculations?
+How is the modern periodic table ordered from left to right and top to bottom?
+How many bonding pairs and lone pairs are around carbon in CO₂ (O=C=O)?
+How many core (inner-shell) electrons does a neutral phosphorus atom (2–8–5) have?
+How many dots are drawn around a neutral chlorine atom in an atomic Lewis dot symbol?
+How many electrons are represented by a triple bond in a Lewis structure?
+How many electrons are shared in a triple covalent bond, such as in N₂?
+How many electrons can the second shell hold in the introductory Bohr model?
+How many electrons does a hydrogen atom normally need to complete its valence shell in a Lewis diagram?
+How many equivalent resonance structures can be drawn for the nitrate ion (NO₃⁻), where nitrogen has one double bond and two single bonds to oxygen?
+How many formula units of NaCl are in 2.00 mol NaCl?
+How many inner (core) electrons does a neutral sodium atom (2–8–1) have?
+How many lone pairs are on EACH oxygen atom in the usual Lewis structure of CO₂ (O=C=O)?
+How many lone pairs are on the central atom in the Lewis diagram of ClF₃?
+How many lone pairs are on the central oxygen atom in a standard Lewis structure of H₂O?
+How many lone pairs are on the central xenon atom in the Lewis structure of XeF₄?
+How many lone pairs are present on EACH terminal fluorine atom in a standard Lewis structure of CF₄?
+How many moles are in 1.204 × 10²⁴ molecules of N₂?
+How many moles of atoms are in 2.0 mol of CO₂ molecules?
+How many neutrons are in a chlorine-37 atom (atomic number 17)?
+How many neutrons are in a neutral ³⁹₁₉K atom?
+How many neutrons are in an atom of uranium-238 (²³⁸₉₂U)?
+How many occupied electron shells does a neutral iodine atom (Z = 53) have?
+How many occupied electron shells does a neutral potassium atom (2–8–8–1) have?
+How many protons and electrons are in a hydride ion (H⁻)?
+How many protons, neutrons, and electrons are in a ³²S²⁻ ion? (Sulfur has atomic number 16.)
+How many shared electron pairs (bonds) are around the central sulfur atom in SF₄?
+How many shared electron pairs are in a triple bond, such as in N₂?
+How many total electrons are shared in a single covalent bond?
+How many total electrons can occupy the second principal energy level (n = 2)?
+How many total hydrogen atoms are represented on the reactant side of 2(NH₄)₃PO₄ + 3Ba(NO₃)₂ → Ba₃(PO₄)₂ + 6NH₄NO₃?
+How many total ions are in one formula unit of Ca₃(PO₄)₂?
+How many total ions are produced when one formula unit of Mg(NO₃)₂ dissociates completely in water?
+How many total oxygen atoms are on the product side of CH₄ + 2O₂ → CO₂ + 2H₂O?
+How many total valence electrons are in a Lewis diagram of phosphorus trichloride (PCl₃)?
+How many total valence electrons are in a neutral CCl₄ molecule?
+How many total valence electrons are in a neutral ammonia molecule (NH₃)?
+How many total valence electrons are in a neutral fluorine molecule (F₂)?
+How many total valence electrons are in hydrogen cyanide (HCN)?
+How many total valence electrons are represented in the Lewis structure of acetylene (C₂H₂, H–C≡C–H)?
+How many total valence electrons should be shown in the Lewis structure of the ammonium ion, NH₄⁺?
+How many total valence electrons should be shown in the Lewis structure of the sulfate ion, SO₄²⁻?
+How many unpaired electrons are in a ground-state nitrogen atom (1s² 2s² 2p³)?
+How many valence electrons are shown in a complete Lewis structure of carbon dioxide (CO₂)?
+How many valence electrons do elements in Group 1 typically have?
+How many valence electrons do halogens (Group 17) typically have?
+How many valence electrons does a neutral atom of Group 16 (such as oxygen or sulfur) have?
+How many valence electrons does a neutral atom of tellurium (Te, Group 16) have?
+How many valence electrons does a neutral helium atom have?
+How many valence electrons does a neutral nitrogen atom (2–5) have?
+How many valence electrons does a neutral phosphorus atom (atomic number 15) have?
+How much energy is released when 36.0 g of steam (M = 18.0 g/mol) condenses at 100°C if ΔH_vap = 40.7 kJ/mol?
+How much heat is required to raise the temperature of 50.0 g of liquid water (c = 4.18 J/(g·°C)) from 20.0°C to 40.0°C?
+How much heat is required to vaporize 0.50 mol of liquid water at 100°C if ΔH_vap = 40.7 kJ/mol?
+How should long hair and loose clothing be handled before starting a lab?
+How should you carry a large glass reagent bottle across the room?
+How should you draw liquid into a pipette?
+How should you unplug an electrical hot plate or microscope?
+If 1.00 mol of C₂H₆ contains 2.00 mol of carbon atoms, how many carbon atoms are present?
+If 10 g of reactants completely react in a sealed container, what is the total mass of the products?
+If 10.0 g of water (c = 4.18 J/g·°C) warms by 2.0°C, how much heat did it absorb?
+If 2.0 mol of N₂ reacts completely with excess H₂ in N₂ + 3H₂ → 2NH₃, how many moles of NH₃ form?
+If 2.00 mol of CH₄ combusts with ΔH° = −890 kJ/mol, how much heat is released?
+If 250. J of heat is added to a 25.0 g metal block and its temperature rises by 20.0°C, what is its specific heat capacity?
+If Step 1 has ΔH = +35 kJ and Step 2 has ΔH = −90 kJ, what is ΔH for the overall combined reaction?
+If a balanced reaction is multiplied by 2, what happens to its ΔH?
+If a cold pack feels cold when activated, what kind of process is occurring inside it?
+If a large quantity of corrosive chemical splashes onto your clothing and skin, what emergency equipment should you use immediately?
+If a molecule has the formula AB₃ and is found to have a net dipole moment, which molecular shape must it have?
+If a reaction has K > 1 at 298 K, what must be true about ΔG°?
+If a reaction has ΔG° < 0 at 298 K, what does that imply about its equilibrium constant K?
+If a reaction has ΔH > 0 and ΔS > 0, what helps make ΔG = ΔH − TΔS negative?
+If a small fire breaks out on your clothing, what is the safest immediate action?
+If an atom of helium has 2 protons, 2 neutrons, and 2 electrons, what is its net charge?
+If an element has three isotopes: 20 u (90%), 21 u (1%), and 22 u (9%), what is its average atomic mass?
+If q = −350 J and w = +150 J for a system, what is ΔE?
+If you change the number of protons in an atom, what happens?
+If you cut a pure copper bar into two unequal pieces, how does the density of the smaller piece compare to the original bar?
+If you cut a pure gold bar in half, what happens to its density?
+If you notice a star crack or chip on the rim of a glass flask before starting an experiment, what should you do?
+If you wear contact lenses in the lab, what extra care is needed?
+In 3Ca(OH)₂, how many oxygen atoms are present?
+In Bohr's model, which shell is lowest in energy and closest to the nucleus?
+In Cr₂(CO₃)₃, what is the oxidation state (charge) of each chromium ion?
+In C₃H₈ + 5O₂ → 3CO₂ + 4H₂O, how many moles of CO₂ form when 0.50 mol C₃H₈ burns completely?
+In VSEPR, how many electron domains does a triple bond count as?
+In a Lewis structure of SO₂ where sulfur has one double bond and one single bond to oxygen (obeying the octet rule), how many lone pairs are on sulfur?
+In a bomb calorimeter, what quantity is measured directly under constant-volume conditions?
+In a coffee-cup calorimeter, dissolving a salt causes the water temperature to drop. What are the signs of q_water and ΔH_dissolution?
+In a polar covalent bond between H and Cl (H–Cl), which atom carries a partial negative charge (δ−)?
+In a precipitation reaction, why is it important to check solubility rules for both products?
+In a redox reaction, what happens to a species that is oxidized?
+In a trigonal bipyramidal electron geometry, where do lone pairs preferentially reside?
+In an ideal trigonal planar molecule (AX₃), what is the angle between any two adjacent bonds?
+In that same mixture of 2.0 mol N₂ and 3.0 mol H₂ for N₂ + 3H₂ → 2NH₃, how much N₂ remains unreacted?
+In the Bohr model of the hydrogen atom, which electron transition absorbs the most energy?
+In the Bohr model, where are electrons with the lowest energy located?
+In the Lewis structure of F₂, how many lone pairs are on EACH fluorine atom?
+In the Lewis structure of HCN (H–C≡N:), how many lone pairs are on carbon?
+In the Lewis structure of carbon monoxide (CO), what bond order connects C and O, and what are their formal charges?
+In the Lewis structure of nitrogen gas (N₂), what type of bond connects the two nitrogen atoms and how many lone pairs are on each atom?
+In the Lewis structure of ozone (O₃), one terminal oxygen has a double bond and the other has a single bond to the central oxygen. What is the formal charge on the central oxygen?
+In the Lewis structure of the hydroxide ion (OH⁻), how many lone pairs are on the oxygen atom?
+In the best Lewis structure for CO₂ (O=C=O), what is the formal charge on each oxygen atom?
+In the calorimetry formula q = mcΔT, what does c represent?
+In the compound Cr(NO₃)₃, what is the charge on the chromium ion?
+In the compound FeCl₃, what is the charge on the iron ion?
+In the equation 2H₂O(l) → 2H₂(g) + O₂(g), what does the (g) symbol stand for?
+In the reaction 2H₂ + O₂ → 2H₂O, 4.0 g of H₂ reacts completely with 32.0 g of O₂. What mass of H₂O is produced?
+In the reaction Mg(s) + 2Ag⁺(aq) → Mg²⁺(aq) + 2Ag(s), which species is reduced?
+In the standard Lewis structure of NH₃, how many lone pairs are on the nitrogen atom?
+In the standard Lewis structure of ammonia (NH₃), how many lone pairs are on the central nitrogen atom?
+In the usual Lewis structure of O₂, what type of bond connects the two oxygen atoms?
+In ΔE = q + w, what does w represent?
+Is eating, drinking, or chewing gum allowed in the chemistry laboratory?
+Two immiscible liquids with densities of 0.85 g/mL and 1.25 g/mL are poured into a graduated cylinder. Which liquid forms the top layer?
+Two samples receive the same amount of heat, and sample A has twice the specific heat capacity of sample B at equal mass. How does ΔT of A compare to ΔT of B?
+Under constant-volume conditions (ΔV = 0), what is pressure-volume work (w = −PΔV) equal to?
+Using an activity series, what happens when a piece of solid copper is placed into aqueous zinc sulfate (ZnSO₄)?
+Using average bond energies, how is ΔH_rxn estimated?
+What are the electron geometry and molecular shape of ozone (O₃)?
+What are the elements along the stair-step line separating metals and nonmetals called?
+What are the new substances formed on the right side of a chemical equation called?
+What are the products of the complete combustion of a hydrocarbon such as methane (CH₄) in excess oxygen?
+What are the spectator ions in the reaction AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)?
+What are the starting substances on the left side of a chemical equation called?
+What central-atom hybridization corresponds to a trigonal bipyramidal electron geometry (5 domains)?
+What determines the modern ordering of elements on the periodic table?
+What did Ernest Rutherford's gold foil experiment demonstrate?
+What do all elements in Period 3 have in common?
+What does a Safety Data Sheet (SDS) provide?
+What does a catalyst do in a chemical reaction?
+What does a catalyst do to a chemical equation’s balanced coefficients?
+What does a negative value of ΔG tell you about the speed (rate) of a reaction?
+What does a skull-and-crossbones pictogram on a chemical container indicate?
+What does an element’s period number tell you about its ground-state atoms?
+What does entropy (S) generally measure in introductory chemistry?
+What does the first law of thermodynamics state about energy in an isolated system?
+What does the octet rule state for main-group atoms like C, N, O, and F in Lewis structures?
+What does the symbol (aq) mean next to a chemical formula like NaCl(aq)?
+What drives an acid-base neutralization reaction such as HCl(aq) + KOH(aq) → KCl(aq) + H₂O(l)?
+What happens in the Bohr model when an electron moves from the n = 4 shell down to the n = 2 shell?
+What happens to potential energy when two separated hydrogen atoms form a stable H₂ covalent bond?
+What happens to the chemical identity of a substance during a physical change?
+What happens to the entropy of the universe (ΔS_univ) during any spontaneous process?
+What happens to the radius of a neutral sodium atom when it becomes a Na⁺ ion?
+What happens to the total mass when 15.0 g of sugar dissolves completely in 100.0 g of water?
+What happens to valence electrons during the formation of an ionic compound like MgO?
+What happens when a magnesium atom (2–8–2) forms a Mg²⁺ ion?
+What happens when an electron in an atom transitions from a higher energy level to a lower energy level?
+What is a coordinate covalent (dative) bond?
+What is a nonpolar covalent bond?
+What is a precipitate in a chemical reaction?
+What is an acid-base neutralization reaction a common example of?
+What is an ion?
+What is electron affinity?
+What is the approximate F–Cl–F bond angle in ClF₃ (AX₃E₂)?
+What is the atomic number of an atom with 8 protons, 9 neutrons, and 10 electrons?
+What is the bond order of each C–O bond in the carbonate ion (CO₃²⁻)?
+What is the charge on the copper ion in CuCl₂?
+What is the charge on the phosphate ion (PO₄)?
+What is the correct formula for ammonium nitrate?
+What is the correct formula for lead(IV) oxide?
+What is the correct formula for the ionic compound formed between Al³⁺ and O²⁻?
+What is the correct name for the compound CuSO₄?
+What is the difference between a sigma (σ) bond and a pi (π) bond?
+What is the difference between a sulfite ion and a sulfate ion?
+What is the electrical charge of a proton compared to an electron?
+What is the electron geometry (not molecular shape) of H₂O (AX₂E₂)?
+What is the electron geometry of NH₃ (AX₃E)?
+What is the electron geometry of a molecule with two bonding domains and three lone pairs (AX₂E₃)?
+What is the empirical formula of a compound whose molecular formula is C₆H₁₂O₆?
+What is the formal charge on nitrogen in the ammonium ion (NH₄⁺), where nitrogen has four single bonds and zero lone pairs?
+What is the formal charge on oxygen in the hydroxide ion (OH⁻)?
+What is the formula and charge of the ammonium ion?
+What is the formula for aluminum carbonate?
+What is the formula for ammonium sulfate?
+What is the formula for iron(III) oxide?
+What is the formula for sodium carbonate?
+What is the hybridization of the central carbon atom in methane (CH₄)?
+What is the ideal bond angle in a linear AX₂ molecule like CO₂?
+What is the ideal bond angle in a tetrahedral AX₄ molecule like CH₄?
+What is the ideal bond angle in a tetrahedral molecule such as CH₄?
+What is the ideal bond angle in a trigonal planar AX₃ molecule?
+What is the main idea behind VSEPR theory?
+What is the mass of 25.0 mL of mercury if its density is 13.6 g/mL?
+What is the mass of 3.00 mol of O₂ gas? Use O = 16.00 g/mol.
+What is the maximum electron capacity of the n = 4 principal shell according to 2n²?
+What is the maximum number of electrons that can occupy a single atomic orbital?
+What is the maximum number of electrons that can occupy the n = 3 principal energy shell in the Bohr model (2n²)?
+What is the molar mass of CH₄, using C = 12.01 and H = 1.008 g/mol?
+What is the molar mass of CaCO₃, using Ca = 40.08, C = 12.01, and O = 16.00 g/mol?
+What is the molecular shape of BF₃ (AX₃)?
+What is the molecular shape of BrF₅ (AX₅E)?
+What is the molecular shape of ClF₃ (AX₃E₂)?
+What is the molecular shape of PCl₅ (AX₅)?
+What is the molecular shape of SF₄ (AX₄E)?
+What is the molecular shape of SF₆ (AX₆)?
+What is the molecular shape of SO₂ (AX₂E)?
+What is the molecular shape of XeF₂ (AX₂E₃)?
+What is the molecular shape of formaldehyde (CH₂O), where carbon is double-bonded to O and single-bonded to two H atoms?
+What is the molecular shape of phosphorus trichloride (PCl₃)?
+What is the molecular shape of sulfur dioxide (SO₂), which has two bonding domains and one lone pair on sulfur?
+What is the molecular shape of the triiodide ion (I₃⁻, AX₂E₃)?
+What is the percent by mass of oxygen in H₂O (M = 18.02 g/mol, O = 16.00 g/mol)?
+What is the percent yield if a reaction has a theoretical yield of 25.0 g and an actual yield of 20.0 g?
+What is the primary reason atomic radius increases down a group?
+What is the proper technique for checking the odor of a chemical when instructed to do so?
+What is the relationship between ΔG° and the equilibrium constant K at temperature T?
+What is the shell arrangement of a fluoride ion (F⁻)? Neutral fluorine has 9 electrons.
+What is the shell arrangement of a neutral boron atom (atomic number 5)?
+What is the shell arrangement of a neutral iron atom (Z = 26, configuration [Ar] 3d⁶ 4s²)?
+What is the shell arrangement of a neutral strontium atom (Z = 38)?
+What is the shell arrangement of a nitride ion (N³⁻), given that neutral nitrogen has 7 electrons?
+What is the shell arrangement of a sulfide ion (S²⁻), given that neutral sulfur has 16 electrons?
+What is the shell arrangement of an aluminum ion (Al³⁺), given that neutral aluminum has 13 electrons?
+What is the shell arrangement of an oxide ion (O²⁻)? Neutral oxygen has 8 electrons.
+What is the shell configuration of a Fe³⁺ ion? (Neutral Fe is [Ar] 3d⁶ 4s², or 2–8–14–2.)
+What is the standard molar entropy (S°) of a perfect crystal at 0 K?
+What is the standard state pressure used for standard enthalpy values (ΔH°)?
+What is the sum of all formal charges on the atoms in a valid Lewis structure of a neutral molecule?
+What is the systematic name of Fe₂S₃?
+What is the total number of valence electrons in a hydroxide ion (OH⁻)?
+What is the total number of valence electrons in an ammonium ion (NH₄⁺)?
+What is the value of ΔG at equilibrium for a chemical reaction at constant temperature and pressure?
+What is ΔG at equilibrium for any chemical reaction?
+What is ΔG equal to when a reaction reaches chemical equilibrium?
+What kind of change occurs when dry ice (solid CO₂) turns directly into carbon dioxide gas?
+What kind of footwear is required in a science laboratory?
+What must be true about the total entropy of the universe (ΔS_univ) for any spontaneous process?
+What neutral compound forms between sodium (Na⁺) and nitride (N³⁻)?
+What should you do before leaving the laboratory at the end of an experiment?
+What should you do if a mercury or alcohol thermometer breaks on the lab bench?
+What should you do if you cut your finger on a piece of equipment during a lab?
+What should you do if you find a chemical container with a missing or unreadable label?
+What should you do with unused excess chemicals after taking too much from a stock bottle?
+What type of reaction is 2H₂O₂(aq) → 2H₂O(l) + O₂(g)?
+When 1.00 mol of C₃H₈(g) burns completely, ΔH° = −2,220 kJ. What is ΔH° when 0.25 mol of C₃H₈(g) burns?
+When a balanced thermochemical equation is multiplied by 3, what happens to ΔH?
+When a chemical equation is reversed, what happens to its ΔH value?
+When a reaction is reversed, what happens to its ΔH value?
+When an electron in a Bohr model jumps from a lower shell to a higher shell, it must…
+When an electron in a ground-state atom absorbs a photon and jumps to a higher shell, what happens shortly afterward?
+When aqueous sodium carbonate reacts with hydrochloric acid, fizzing occurs: Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g). What gas causes the bubbles?
+When balancing a chemical equation, which numbers are you allowed to change?
+When balancing an equation, what may be changed?
+When breaking a single C–H covalent bond in the gas phase, what is the sign of ΔH?
+When comparing two plausible Lewis structures for the same molecule, which structure generally contributes more to the resonance hybrid?
+When converting grams of substance A to grams of substance B in a chemical reaction, what must you convert through?
+When heating a liquid in a test tube over a Bunsen burner, where should the open end of the tube point?
+When leaving the laboratory after finishing an experiment, what is an essential final step?
+When liquid water boils into steam, which attractions are overcome?
+When resonance structures are drawn for a molecule like ozone (O₃) or carbonate (CO₃²⁻), what does the real structure look like?
+When should you use a chemical fume hood?
+When ΔH < 0 and ΔS > 0, when is a reaction thermodynamically favored (ΔG < 0)?
+When ΔH > 0 and ΔS < 0, what is true about ΔG at positive temperatures?
+Where are nonmetals primarily located on the periodic table?
+Where is almost all of an atom's mass concentrated?
+Where is almost all of an atom's mass located?
+Where should backpacks, coats, and personal bags be stored during a lab session?
+Where should you point the open end of a test tube while heating it?
+Which AXE designation produces a bent molecular shape with a bond angle slightly less than 120°?
+Which AXE formula describes a molecule with 4 bonded atoms and 0 lone pairs?
+Which Group 16 element forms an anion with a −2 charge and 18 electrons?
+Which Group 2 element forms a +2 cation with 18 electrons?
+Which atom is placed in the center when drawing the Lewis structure of HCN?
+Which atom is usually placed in the center of a Lewis structure?
+Which bond angles are found in an ideal octahedral molecule like SF₆?
+Which central-atom hybridization corresponds to an octahedral electron geometry (6 domains)?
+Which change involves breaking and forming chemical bonds rather than merely altering intermolecular spacing?
+Which comparison between a single bond, double bond, and triple bond between the same two atoms is correct?
+Which comparison is generally correct for a neutral nonmetal atom and its anion?
+Which compound has the most ionic character in its bonds?
+Which describes a chemical property of gasoline?
+Which electron shell configuration represents a neutral atom in an excited state?
+Which element has the ground-state shell arrangement 2–8–18–18–8?
+Which element has the lowest first ionization energy among these?
+Which element has the valence electron configuration 4s² 4p⁵?
+Which element is a noble gas?
+Which element is a nonmetal that is a gas at room temperature?
+Which element is a poor conductor of heat and electricity and is brittle as a solid?
+Which element is an alkaline earth metal?
+Which element is in Period 2 and Group 14?
+Which element is in Period 4 and Group 15?
+Which element is the most electronegative on the periodic table?
+Which element is the only nonmetal liquid at room temperature (25°C and 1 atm)?
+Which element typically forms an anion with a −3 charge?
+Which elements make up the central d-block (Groups 3–12) of the periodic table?
+Which equation correctly calculates ΔH°_rxn from standard enthalpies of formation?
+Which equipment should be used when working with volatile, toxic, or foul-smelling vapors?
+Which experimental tool separates isotopes by mass-to-charge ratio to measure their relative abundances?
+Which family is found in Group 2 of the periodic table?
+Which family of elements contains the most reactive metals?
+Which formula correctly represents calcium hydroxide?
+Which formula correctly represents magnesium hydroxide?
+Which formula represents potassium phosphate?
+Which ground-state atom has 3 occupied shells and 7 valence electrons?
+Which ground-state electron configuration belongs to a neutral oxygen atom (Z = 8)?
+Which group contains elements that commonly exist as diatomic molecules (X₂) at room temperature?
+Which group of elements is known as the halogens?
+Which interaction is stronger: an intramolecular covalent O–H bond or an intermolecular hydrogen bond between two water molecules?
+Which intermolecular force is present in ALL molecules and atoms, regardless of polarity?
+Which ion has 18 electrons and a +1 charge?
+Which ion is formed when a lithium atom (3 protons) loses its single valence electron?
+Which ion is formed when a potassium atom (Group 1) achieves a noble-gas electron configuration?
+Which is a chemical property of baking soda?
+Which is an example of dissolving, a physical change?
+Which is an extensive property that depends on the amount of sample?
+Which is an intensive property?
+Which list contains ONLY physical properties of iron?
+Which molecule contains a nonpolar covalent bond?
+Which molecule exhibits hydrogen bonding between its molecules in the liquid state?
+Which molecule has a tetrahedral molecular shape?
+Which molecule has a trigonal planar molecular shape?
+Which molecule has an odd number of total valence electrons and therefore forms a free radical?
+Which molecule is an exception to the octet rule because its central atom is stable with fewer than 8 valence electrons?
+Which net ionic equation represents the neutralization of a strong acid with a strong base in water?
+Which neutral atom has 3 occupied shells and 6 valence electrons?
+Which neutral element has the shell arrangement 2–8–8?
+Which neutral formula forms from Fe³⁺ and O²⁻?
+Which nuclide symbol represents an atom with 82 protons and 126 neutrons?
+Which observation is a chemical property rather than a physical property?
+Which observation is classic evidence of an exothermic chemical reaction?
+Which observation is strong evidence of a chemical reaction when mixing baking soda and vinegar?
+Which observation measures a physical property without changing the substance?
+Which observation most strongly suggests a chemical change happened when two clear liquids were mixed?
+Which observation provides the strongest evidence that a chemical change has occurred?
+Which of the following elements is a lanthanide (inner transition metal)?
+Which of the following is NOT a state function?
+Which of the following is a monatomic cation?
+Which of the following is an anion?
+Which of the following is true about the volume of an atom compared to its nucleus?
+Which of the following molecules has a square planar molecular shape?
+Which of these molecules is polar because its lone pairs create an asymmetric shape?
+Which pair lists two physical properties of aluminum?
+Which pair of atoms are isobars (different elements with the same mass number)?
+Which pair of elements are both alkaline earth metals (Group 2)?
+Which pair of elements is most likely to form a covalent bond?
+Which pair of elements is most likely to form an ionic bond?
+Which pair of elements is most likely to form an ionic compound?
+Which pair of elements would you expect to have the most similar chemical properties?
+Which pair of ions are isoelectronic (have the exact same number of electrons)?
+Which pair of ions will combine in a 1:1 ratio to form a neutral compound?
+Which pair of neutral atoms has the same number of valence electrons?
+Which particle has a relative mass of approximately 1 u and no electrical charge?
+Which particle has no electrical charge?
+Which particle moves around the outside of the nucleus?
+Which pattern is shown by AgNO₃ + NaCl → AgCl + NaNO₃?
+Which phase change increases the entropy (ΔS > 0) of a substance?
+Which phase change is exothermic?
+Which process is a chemical change?
+Which process is a physical change?
+Which process is accompanied by an increase in system entropy (ΔS > 0)?
+Which property can be observed without changing the substance into something else?
+Which property depends on the amount of matter present in a sample?
+Which property helps distinguish a pure substance from a homogeneous mixture (solution)?
+Which property is an extensive property, meaning it depends on the amount of matter present?
+Which property is an intensive property?
+Which property is shared by all samples of pure water at 1 atm pressure?
+Which property is typical of metals?
+Which property is typical of simple molecular covalent substances (like CO₂ or CH₄)?
+Which reactant is always required for a combustion reaction?
+Which reaction has ΔS° < 0 based on gas mole counts?
+Which reaction type typically involves two ionic compounds in aqueous solution exchanging ions?
+Which rule limits hydrogen to a maximum of 2 valence electrons (1 single bond) in Lewis structures?
+Which separation method relies primarily on differences in boiling point?
+Which shell configuration belongs to a neutral zinc atom (Z = 30, [Ar] 3d¹⁰ 4s²)?
+Which solid is an example of a covalent network solid alongside diamond?
+Which species has a tetrahedral molecular shape?
+Which state of matter expands to fill both the shape and volume of its container?
+Which state of matter has a definite shape and a definite volume?
+Which state symbol in a chemical equation indicates a substance dissolved in water?
+Which statement about a catalyst and ΔH is true?
+Which statement best explains why cations are smaller than their parent neutral atoms?
+Which statement correctly compares gases to solids and liquids?
+Which statement explains why isotopes of the same element have nearly identical chemical properties?
+Which subatomic particle determines the chemical identity of an element?
+Which subatomic particle is easiest to add or remove during ordinary chemical reactions?
+Which subatomic particle was discovered by J.J. Thomson using cathode ray tubes?
+Which subshell is being filled across the transition metals (Groups 3–12)?
+Which substance has a higher specific heat capacity: liquid water (4.18 J/g·°C) or copper (0.39 J/g·°C)?
+Which substance has a standard enthalpy of formation (ΔH°_f) defined as 0 kJ/mol at 298 K and 1 atm?
+Which substance has the highest boiling point due to strong intermolecular attractions?
+Which substance has the highest standard molar entropy (S°) at 298 K?
+Which substance has the smallest temperature change when 1.0 kJ of heat is added to 100. g of each?
+Which substance is an example of a covalent network solid with a very high melting point?
+Which substance is held together primarily by metallic bonding?
+Which suffix is typically used when naming a monatomic anion?
+Which technique separates components of a dye mixture based on differences in how strongly they adhere to a stationary phase versus dissolve in a moving solvent?
+Which two atoms are isotopes of each other?
+Which two species have the exact same number of neutrons?
+Which two species have the exact same shell arrangement of 2–8–8?
+Which type of attraction occurs when NaCl dissolves in water and water molecules surround Na⁺ and Cl⁻ ions?
+Which type of bond forms when two nonmetal atoms share a pair of valence electrons unequally?
+Which type of repulsion is strongest according to VSEPR theory?
+Why are brackets and a charge written around the Lewis diagram of NO₃⁻?
+Why are diatomic elements such as O₂ written with a subscript 2?
+Why are food, drinks, and gum strictly prohibited in the laboratory?
+Why are ionic crystals brittle when struck with a hammer?
+Why are metals good conductors of electricity in the solid state?
+Why are metals malleable (able to be hammered into sheets) while ionic crystals are brittle?
+Why are noble gases (Group 18) generally very unreactive?
+Why are open-toed shoes, sandals, and loose flowing sleeves unsafe in a chemistry lab?
+Why can sulfur exceed an octet in the Lewis structure of SF₆ while oxygen cannot form OF₆?
+Why do alloys (such as brass or steel) often have greater hardness than pure metals?
+Why do elements produce line spectra (discrete colored lines) rather than a continuous rainbow when excited?
+Why do ionic compounds generally have high melting points?
+Why do ionic compounds like NaCl conduct electricity when dissolved in water but not as dry solids?
+Why do metals tend to be malleable and ductile rather than brittle?
+Why do nonmetals tend to gain electrons rather than lose them in chemical reactions?
+Why does ice float on liquid water?
+Why does ionization energy generally decrease down a group?
+Why does temperature remain constant while pure ice melts at 0°C at 1 atm?
+Why is CO₂ nonpolar even though each C=O bond is polar?
+Why is Na₂Cl not a valid formula for sodium chloride?
+Why is SF₄ (AX₄E) a polar molecule while SF₆ (AX₆) is nonpolar?
+Why is XeF₄ (AX₄E₂) a nonpolar molecule despite having four polar Xe–F bonds?
+Why is actual yield in a lab experiment usually less than theoretical yield?
+Why is changing subscripts (such as turning H₂O into H₂O₂) forbidden when balancing chemical equations?
+Why is electrical conductivity considered a physical property?
+Why is enthalpy (H) classified as a state function while heat (q) is not?
+Why is flammability classified as a chemical property?
+Why is hydrogen never placed as the central atom in a Lewis structure?
+Why is it important to read the entire lab procedure before starting?
+Why is the atomic mass of chlorine on the periodic table 35.45 u rather than a whole number?
+Why is water (H₂O) a polar molecule while carbon tetrachloride (CCl₄) is nonpolar?
+Why is ΔH_vap for water (+40.7 kJ/mol) much larger than ΔH_fus (+6.01 kJ/mol)?
+Why is ΔH_vap of a liquid always positive?
+Why must a chemical equation be balanced before performing stoichiometry calculations?
+Why must brackets and a superscript charge be drawn around the Lewis structure of a polyatomic ion like CO₃²⁻?
+Why must you read a reagent bottle label at least twice before dispensing a chemical?
+Why should electrical cords and hot plate cables be kept away from sinks and wet benches?
+Why should excess reagent never be returned to its original stock bottle?
+Why should hot glassware be placed on a heat-resistant pad rather than directly onto a cold stone benchtop or into cold water?
+Why should volatile flammable liquids like ethanol or acetone never be heated directly over an open Bunsen burner flame?
+Why should you check glassware for cracks or chips before heating it?
+Why should you never leave an active Bunsen burner or hot plate unattended?
+Why should you never look directly down into the open top of a test tube or flask while a reaction is occurring?
+Why should you never pipette a liquid by mouth in a chemistry laboratory?
+You are about to insert a glass thermometer or glass tubing through a rubber stopper. What precaution reduces injury risk?
+Learn · review · understand
+Learn the vocabulary, core rules, and worked examples behind each topic. Then explore the interactive guide or test yourself with a quiz.
+Learn → try
+Learn how atoms gain or lose electrons to form cations and anions, predict common charges, and combine ions into neutral ionic compounds.
+Protons identify the element and do not change during ordinary ion formation; only electrons are gained or lost.
+Ion charge = number of protons − number of electrons. A positive ion has lost electrons; a negative ion has gained them.
+Main-group patterns often predict common charges: group 1 is +1, group 2 is +2, group 17 is −1, and group 16 is −2. Transition-metal charges can vary.
+An ionic compound’s total charge must be zero. Use the smallest whole-number ratio of ions; do not change an ion’s internal formula.
+Magnesium loses 2 electrons to form Mg²⁺; oxygen gains 2 to form O²⁻. Their charges balance in a 1:1 ratio, giving MgO. Calcium and chloride ions balance as CaCl₂.
+A magnesium atom has 12 protons and 10 electrons. What ion and charge does it have?
+Mg²⁺; +2
+Mg²⁻; −2
+Mg⁺; +1
+Mg; 0
+Charge = protons − electrons = 12 − 10 = +2, so the ion is Mg²⁺.
+How does a neutral chlorine atom form a chloride ion?
+Gaining one electron adds one negative charge and forms the anion Cl⁻; the proton count stays 17.
+Which formula is electrically neutral when calcium forms Ca²⁺ and chlorine forms Cl⁻?
+Two Cl⁻ ions balance one Ca²⁺ ion, giving the smallest whole-number ratio CaCl₂.
+How many electrons are in an Al³⁺ ion? Aluminum has 13 protons.
+A 3+ ion has lost three electrons, so Al³⁺ has 13 − 3 = 10 electrons.
+Which statement describes a polyatomic ion?
+A polyatomic ion, such as sulfate (SO₄²⁻), is a group of bonded atoms with a net charge.
+How many electrons are in an O²⁻ ion? Oxygen has 8 protons.
+An O²⁻ ion has gained two electrons, so it has 8 + 2 = 10 electrons.
+What is the simplest neutral formula made from Al³⁺ and O²⁻?
+Two Al³⁺ ions give +6 and three O²⁻ ions give −6, so the neutral formula is Al₂O₃.
+A species has 17 protons and 18 electrons. What is its charge and identity?
+Cl⁻; −1
+Cl⁺; +1
+Ar⁻; −1
+S²⁻; −2
+Seventeen protons identify chlorine; one extra electron gives a −1 charge.
+What charge do group 17 elements commonly form in simple ionic compounds?
+How many ions are represented by one formula unit of Na₂SO₄?
+One formula unit contains two Na⁺ ions and one SO₄²⁻ ion, for three ions total.
+Example:
+Remember:
+Atomic number = number of protons.
+Mass number = protons + neutrons; neutrons = mass number − atomic number.
+For an ion, electrons = protons − signed charge.
+Carbon-14 has 6 protons and 14 − 6 = 8 neutrons.
+A horizontal row; elements in the same period have the same number of occupied principal shells in the basic model.
+The number of protons in an atom’s nucleus.
+Elements are ordered by increasing atomic number, not by atomic mass.
+For a neutral atom, electrons = protons.
+Use group and period as useful patterns, not guarantees that every element behaves identically.
+Sodium is in group 1 and period 3; its neutral atom has 11 protons and 11 electrons.
+An electron in the outer occupied shell of the introductory shell model; it helps explain bonding patterns.
+For the first 20 elements, a simple introductory filling pattern is 2, 8, 8, then the next shell.
+Bohr models are useful pictures; electron configurations and orbitals are more accurate descriptions.
+Oxygen has 8 electrons: 2 in the first shell and 6 in the second.
+A pair of electrons shared between atoms; a line represents one shared pair.
+Count all valence electrons; add electrons for a negative charge and subtract for a positive charge.
+Hydrogen follows a duet; many main-group atoms are drawn toward an octet, with known exceptions.
+Water has two O–H shared pairs and two lone pairs on oxygen.
+In an ionic formula, total positive and negative charge balances to zero.
+Shared electrons belong to a covalent bond; electron transfer is a useful ionic model.
+Real bonding can be mixed; categories are models, not perfectly separate boxes.
+In MgCl₂, one Mg²⁺ balances two Cl⁻ ions.
+A region of electron density around a central atom; a single, double, or triple bond each counts as one domain.
+A labels the center, X the bonded atoms, and E the central atom’s lone pairs.
+Name molecular shape from atom positions only; lone pairs are not atoms in the shape name.
+Water is AX₂E₂: four electron domains, tetrahedral electron geometry, bent molecular shape.
+Atoms are rearranged in ordinary chemical reactions; each element’s atom count is conserved.
+Balance equations by changing coefficients, never the chemical formula subscripts.
+A physical change alters form or state; a chemical reaction produces different substances.
+Evidence such as color change or bubbles can be a clue, but context matters.
+2H₂ + O₂ → 2H₂O balances 4 H atoms and 2 O atoms on each side.
+The reaction or process being studied; everything else is the surroundings.
+At constant pressure, the heat transferred for a process under the stated conditions.
+Use q = mcΔT, where ΔT = final temperature − initial temperature.
+Positive q means the chosen sample absorbs heat; negative q means it releases heat.
+Heating 10 g of water by 10 °C gives q = 10 × 4.184 × 10 = 418.4 J.
+Personal protective equipment, such as the goggles and protective clothing required by your activity.
+Emergency equipment used immediately for chemical exposure, following site instructions.
+Follow your signed safety contract, procedure, and instructor’s directions; stop and ask when unsure.
+Report spills, injuries, and broken equipment immediately. Never improvise cleanup of an unknown spill.
+For a chemical splash on skin or in eyes, immediately flush at the designated station for at least 15 minutes and alert the instructor.
+These reminders do not replace your full safety contract, chemical-specific instructions, or supervision.
+Particles · energy · phase
+Particles stay close together and vibrate around positions. Solids can be crystalline, with an ordered structure, or amorphous, without long-range order.
+Examples · ice · salt crystals · glass
+Fixed volume · takes container shape
+Examples · water · cooking oil · liquid mercury
+Particles are far apart, move rapidly in random directions, and spread to fill their container. Gases are readily compressed.
+Examples · water vapor · helium · nitrogen
+Plasma contains charged particles, including free electrons and ions. Its collective behavior responds to electric and magnetic fields.
+Examples · stars · lightning · fluorescent lamps
+Interactive · explore particle behavior
+Particles stay close together but can move past one another. The sample flows, keeps a fixed volume, and takes its container’s shape.
+During a phase change, energy changes particle arrangement and interactions; the substance’s chemical identity usually stays the same.
+Melting · solid → liquid
+Freezing · liquid → solid
+Vaporization · liquid → gas
+Energy enters as particles separate into the gas state. Evaporation occurs at a surface; boiling occurs throughout a liquid.
+Condensation · gas → liquid
+Sublimation · solid → gas
+Deposition · gas → solid
+Within one state, adding thermal energy generally raises the average kinetic energy and temperature of the particles. During a phase change at constant pressure, energy changes particle interactions instead, so the temperature can remain constant until the change is complete.
+Heating curve · sloped regions warm a phase; flat regions mark phase changes
+For pure water near 1 atm, ice melts around 0 °C and liquid water boils around 100 °C. These temperatures shift with pressure and dissolved substances; other materials have different phase-change temperatures.
+Beyond the familiar four:
+At extremely low temperatures, some materials form a Bose–Einstein condensate, a quantum state where many particles behave collectively. It is not a common everyday state. The particle diagrams above are schematic and not to scale.
+Added a Stoichiometry and the Mole lesson, and a States of Matter page with an interactive particle explorer. Chema can now explain phase changes, balance equations, and solve more mole calculations.
+Added a dedicated lesson and 10-question practice set on cations, anions, ion charges, polyatomic ions, and writing neutral ionic formulas.
+Added a States of Matter page covering solids, liquids, gases, plasma, particle behavior, and phase changes, with an interactive particle explorer.
+Count particles · calculate reactions
+Use the mole to count atoms and molecules, convert between mass and amount, and predict how much product a balanced reaction can make.
+What is a mole?
+A mole is the SI unit for amount of substance. It counts a specified kind of entity, such as atoms, molecules, ions, or formula units.
+What is stoichiometry?
+Balanced coefficients → mole ratios
+Use molar mass to connect mass and moles, and Avogadro’s constant to connect moles and particles.
+Mass → moles
+Divide the sample mass by its molar mass: n = m ÷ M. For example, 36.0 g H₂O ÷ 18.02 g/mol ≈ 2.00 mol H₂O.
+Moles → mass
+Multiply amount by molar mass: m = n × M. For example, 0.50 mol NaCl × 58.44 g/mol = 29.22 g NaCl.
+Moles → particles
+Multiply by Avogadro’s constant: N = n × Nₐ. For example, 0.50 mol H₂O contains about 3.01 × 10²³ molecules.
+Particles → moles
+Divide the particle count by Avogadro’s constant: n = N ÷ Nₐ. State which entities you are counting.
+For reaction calculations, start with a balanced equation and keep units with every value.
+1 · Balance the equation
+2 · Convert the given amount to moles
+Use the molar mass for a mass measurement, or Avogadro’s constant for a particle count.
+3 · Apply the mole ratio
+4 · Convert to the requested unit
+Use molar mass for grams or Avogadro’s constant for particles. Check units and significant figures.
+Example · mass to moles
+How many moles are in 36.0 g of water? The molar mass of H₂O is about 18.02 g/mol.
+Example · reaction ratio
+For 2H₂ + O₂ → 2H₂O, the coefficients give a 2:2 (or 1:1) mole ratio between H₂ and H₂O.
+Limiting reactant:
+When more than one reactant amount is given, compare each amount with the balanced-equation ratio. The reactant that runs out first limits the theoretical product. Actual yield can be lower because reactions and collection are not always perfect.
+Start with lab-ready habits and foundational concepts, then work toward molecular models, reactions, stoichiometry, and thermochemistry. Each attempt draws 10 randomized questions from a larger lesson bank, and your progress stays saved on this device.
+Use the mole as a particle-counting unit, convert between mass and amount, and apply balanced-equation ratios to reaction calculations.
+The SI unit for amount of substance. One mole contains exactly 6.02214076 × 10²³ specified entities, such as atoms, molecules, or ions.
+The mass of one mole of a substance, usually expressed in g/mol.
+Convert mass to amount with n = m ÷ M; convert amount to particles with N = n × Nₐ.
+Use coefficients in a balanced equation as mole ratios; never use subscripts as ratios between substances.
+For a mass-to-mass reaction calculation, convert grams to moles, apply the mole ratio, then convert to grams.
+In 2H₂ + O₂ → 2H₂O, 3.0 mol H₂ with excess O₂ can form 3.0 mol H₂O. That is about 54.0 g H₂O (3.0 mol × 18.02 g/mol).
+How many specified entities are in one mole?
+3.00 × 10⁸
+How many molecules are in 0.50 mol H₂O?
+1.20 × 10²⁴
+Multiply amount by Avogadro’s constant: 0.50 × 6.022 × 10²³ ≈ 3.01 × 10²³ molecules.
+What is the molar mass of H₂O, using H = 1.008 and O = 16.00 g/mol?
+H₂O contains two H atoms and one O atom: 2(1.008) + 16.00 = 18.016 g/mol, or 18.02 g/mol.
+About how many moles are in 36.0 g H₂O? Use M = 18.02 g/mol.
+Use n = m ÷ M: 36.0 g ÷ 18.02 g/mol ≈ 2.00 mol.
+What mass is 0.25 mol CO₂? Use M = 44.01 g/mol.
+Use m = nM: 0.25 mol × 44.01 g/mol ≈ 11.0 g.
+For 2H₂ + O₂ → 2H₂O, what is the mole ratio O₂:H₂O?
+1:2
+2:1
+1:1
+2:3
+In 2H₂ + O₂ → 2H₂O, how much H₂O can form from 3.0 mol H₂ with excess O₂?
+The H₂:H₂O coefficient ratio is 2:2, or 1:1, so 3.0 mol H₂ can form 3.0 mol H₂O.
+For 2Al + 3Cl₂ → 2AlCl₃, how much Cl₂ is needed to form 4.0 mol AlCl₃?
+The Cl₂:AlCl₃ ratio is 3:2, so 4.0 mol AlCl₃ requires 4.0 × 3/2 = 6.0 mol Cl₂.
+For 2H₂ + O₂ → 2H₂O, a mixture has 4.0 mol H₂ and 1.0 mol O₂. Which reactant is limiting?
+Neither; they are exactly stoichiometric
+One mole of O₂ requires 2 mol H₂. Only 2 of the available 4 mol H₂ react, so O₂ is limiting.
+What mass is 0.50 mol NaCl? Use M = 58.44 g/mol.
+Use m = nM: 0.50 mol × 58.44 g/mol = 29.22 g, or 29.2 g to three significant figures.
+For 2KClO₃ → 2KCl + 3O₂, how many moles of O₂ form from 4.0 mol KClO₃?
+The KClO₃:O₂ ratio is 2:3, so 4.0 mol KClO₃ forms 4.0 × 3/2 = 6.0 mol O₂.
+What mass is 2.0 mol H₂? Use M = 2.016 g/mol.
+Use m = nM: 2.0 mol × 2.016 g/mol = 4.032 g, or 4.03 g.
+How many formula units are in 1.5 mol NaCl?
+Multiply by Avogadro’s constant: 1.5 × 6.022 × 10²³ ≈ 9.03 × 10²³ formula units.
+For CaCO₃ → CaO + CO₂, how much CO₂ can form from 0.75 mol CaCO₃?
+The CaCO₃:CO₂ coefficient ratio is 1:1, so 0.75 mol CaCO₃ can form 0.75 mol CO₂.
+For 2H₂ + O₂ → 2H₂O, a mixture has 4.0 mol H₂ and 3.0 mol O₂. Which reactant is limiting?
+Neither; both are consumed
+Four moles of H₂ require 2.0 mol O₂. Since 3.0 mol O₂ is available, H₂ runs out first.
+Charge · composition · compounds
+Explore common positive and negative ions, inspect what each is made of, and combine ions to build electrically neutral formulas.
+Browse common ions, then select one to explore its composition and simplified 3D structure.
+Interactive · ion explorer
+Schematic 3D model · simplified geometry, not to scale
+Dots represent valence electrons; lines represent shared electron pairs. Brackets show the ion’s overall charge. For ions with resonance, this is one representative structure.
+Added rotatable 3D models for ions and redesigned the ion explorer with clearer ion cards, charge details, and atom-composition information.
+Added interactive Lewis electron-dot diagrams to the ion explorer. Diagrams update with the selected ion and show shared bonds, lone pairs, brackets, and overall charge.
+Filter the collection, then select an ion to inspect its charge and atom counts. Polyatomic ions are groups of bonded atoms; the atom-count diagram is not a bond structure.
+Search ions by name or formula…
+A bonded group of atoms with an overall charge; it is counted as one ion in a formula.
+Atom-count diagram · not a bond structure
+Interactive · build a neutral ionic formula
+Cation · positive ion
+Anion · negative ion
+Smallest whole-number ion ratio · total charge = 0
+These are introductory formula-writing models. Real compounds may have more complex structures, variable oxidation states, or non-stoichiometric compositions.
+Added an interactive ion explorer with 49 common monatomic and polyatomic ions, plus a formula builder that balances ionic charges to make neutral compounds.
+Review a concept, open its interactive guide, then practice with a 10-question quiz. Challenge progress is saved separately from the learning path.
+Start with lab-ready habits and foundational concepts, then work toward molecular models, solutions, reactions, acids and bases, equilibrium, kinetics, and thermochemistry. Your progress stays saved on this device.
+Each lesson has 10 multiple-choice questions. Choose an answer to see instant feedback and a short explanation, then move on.
+Calculate molarity, use dilution relationships, and describe how solutes dissolve in solvents.
+The substance that dissolves the solute; it is often the component present in greater amount.
+Molarity is M = n ÷ V, with solution volume V in liters.
+Convert a solute mass to moles using n = m ÷ molar mass before calculating molarity.
+For dilution, solute amount is conserved: M₁V₁ = M₂V₂.
+0.20 mol solute in 0.50 L solution has M = 0.20 ÷ 0.50 = 0.40 M.
+Connect acid/base behavior, pH and pOH, and neutralization in aqueous solutions.
+Brønsted–Lowry acid
+Brønsted–Lowry base
+A logarithmic measure defined as −log₁₀[H₃O⁺] in the usual aqueous model.
+At 25 °C, pH + pOH = 14 for dilute aqueous solutions.
+At 25 °C, neutral water has pH 7; neutral pH changes with temperature.
+In an acid-base titration, the equivalence point is where reacting amounts are in the stoichiometric ratio.
+If [H₃O⁺] = 1.0 × 10⁻³ M, pH = 3.00 and, at 25 °C, pOH = 11.00.
+A ratio of equilibrium product and reactant activities; introductory expressions use concentrations or pressures.
+The same expression as K, evaluated using the system’s current composition.
+At equilibrium, concentrations remain constant but are not necessarily equal.
+In K expressions, coefficients become exponents; pure solids and liquids are omitted.
+If Q < K the forward reaction proceeds; if Q > K the reverse reaction proceeds.
+A catalyst changes how quickly equilibrium is reached, not the equilibrium position.
+If Q < K, the system forms more products until Q reaches K.
+Explain reaction rates with collision theory, activation energy, concentration, temperature, and catalysts.
+Higher temperature, greater concentration, and larger solid surface area can increase reaction rate.
+A catalyst changes the reaction pathway and rate, but not ΔH or the equilibrium constant.
+For a first-order reaction, doubling reactant concentration doubles the rate.
+A catalyst lowers the activation-energy barrier, so a greater fraction of collisions can lead to reaction at the same temperature.
+Which equation defines molarity?
+What is the molarity of 0.50 mol solute in 2.0 L solution?
+A solution contains 0.20 mol solute in 100 mL. What is its molarity?
+How many moles are in 9.0 g of H₂O? Use M = 18.0 g/mol.
+50 mL of 2.0 M stock is diluted to 0.50 M. What final volume is needed?
+Which equation relates concentration and volume before and after dilution?
+If solute amount stays fixed while solution volume increases, what happens to molarity?
+In a saltwater solution, what is water usually called?
+What describes a saturated solution at a stated temperature?
+M = n / V = 0.50 mol / 2.0 L = 0.25 mol/L.
+Convert 100 mL to 0.100 L, then M = 0.20 mol / 0.100 L = 2.0 M.
+There are 1000 mL in one liter, so 250 mL = 0.250 L.
+Use n = m / M: 9.0 g / 18.0 g/mol = 0.50 mol.
+M₁V₁ = M₂V₂, so V₂ = (2.0 M × 50 mL) / 0.50 M = 200 mL.
+Dilution conserves the amount of solute, so initial molarity times initial volume equals final molarity times final volume.
+Molarity is moles per liter; spreading the same amount of solute through more volume lowers its concentration.
+The solvent is the substance that dissolves the solute; in saltwater, water is the solvent.
+At a given temperature, a saturated solution is at its solubility limit; additional solute does not dissolve overall.
+According to Brønsted–Lowry, what does an acid do?
+According to Brønsted–Lowry, what does a base do?
+Which relationship defines pH in the usual aqueous model?
+If [H₃O⁺] = 1.0 × 10⁻³ M, what is the pH?
+At 25 °C, a solution has pH 9. What is its pOH?
+At 25 °C, what is the pH of neutral water?
+A solution has [OH⁻] = 1.0 × 10⁻⁴ M. What is its pOH?
+In the introductory aqueous model, what does a strong acid do in water?
+What defines the equivalence point in an acid-base titration?
+What are common products when a strong acid reacts with a strong base in water?
+A Brønsted–Lowry acid donates a proton to another species.
+A Brønsted–Lowry base accepts a proton from another species.
+For dilute aqueous solutions at 25 °C, pH + pOH = 14, so pOH = 14 − 9 = 5.
+At 25 °C, neutral water has equal hydronium and hydroxide concentrations and pH 7.
+A strong acid ionizes essentially completely in water; strength is different from concentration.
+At equivalence, acid and base have reacted in the ratio specified by their balanced reaction; pH need not be 7.
+What is true at dynamic equilibrium in a reversible reaction?
+What happens to concentrations at equilibrium?
+How are coefficients used in an equilibrium-constant expression?
+Which substances are omitted from a K expression in the introductory model?
+If K is much greater than 1, which side is favored at equilibrium?
+For a reaction, Q is smaller than K. Which direction gives net change toward equilibrium?
+What effect does a catalyst have on an equilibrium system?
+What is the usual response when more reactant is added to a system at equilibrium?
+Increasing pressure by reducing volume favors which side of a gas equilibrium?
+A forward reaction is exothermic. What is the usual shift when temperature increases?
+They remain constant, but need not be equal
+Forward, toward products
+Reverse, toward reactants
+Neither; it is already at equilibrium
+At dynamic equilibrium, forward and reverse reactions continue at equal rates.
+Equal forward and reverse rates make concentrations steady; their values are not necessarily the same.
+For a balanced reaction, each species term is raised to its stoichiometric coefficient.
+When Q < K, the mixture has too few products relative to equilibrium, so the net reaction proceeds forward.
+A catalyst speeds both directions and changes the time to reach equilibrium, not the equilibrium composition.
+The system responds by consuming some of the added reactant, shifting in the forward direction.
+When gas amounts differ, increased pressure favors the side with fewer gas particles; equal gas counts show no such shift.
+Adding heat favors the endothermic direction; for an exothermic forward reaction, that is the reverse direction.
+How is reaction rate commonly described?
+Why does raising temperature usually increase reaction rate?
+Why can increasing reactant concentration increase reaction rate?
+Why can a powdered solid react faster than the same mass in one large piece?
+What is activation energy?
+For a first-order reaction, what happens to rate if reactant concentration doubles?
+According to collision theory, which collision is most likely to react?
+If concentration is measured in mol/L and time in seconds, what can be a rate unit?
+Does a catalyst change the equilibrium constant K?
+Any collision, regardless of energy
+mol/(L·s)
+mol·L·s
+No; it changes the rate of reaching equilibrium, not K
+Yes; it always makes K larger
+Yes; it always makes K equal to 1
+Higher temperature increases particle kinetic energies, so a larger fraction of collisions can overcome activation energy.
+Higher concentration often increases collision frequency, increasing the number of effective collisions per time.
+A first-order rate law is proportional to reactant concentration, so doubling concentration doubles the rate.
+A concentration change divided by time has units (mol/L)/s, or mol/(L·s).
+A catalyst speeds both forward and reverse reactions; it does not change thermodynamic equilibrium or K.
+Recall · review · repeat
+← Back to topics
+Choose the chemistry topics you want to review. Try to answer each prompt before revealing the explanation, then mark whether you know it.
+Card {current} of {total}
+I don't know
+You knew all {total} cards!
+You marked {unknown} of {total} cards to review. Here are the topics and ideas to practice again:
+Select topics and choose how many flashcards to review. These prompts are written for flashcard practice, separate from the quizzes.
+{total} flashcards available.
+What must match for two atoms to be atoms of the same element?
+What changes between isotopes of an element?
+What happens to an atom’s nucleus when it forms an ordinary ion?
+Ion formation changes the number of electrons, not the nucleus.
+What is the key check when writing an ionic compound formula?
+What does an element’s period number generally indicate?
+For main-group elements, the period corresponds to the highest occupied principal shell.
+Why do elements in one group often react in similar ways?
+What shell arrangement does a neutral calcium atom have?
+2–8–8–2.
+Calcium has 20 electrons; the introductory shell model distributes them as 2, 8, 8, and 2.
+What is one important limitation of a Bohr shell diagram?
+It is a simplified model, not a literal map of electron paths.
+How do you adjust a Lewis electron count for an ion’s charge?
+Add electrons for a negative charge; subtract them for a positive charge.
+In a Lewis structure, what do one line and one pair of dots represent?
+A shared electron pair and a lone electron pair, respectively.
+A bond line represents two shared electrons; two dots represent a nonbonding pair.
+Why can a metal conduct electricity while remaining solid?
+In an ionic crystal, what holds neighboring ions together?
+When naming molecular shape, which positions do you consider?
+The positions of atoms bonded to the central atom; lone pairs are not atoms.
+Electron geometry counts all domains, while molecular shape describes the arrangement of atoms.
+Why can a symmetric molecule have polar bonds but no overall dipole?
+Its bond-dipole vectors can cancel because of the molecule’s geometry.
+Molecular polarity depends on the vector sum of bond dipoles, not just whether bonds are polar.
+During melting, where does added energy mainly go while the temperature stays steady?
+At constant pressure, energy is used for the phase change until melting is complete.
+What does a negative ΔG tell you—and what does it not tell you?
+The process is thermodynamically favored in the forward direction, but not how fast it occurs.
+Reaction rate depends on kinetics and activation energy, not ΔG alone.
+Why should unused chemicals not be returned to their stock containers?
+Follow the instructor’s disposal directions instead of returning or reusing excess material.
+What should you do before starting if a lab instruction is unclear?
+How can you tell a chemical property from a physical property?
+A chemical property describes the ability to form new substances; a physical property can be observed without changing identity.
+Flammability is chemical, while density and melting point are physical properties.
+Is dissolving table salt in water necessarily a chemical reaction?
+No. Dissolving separates the ions in water; it does not by itself create a new substance.
+What happens to atoms during a chemical reaction?
+In ordinary chemical reactions, atoms are conserved; they are not created or destroyed.
+What is the difference between a coefficient and a subscript in an equation?
+A coefficient counts whole particles or moles; a subscript gives atoms within one formula unit.
+Changing a coefficient balances an equation, while changing a subscript changes the substance.
+What information do coefficients in a balanced equation provide for calculations?
+What is the first step when converting a sample’s mass into moles?
+Use n = m ÷ M, keeping the mass and molar-mass units consistent.
+Follow Me for Updates!
+Molar mass & percent composition
+Enter a formula to calculate its molar mass and each element’s contribution. Parentheses, brackets, and hydrate notation (·) are supported.
+Molar mass:
+Mass %
+Enter two reactant amounts, choose grams or moles, and select the product. The equation can be balanced automatically or checked as entered.
+Use + between substances and → or -> between sides.
+Step-by-step walkthrough · 4 steps
+Protons · equilibrium · indicators
+Acids, bases & pH.
+In the Brønsted–Lowry model, an acid donates H⁺ to another substance. In water, more hydronium generally means a lower pH.
+A Brønsted–Lowry base accepts H⁺. In water, hydroxide concentration and pOH help describe basic solutions.
+Interactive · pH & pOH converter
+Edit any one value to calculate the other three. Concentrations are in mol/L; pH + pOH = 14 at 25 °C.
+0 · acidic
+7 · neutral
+14 · basic
+Everyday pH values are approximate and vary with concentration and product. The pH scale shown is 0–14; this converter assumes 25 °C and ideal dilute solutions.
+Add strong-base NaOH to strong-acid HCl and watch the pH curve, equivalence point, and indicators respond.
+Model: monoprotic strong acid + strong base at 25 °C, ideal concentrations, no indicator or activity effects. The equivalence point is the stoichiometric neutralization volume; phenolphthalein turns pink just beyond its transition range.
+Create a portable code with your Learning Path points, quiz results, display settings, language, and study streak.
+Import failed:
+What is the pH if [H+] = 1e-3 mol/L?
+Find the percent composition of CuSO4·5H2O
+Which reactant is limiting in 2H2 + O2 -> 2H2O with 4 mol H2 and 1 mol O2?
+How many valence electrons are in NH4+?
+Why does NO3- have resonance structures?
+Solutions & solubility
+Concentration · preparation · solubility
+& solubility.
+Calculate molarity, plan a dilution, visualize a solution in a beaker, and check whether mixing two ionic solutions forms a precipitate.
+Use M = n / V. Enter an amount in grams or moles and a solution volume in milliliters or liters. Formula masses support parentheses and hydrate notation.
+Visual beaker · volume fill
+Enter any three values in M₁V₁ = M₂V₂ and leave one blank to solve for it. Volumes use the same selected unit.
+Stock concentration · M₁ (mol/L)
+Stock volume · V₁
+Final concentration · M₂ (mol/L)
+Final volume · V₂
+Solubility & precipitate checker
+Choose two aqueous ionic compounds. The ions exchange partners; common solubility rules predict whether either product forms a solid.
+Qualitative classroom rules only: this checker does not use Ksp, concentrations, temperature, or complex-ion formation. “No precipitate” assumes ordinary dilute aqueous conditions.
+Solution beaker; enter a positive amount and volume.
+Solution beaker; calculation unavailable.
+Calculated by M₁V₁ = M₂V₂, but final volume is below stock volume; this is not a dilution.
+Mix {stock} {unit} stock with {water} {unit} water (calculated addition), then adjust to a final volume of {final} {unit}.
+{formula} · M = {moles} / {liters} L · molar mass {mass} g/mol
+No precipitate predicted; the ion partners are unchanged.
+No precipitate predicted; all products remain dissolved.
+Choose two reactants, then predict the products and whether a visible change is expected. Supported pairs show a balanced equation and a clear explanation.
+Select two samples to check the pair. The sandbox predicts supported ionic, element, and molecular reactions.
+This pair is not covered yet. Try O₂ with a fuel, H₂ with N₂, a reactive metal with water or an ionic solution, or a more-reactive halogen with a halide solution.
+Complete combustion of {name} is predicted.
+This model assumes complete combustion. Ignition, oxygen supply, and other reaction conditions are not represented in this simulation.
+The solid metal is higher in the activity series than the dissolved metal ion, so it can displace that metal in this classroom model.
+The added halogen is more reactive than the dissolved halide, so it displaces that halogen in this classroom model.
+Ammonia accepts a proton from hydrogen chloride, forming ammonium and chloride ions that make solid ammonium chloride.
+This equation models ammonia synthesis. The industrial reaction uses a catalyst and controlled pressure and temperature, which are not represented here.
+This is a simplified oxide model; real corrosion can involve hydrated products and depends on conditions.
+This simplified classroom model predicts the reaction of a reactive metal with water; reaction speed and conditions are not represented.
+Explore element and compound samples, then drag reactants into the workbench to mix and inspect supported reaction predictions.
+Search elements (e.g., Francium or Fr)
+Inspect and collect samples, then drag them into the workbench. Supported ionic compounds and selected element pairs have reaction predictions.
+Select {name}: {formula}, {type}, {state}.
+Remove {name} from the molecule and compound tray.
+Table sugar; dissolves as intact molecules.
+A diatomic molecular compound; its aqueous solution is hydrochloric acid.
+A molecular acid with two hydrogen atoms, one sulfur atom, and four oxygen atoms.
+A molecular compound with an O–O single bond.
+An ionic compound with calcium and chloride ions in a 1:2 ratio.
+An ionic compound with magnesium and oxide ions in a 1:1 ratio.
+A giant covalent network, not a collection of separate SiO₂ molecules.
+Selected {name} ({formula}) for a virtual sample.
+Added {name} ({formula}) to the sample tray.
+The molecule and compound tray is full; remove a sample before adding another.
+Choose a goal to load a reactant pair, then predict the result.
+An insoluble solid ({formula}) is predicted to form.
+The exchanged products are classified as soluble in water, so all ions remain in solution and there is no net ionic reaction.
+The reactants and exchanged products contain the same ions, so there is no net ionic reaction.
+Loaded the {goal} experiment. Predict the result for this pair.
+Click a solution or drag any sample to the vessel. Add two reactants, then predict the reaction.
+Drop zone · interactive
+Simulation only—no real materials or procedures. Precipitation uses classroom solubility rules; combustion and displacement predictions are simplified models. Other combinations are not covered, and reaction conditions are not modeled.
+Element selected: {symbol}.
+Added {name} sample to the element tray.
+Remove {symbol} from the element tray.
+Add {name} ({formula}) to the virtual vessel; drag or activate.
+Added {name} ({formula}) to the virtual vessel.
+Empty virtual {vessel}.
+{vessel} containing {contents}.
+{count} of 2 reactants in the virtual vessel.
+Remove {formula} from the virtual vessel.
+Select element {symbol}: {name}.
+{symbol} · {name} · atomic number {number} · atomic mass {mass} u · {category}
+Select {vessel} as the reaction vessel.
+Predicted precipitate: {formula}(s).
+No precipitate predicted; all exchanged products remain dissolved.
+No new ion combinations formed; no net reaction is modeled.
+The element tray is full; remove a sample before adding another.
+Acetic acid reacts with bicarbonate to form sodium acetate, carbon dioxide, and water in this simplified model.
+Selected {vessel} as the reaction vessel.
+[H⁺] must be greater than zero.
+[OH⁻] must be greater than zero.
+Charged ions & resonance
+Choose a polyatomic ion or a resonance example. Charged diagrams show brackets, net charge, formal charges, and an explicit charge-adjusted valence-electron tally.
+NH₄⁺ · Ammonium
+OH⁻ · Hydroxide
+NO₃⁻ · Nitrate
+CO₃²⁻ · Carbonate
+SO₄²⁻ · Sulfate
+CN⁻ · Cyanide
+O₃ · Ozone
+SO₂ · Sulfur dioxide
+Brackets enclose the complete ion; the superscript is its net charge.
+The real structure is a resonance hybrid; the contributors differ only in electron placement.
+Acids, bases & pH
+Acids, bases
+& pH.
+Universal indicator ·
+Phenolphthalein ·
+Nitrogen forms four N–H single bonds with no lone pair; the bracketed ion has a +1 charge.
+Oxygen forms one O–H bond and retains three lone pairs; the bracketed ion has a −1 charge.
+One N=O double bond and two N–O single bonds show one of three equivalent Lewis contributors.
+The double bond can be drawn to any of the three oxygens. In the resonance hybrid, all N–O bonds are equivalent, with an average bond order of 1⅓.
+Resonance contributor: the N=O double bond is localized here for bookkeeping; the real ion has delocalized N–O bonding.
+One C=O double bond and two C–O single bonds show one conventional contributor; all three C–O bonds are equivalent in the resonance hybrid.
+The double bond can be placed on any oxygen. The actual carbonate ion has delocalized, equivalent C–O bonds.
+A conventional expanded-octet contributor has two S=O bonds and two S–O⁻ bonds.
+This is one contributor in the conventional expanded-octet model; S–O bonding is delocalized across the ion.
+Carbon and nitrogen share a triple bond and each retain one lone pair; the bracketed ion has a −1 charge.
+Each contributor has one O=O double bond, one O–O single bond, and a central oxygen with one lone pair.
+The double bond can be drawn on either side. The two O–O bonds are equivalent in the resonance hybrid, with an average bond order of 1.5.
+The two contributors each have one S=O double bond, one S–O single bond, and one lone pair on sulfur.
+The two contributors switch which oxygen carries the S=O double bond. The real S–O bonds are equivalent and delocalized.
+Clipboard access is unavailable; select and copy the code manually.
+Your domains, your arrangement
+AX₂E₂ · Bent
+AX₃E · Trigonal pyramidal
+AX₄ · Tetrahedral
+AX₆ · Octahedral
+AX₄E₂ · Square planar
+AX₃E₂ · T-shaped
+A is the generic central atom, X represents each bonded atom, and E represents each lone pair. Keep the total at six electron domains or fewer.
+A is a generic central atom, X represents bonded atoms, and E represents lone pairs. This visualizes VSEPR arrangements rather than a specific chemical formula.
+Bond polarity describes unequal electron sharing within a bond. Molecular polarity depends on the combined bond dipoles and the molecule’s shape; intermolecular forces are attractions between neighboring particles.
+01 · Bond polarity
+Identical atoms such as O₂ share electrons equally, giving a nonpolar bond. When bonded atoms attract shared electrons unequally, the more electronegative end is partially negative (δ−) and the other end is partially positive (δ+); the dipole points toward the more electronegative atom.
+02 · Molecular polarity
+A molecule’s polarity is the vector sum of its bond dipoles. Symmetric shapes can cancel them, as in linear CO₂ or tetrahedral CCl₄; bent H₂O and trigonal-pyramidal NH₃ have a net dipole.
+03 · London dispersion
+Momentary shifts in electron distribution create temporary dipoles that induce attractions in neighboring particles. Dispersion acts between all atoms and molecules and is often stronger for larger, more polarizable electron clouds and greater molecular contact.
+04 · Dipole–dipole
+05 · Hydrogen bonding
+A strong, directional attraction
+Hydrogen bonding occurs when hydrogen covalently bonded to N, O, or F is attracted to a lone pair on N, O, or F in a neighboring particle. It is an intermolecular attraction, not the covalent bond within the molecule.
+06 · Comparing strength
+For similarly sized molecules, a useful introductory order is London dispersion < dipole–dipole < hydrogen bonding. Actual strengths overlap: size, shape, orientation, and polarizability also affect the total attraction.
+Intramolecular bonds act within a particle, such as covalent bonds within H₂O. Intermolecular forces attract neighboring molecules. Boiling a molecular substance generally separates molecules without breaking their covalent bonds; chemical reactions can break and form bonds.
+Boiling, melting, and solubility
+Stronger intermolecular attractions generally raise boiling points and often melting points, viscosity, and surface tension, while lowering vapor pressure and volatility. Solubility often follows “like dissolves like”: polar substances tend to dissolve better in polar solvents and nonpolar substances in nonpolar solvents, with exceptions.
+Molecular substances contain separate molecules and are usually poor electrical conductors; molecular solids are often softer and melt at lower temperatures than ionic or network solids. In covalent-network solids such as diamond or SiO₂, covalent bonds extend through a lattice instead of linking separate molecules, so they often have very high melting points. Composition and structure still matter.
+Example · flammability and resistance to corrosion
+Interactive · identify the property
+In ordinary chemical reactions, atoms are rearranged, not created or destroyed. In a closed system, total mass stays the same; a balanced equation shows the same number of each kind of atom on both sides.
+Equations use symbols to show what reacts, what forms, the physical state, and sometimes the reaction conditions.
+The arrow means “yields.” Reactants go on the left and products on the right; a plus sign separates multiple substances on the same side. A double arrow (⇌) indicates a reversible reaction.
+(s) · (l) · (g) · (aq)
+(s) means solid, (l) liquid, (g) gas, and (aq) an aqueous solution—something dissolved in water.
+Change coefficients, keep formulas
+A coefficient tells how many particles (or moles) take part and multiplies every atom in the formula. Subscripts are part of the substance’s formula, so changing one would change the substance.
+A triangle (Δ) above the arrow means heat is supplied. A label such as Pt identifies a catalyst, which speeds a reaction without being used up.
+Write the reactants and products in words, replace each name with its correct formula, then balance with coefficients.
+hydrogen + oxygen → water
+Chemical reaction or physical change?
+H₂O(s) → H₂O(l) → H₂O(g). Ice, liquid water, and water vapor are the same substance.
+NaCl(s) → Na⁺(aq) + Cl⁻(aq). The ions separate and spread through the water; no new compound forms.
+C₁₂H₂₂O₁₁(s) → C₁₂H₂₂O₁₁(aq). Sugar molecules disperse in water without changing into a different substance.
+Worked example · methane combustion
+Balance one element at a time, then recount every atom.
+Balance carbon, then hydrogen
+The products now contain 4 oxygen atoms, so put 2 before O₂. Counts match: C 1 = 1, H 4 = 4, O 4 = 4.
+Rusting · a chemical property
+Iron reacts with oxygen and moisture to form rust, so its tendency to rust is a chemical property.
+Interactive · physical change or chemical reaction?
+Only the state changes; the particles remain H₂O.
+A new substance, magnesium oxide, forms as atoms rearrange.
+The precipitate is a new solid product, evidence that a reaction occurred.
+The ions separate and become dispersed; no new compound forms.
+Boiling changes the state, but water molecules remain H₂O.
+Metals above hydrogen in the activity series can replace H⁺ in many acids, producing dissolved metal ions and hydrogen gas. Metals below hydrogen generally cannot.
+Halogen reactivity decreases down Group 17: F₂ > Cl₂ > Br₂ > I₂. Chlorine can oxidize bromide ions to bromine, but bromine cannot displace chloride.
+In a double-displacement reaction, ions exchange partners. An insoluble solid such as BaSO₄ precipitates and gives the mixture a net ionic reaction.
+Acids react with carbonates to form a salt and carbonic acid; carbonic acid breaks down into water and carbon dioxide gas, which escapes from solution.
+If both potential products are soluble, the ions remain dissolved and unchanged. The apparent partner swap produces no net ionic equation.
+Magnesium is more reactive than copper, so it displaces copper from copper(II) sulfate.
+Chlorine is more reactive than bromine, so it displaces bromide ions from potassium bromide.
+The ions exchange partners and insoluble BaSO₄ precipitates, driving the reaction.
+All possible products stay soluble, so the ions remain spectators and there is no net ionic reaction.
+Why does Mg(s) + CuSO₄(aq) → MgSO₄(aq) + Cu(s) proceed?
+Magnesium is higher than copper in the activity series, so it can replace copper ions in solution.
+What happens when Cl₂(aq) is added to KBr(aq)?
+Chlorine displaces bromine, forming KCl and Br₂
+No reaction; chlorine is less reactive
+Chlorine is more reactive than bromine and oxidizes Br⁻ to Br₂: Cl₂ + 2KBr → 2KCl + Br₂.
+What drives BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq)?
+BaSO₄ is insoluble, so its formation removes ions from solution and creates a net ionic reaction.
+Aqueous NaCl and KNO₃ are mixed. Why is there no net reaction?
+NaNO₃ and KCl both stay dissolved, so no net ionic change occurs
+Both potential products are soluble and remain dissociated; the apparent ion exchange leaves only spectator ions.
+Which gas forms when sodium carbonate reacts with hydrochloric acid?
+Carbonic acid forms briefly and decomposes into water and carbon dioxide: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂.
+Unit {number} · {title}
