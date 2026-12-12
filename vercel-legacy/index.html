@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091512">
+  <meta name="description" content="Chemicafe is moving to chemicafe.org.">
+  <link rel="canonical" href="https://chemicafe.org/">
+  <title>We are moving! · Chemicafe</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #091512;
+      color: #eff8f2;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      --accent: #a7f1cf;
+      --glass: rgba(18, 38, 31, .68);
+      --line: rgba(220, 255, 236, .17);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 30%, rgba(86, 207, 151, .15), transparent 32rem),
+        radial-gradient(ellipse at 83% 83%, rgba(91, 147, 234, .12), transparent 28rem),
+        #091512;
+    }
+
+    .background-grid {
+      position: fixed;
+      inset: 0;
+      background:
+        linear-gradient(rgba(185, 241, 218, .035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(185, 241, 218, .035) 1px, transparent 1px);
+      background-size: 46px 46px;
+      mask-image: radial-gradient(ellipse at center, black, transparent 85%);
+      pointer-events: none;
+    }
+
+    .topline {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 22px clamp(20px, 5vw, 72px);
+      border-bottom: 1px solid rgba(220, 255, 236, .09);
+      color: #a9beb1;
+      font: 700 9px ui-monospace, SFMono-Regular, Consolas, monospace;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #eff8f2;
+      font: 750 14px Inter, ui-sans-serif, system-ui, sans-serif;
+      letter-spacing: -.04em;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      border: 1px solid rgba(224, 255, 237, .4);
+      border-radius: 11px 11px 11px 4px;
+      color: #15362a;
+      background: var(--accent);
+      box-shadow: 0 0 22px rgba(120, 241, 185, .2);
+      font-size: 16px;
+      font-weight: 850;
+    }
+
+    .status { display: inline-flex; align-items: center; gap: 8px; }
+    .status i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+
+    main {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      min-height: calc(100vh - 79px);
+      place-items: center;
+      padding: 32px 18px;
+    }
+
+    .move-card {
+      position: relative;
+      width: min(690px, 100%);
+      padding: clamp(26px, 6vw, 58px);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,.13), transparent 42%),
+        radial-gradient(ellipse at 90% 12%, rgba(167, 241, 207, .13), transparent 22rem),
+        var(--glass);
+      box-shadow: 0 30px 100px rgba(0,0,0,.45), inset 0 1px rgba(255,255,255,.15);
+      backdrop-filter: blur(26px) saturate(155%);
+      -webkit-backdrop-filter: blur(26px) saturate(155%);
+    }
+
+    .move-card::after {
+      position: absolute;
+      top: -90px;
+      right: -40px;
+      width: 230px;
+      height: 230px;
+      border: 1px solid rgba(167, 241, 207, .28);
+      border-radius: 50%;
+      box-shadow: 0 0 0 20px rgba(167, 241, 207, .035), 0 0 0 42px rgba(167, 241, 207, .025);
+      content: "";
+      pointer-events: none;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 17px;
+      color: var(--accent);
+      font: 750 9px ui-monospace, SFMono-Regular, Consolas, monospace;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    .kicker::before { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); content: ""; }
+
+    h1 {
+      max-width: 540px;
+      margin: 0;
+      font-size: clamp(44px, 9vw, 76px);
+      font-weight: 680;
+      letter-spacing: -.075em;
+      line-height: .96;
+    }
+
+    h1 em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+    .description { max-width: 460px; margin: 18px 0 0; color: #b7c8bd; font-size: 14px; line-height: 1.7; }
+    .domain { color: var(--accent); font-weight: 720; }
+
+    .redirect-progress {
+      display: grid;
+      grid-template-columns: auto minmax(100px, 1fr);
+      align-items: center;
+      gap: 12px;
+      margin-top: 28px;
+      color: #93aa9c;
+      font: 750 9px ui-monospace, SFMono-Regular, Consolas, monospace;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .progress-track { height: 4px; overflow: hidden; border-radius: 99px; background: rgba(240,255,245,.1); }
+    .progress-bar { width: 0; height: 100%; border-radius: inherit; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+    .progress-bar.running { animation: fill 5s linear forwards; }
+    @keyframes fill { to { width: 100%; } }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .actions a, .actions button {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      padding: 0 16px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      color: #e8f4ec;
+      background: rgba(255,255,255,.045);
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .actions a:first-child {
+      border-color: transparent;
+      color: #16392b;
+      background: var(--accent);
+      box-shadow: 0 8px 26px rgba(115, 230, 172, .17);
+    }
+
+    .actions a:hover, .actions button:hover { border-color: var(--accent); }
+    .actions a:first-child:hover { filter: brightness(1.07); }
+
+    .stay-note { min-height: 18px; margin: 14px 0 0; color: #91a99a; font-size: 10px; line-height: 1.5; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; }
+    }
+
+    @media (max-width: 520px) {
+      .topline { padding: 16px; }
+      .topline > span:last-child { font-size: 7px; }
+      .move-card { border-radius: 20px; }
+      .actions { flex-direction: column; }
+      .actions a, .actions button { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="background-grid" aria-hidden="true"></div>
+  <header class="topline">
+    <a class="brand" href="https://chemicafe.org/" aria-label="Chemicafe at its new home">
+      <span class="brand-mark" aria-hidden="true">Fe</span>
+      <span>Chemicafe</span>
+    </a>
+    <span class="status"><i aria-hidden="true"></i> Domain transition</span>
+  </header>
+  <main>
+    <section class="move-card" role="dialog" aria-modal="true" aria-labelledby="movingTitle" aria-describedby="movingDescription">
+      <p class="kicker">A new home for chemistry</p>
+      <h1 id="movingTitle">We are <em>moving!</em></h1>
+      <p class="description" id="movingDescription">Chemicafe has moved to <span class="domain">chemicafe.org</span>. You’ll be taken to the new site in <strong id="countdown">5</strong> seconds.</p>
+      <div class="redirect-progress" aria-hidden="true">
+        <span>Redirecting</span>
+        <span class="progress-track"><span class="progress-bar running" id="progressBar"></span></span>
+      </div>
+      <div class="actions">
+        <a href="https://chemicafe.org/">Go to chemicafe.org <span aria-hidden="true">&nbsp;↗</span></a>
+        <button id="stayButton" type="button">Stay on this page</button>
+      </div>
+      <p class="stay-note" id="stayNote" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const countdown = document.getElementById("countdown");
+      const note = document.getElementById("stayNote");
+      const progress = document.getElementById("progressBar");
+      const stayButton = document.getElementById("stayButton");
+      let seconds = 5;
+      let timer = window.setInterval(() => {
+        seconds -= 1;
+        countdown.textContent = String(seconds);
+        if (seconds <= 0) {
+          window.clearInterval(timer);
+          window.location.replace("https://chemicafe.org/");
+        }
+      }, 1000);
+
+      stayButton.addEventListener("click", () => {
+        window.clearInterval(timer);
+        progress.classList.remove("running");
+        countdown.textContent = "paused";
+        stayButton.disabled = true;
+        stayButton.textContent = "You’re staying here";
+        note.textContent = "You’re still on chemicafe.vercel.app. You can visit chemicafe.org whenever you’re ready.";
+      });
+    })();
+  </script>
+</body>
+</html>
